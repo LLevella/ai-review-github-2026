@@ -1,0 +1,681 @@
+url,author_group,author_vendor,reviewer,relation,month,created,merged_at,size,stars,human_reviewers,self_merge
+https://github.com/inetsoft-technology/stylebi/pull/3031,claude-code,Anthropic,Claude app,same-vendor,2026-03,2026-03-12T02:39:09Z,2026-03-13T15:00:50Z,86,56,1,False
+https://github.com/Leonezz/skills-mgr/pull/8,claude-code,Anthropic,Claude app,same-vendor,2026-03,2026-03-14T17:53:30Z,2026-03-28T15:44:52Z,2406,1,0,True
+https://github.com/temporalio/sdk-go/pull/2226,claude-code,Anthropic,Claude app,same-vendor,2026-03,2026-03-11T20:22:47Z,2026-07-09T16:33:34Z,937,1011,1,True
+https://github.com/hubertgajewski/orwellstat/pull/23,claude-code,Anthropic,Claude app,same-vendor,2026-03,2026-03-12T15:48:18Z,2026-03-12T16:15:44Z,63,0,0,True
+https://github.com/trunk-io/docs/pull/457,claude-code,Anthropic,Claude app,same-vendor,2026-03,2026-03-12T08:46:25Z,2026-05-07T06:03:09Z,35,26,0,False
+https://github.com/solo-ist/prose/pull/359,claude-code,Anthropic,Claude app,same-vendor,2026-03,2026-03-18T06:58:08Z,2026-03-19T03:28:48Z,512,8,0,True
+https://github.com/solo-ist/prose/pull/358,claude-code,Anthropic,Claude app,same-vendor,2026-03,2026-03-18T06:57:11Z,2026-03-19T03:28:26Z,237,8,0,True
+https://github.com/jon890/fos-accountbook/pull/145,claude-code,Anthropic,Claude app,same-vendor,2026-03,2026-03-27T00:53:23Z,2026-03-27T02:37:42Z,34,0,0,True
+https://github.com/ajhochy/Rhythm/pull/88,claude-code,Anthropic,Claude app,same-vendor,2026-03,2026-03-27T05:10:50Z,2026-03-27T05:54:01Z,7,0,0,True
+https://github.com/letscamu/ddschedulerbot/pull/54,claude-code,Anthropic,Claude app,same-vendor,2026-03,2026-03-27T19:38:53Z,2026-03-27T19:43:58Z,2,0,0,True
+https://github.com/NW-Tech/public_charts/pull/74,claude-code,Anthropic,Claude app,same-vendor,2026-04,2026-04-07T11:57:11Z,2026-04-09T15:25:09Z,162,1,1,True
+https://github.com/united-manufacturing-hub/united-manufacturing-hub/pull/2507,claude-code,Anthropic,Claude app,same-vendor,2026-04,2026-04-02T12:44:48Z,2026-04-02T12:55:15Z,1,414,1,True
+https://github.com/jon890/fos-accountbook/pull/176,claude-code,Anthropic,Claude app,same-vendor,2026-04,2026-04-05T08:28:45Z,2026-04-05T08:30:01Z,13,0,0,True
+https://github.com/jon890/fos-accountbook/pull/175,claude-code,Anthropic,Claude app,same-vendor,2026-04,2026-04-05T00:20:59Z,2026-04-05T08:08:32Z,91,0,0,True
+https://github.com/celestiaorg/celestia-app/pull/6990,claude-code,Anthropic,Claude app,same-vendor,2026-04,2026-04-07T19:25:35Z,2026-04-07T20:33:21Z,8,421,1,True
+https://github.com/SilverDFlame/jellybuntu-wiki/pull/30,claude-code,Anthropic,Claude app,same-vendor,2026-04,2026-04-28T07:10:18Z,2026-04-28T07:23:10Z,197,0,0,True
+https://github.com/electron/electron/pull/51235,claude-code,Anthropic,Claude app,same-vendor,2026-04,2026-04-22T01:54:01Z,2026-11-09T20:17:48Z,54,124318,5,False
+https://github.com/jbhirsh/sift/pull/30,claude-code,Anthropic,Claude app,same-vendor,2026-04,2026-04-18T03:05:45Z,2026-04-18T04:14:17Z,283,1,0,True
+https://github.com/jon890/fos-blog/pull/93,claude-code,Anthropic,Claude app,same-vendor,2026-04,2026-04-28T09:30:25Z,2026-04-28T10:20:29Z,95,0,0,True
+https://github.com/jbhirsh/BoardGames/pull/12,claude-code,Anthropic,Claude app,same-vendor,2026-04,2026-04-18T04:44:18Z,2026-04-18T17:46:35Z,1024,1,0,True
+https://github.com/NW-Tech/public_charts/pull/85,claude-code,Anthropic,Claude app,same-vendor,2026-05,2026-05-06T10:14:42Z,2026-05-06T13:20:50Z,21,1,0,True
+https://github.com/jon890/fos-blog/pull/118,claude-code,Anthropic,Claude app,same-vendor,2026-05,2026-05-07T05:28:23Z,2026-05-07T05:45:35Z,24,0,0,True
+https://github.com/jon890/fos-blog/pull/146,claude-code,Anthropic,Claude app,same-vendor,2026-05,2026-05-09T14:09:52Z,2026-05-09T14:28:28Z,281,0,0,True
+https://github.com/jon890/fos-blog/pull/105,claude-code,Anthropic,Claude app,same-vendor,2026-05,2026-05-06T06:56:35Z,2026-05-06T08:07:13Z,160,0,0,True
+https://github.com/jon890/fos-blog/pull/124,claude-code,Anthropic,Claude app,same-vendor,2026-05,2026-05-07T05:44:50Z,2026-05-08T05:16:14Z,197,0,0,True
+https://github.com/MyArchitectAI/myarchitectai-api-mcp/pull/11,claude-code,Anthropic,Claude app,same-vendor,2026-05,2026-05-22T15:55:35Z,2026-05-25T14:36:06Z,452,0,1,True
+https://github.com/SilverDFlame/jellybuntu-wiki/pull/36,claude-code,Anthropic,Claude app,same-vendor,2026-05,2026-05-27T04:45:11Z,2026-05-27T04:52:22Z,119,0,0,True
+https://github.com/Algoshred/vibe-plugin-ai/pull/2,claude-code,Anthropic,Claude app,same-vendor,2026-05,2026-05-22T18:38:30Z,2026-05-23T05:59:57Z,73,0,0,True
+https://github.com/Algoshred/vibe-plugin-agent-backup/pull/3,claude-code,Anthropic,Claude app,same-vendor,2026-05,2026-05-22T11:33:15Z,2026-05-22T11:33:18Z,57,0,0,True
+https://github.com/jbhirsh/BoardGames/pull/19,claude-code,Anthropic,Claude app,same-vendor,2026-05,2026-05-16T22:13:43Z,2026-05-16T22:25:24Z,5,1,0,True
+https://github.com/NW-Tech/public_charts/pull/89,claude-code,Anthropic,Claude app,same-vendor,2026-06,2026-06-01T14:46:44Z,2026-06-01T14:51:40Z,6,1,1,False
+https://github.com/chrischall/musicbrainz-mcp/pull/6,claude-code,Anthropic,Claude app,same-vendor,2026-06,2026-06-11T14:19:19Z,2026-06-11T14:40:01Z,25,0,0,True
+https://github.com/cvxpy/cvxpy/pull/3377,claude-code,Anthropic,Claude app,same-vendor,2026-06,2026-06-10T01:44:13Z,2026-06-18T20:06:47Z,72,6427,2,False
+https://github.com/hollisakins/campfire/pull/174,claude-code,Anthropic,Claude app,same-vendor,2026-06,2026-06-11T01:06:01Z,2026-06-11T15:15:47Z,40,3,0,True
+https://github.com/SilverDFlame/jellybuntu-wiki/pull/37,claude-code,Anthropic,Claude app,same-vendor,2026-06,2026-06-01T09:11:45Z,2026-06-01T17:19:38Z,150,0,0,True
+https://github.com/meridianlabs-ai/inspect_ai/pull/24,claude-code,Anthropic,Claude app,same-vendor,2026-06,2026-06-23T18:18:38Z,2026-06-23T18:24:53Z,14,4,0,True
+https://github.com/SilverDFlame/jellybuntu-wiki/pull/39,claude-code,Anthropic,Claude app,same-vendor,2026-06,2026-06-17T21:59:14Z,2026-06-17T22:00:37Z,20,0,0,True
+https://github.com/SilverDFlame/jellybuntu-wiki/pull/38,claude-code,Anthropic,Claude app,same-vendor,2026-06,2026-06-17T21:32:15Z,2026-06-17T21:33:38Z,7,0,0,True
+https://github.com/doc-detective/agent-tools/pull/44,claude-code,Anthropic,Claude app,same-vendor,2026-06,2026-06-23T14:55:09Z,2026-11-12T04:54:46Z,1104,13,0,False
+https://github.com/chrischall/workflows/pull/13,claude-code,Anthropic,Claude app,same-vendor,2026-06,2026-06-25T04:17:28Z,2026-06-25T04:20:19Z,126,1,0,True
+https://github.com/meridianlabs-ai/inspect_ai/pull/64,claude-code,Anthropic,Claude app,same-vendor,2026-07,2026-07-10T15:53:09Z,2026-07-10T16:06:25Z,13,4,0,True
+https://github.com/SilverDFlame/jellybuntu-wiki/pull/42,claude-code,Anthropic,Claude app,same-vendor,2026-07,2026-07-14T05:03:59Z,2026-07-15T17:39:58Z,524,0,0,True
+https://github.com/foxglove/mcap/pull/1768,claude-code,Anthropic,Claude app,same-vendor,2026-07,2026-07-07T15:25:38Z,2026-11-30T14:48:50Z,38,1172,1,False
+https://github.com/chrischall/workflows/pull/31,claude-code,Anthropic,Claude app,same-vendor,2026-07,2026-07-11T08:00:42Z,2026-07-12T05:58:12Z,133,1,0,True
+https://github.com/marcelusfernandes/marvinz/pull/542,claude-code,Anthropic,Claude app,same-vendor,2026-07,2026-07-09T22:35:13Z,2026-10-30T07:04:02Z,57,4,0,True
+https://github.com/meridianlabs-ai/inspect_ai/pull/136,claude-code,Anthropic,Claude app,same-vendor,2026-07,2026-07-21T22:02:57Z,2026-07-22T13:01:49Z,8,4,0,True
+https://github.com/meridianlabs-ai/inspect_ai/pull/125,claude-code,Anthropic,Claude app,same-vendor,2026-07,2026-07-20T18:40:19Z,2026-07-20T18:54:55Z,10,4,0,True
+https://github.com/meridianlabs-ai/inspect_ai/pull/139,claude-code,Anthropic,Claude app,same-vendor,2026-07,2026-07-22T18:09:24Z,2026-07-27T13:53:00Z,23,4,0,True
+https://github.com/meridianlabs-ai/inspect_ai/pull/108,claude-code,Anthropic,Claude app,same-vendor,2026-07,2026-07-17T14:17:55Z,2026-07-17T14:25:23Z,8,4,0,True
+https://github.com/meridianlabs-ai/inspect_ai/pull/150,claude-code,Anthropic,Claude app,same-vendor,2026-07,2026-07-27T14:35:09Z,2026-07-27T14:45:06Z,168,4,0,True
+https://github.com/ExpertPartners/expert-partners-skills/pull/8,claude-code,Anthropic,Claude app,same-vendor,2026-08,2026-08-11T02:46:51Z,2026-08-11T15:40:57Z,14,0,0,True
+https://github.com/trevorotts1/openclaw-onboarding/pull/879,claude-code,Anthropic,Claude app,same-vendor,2026-08,2026-08-10T17:58:38Z,2026-08-10T18:46:46Z,4556,3,0,True
+https://github.com/duckduckgo/apple-browsers/pull/6189,claude-code,Anthropic,Claude app,same-vendor,2026-08,2026-08-05T16:28:44Z,2026-11-04T10:09:17Z,50,286,1,True
+https://github.com/trevorotts1/openclaw-onboarding/pull/833,claude-code,Anthropic,Claude app,same-vendor,2026-08,2026-08-03T22:06:28Z,2026-08-03T22:12:50Z,12,3,0,True
+https://github.com/trevorotts1/openclaw-onboarding/pull/881,claude-code,Anthropic,Claude app,same-vendor,2026-08,2026-08-10T23:57:57Z,2026-08-11T00:04:32Z,42,3,0,True
+https://github.com/meridianlabs-ai/agents/pull/26,claude-code,Anthropic,Claude app,same-vendor,2026-08,2026-08-27T12:27:13Z,2026-08-27T12:27:17Z,5,5,0,True
+https://github.com/meridianlabs-ai/agents/pull/29,claude-code,Anthropic,Claude app,same-vendor,2026-08,2026-08-27T14:27:48Z,2026-08-27T16:51:39Z,43,5,0,True
+https://github.com/meridianlabs-ai/agents/pull/28,claude-code,Anthropic,Claude app,same-vendor,2026-08,2026-08-27T13:43:20Z,2026-08-27T14:22:15Z,8,5,1,True
+https://github.com/meridianlabs-ai/inspect_ai/pull/302,claude-code,Anthropic,Claude app,same-vendor,2026-08,2026-08-21T10:46:24Z,2026-08-21T11:13:56Z,26,4,0,True
+https://github.com/xtr-dev/payload-feature-flags/pull/28,claude-code,Anthropic,Claude app,same-vendor,2026-08,2026-08-23T21:31:09Z,2026-11-26T22:39:20Z,9,4,0,False
+https://github.com/meridianlabs-ai/agents/pull/47,claude-code,Anthropic,Claude app,same-vendor,2026-09,2026-09-01T16:25:45Z,2026-09-01T16:31:12Z,5,5,0,True
+https://github.com/mctlhq/seerrsense/pull/56,claude-code,Anthropic,Claude app,same-vendor,2026-09,2026-09-10T09:48:43Z,2026-09-10T10:15:00Z,192,0,0,True
+https://github.com/ExpertPartners/expert-partners-skills/pull/25,claude-code,Anthropic,Claude app,same-vendor,2026-09,2026-09-05T01:02:02Z,2026-09-05T01:04:07Z,6,0,0,True
+https://github.com/ExpertPartners/expert-partners-skills/pull/24,claude-code,Anthropic,Claude app,same-vendor,2026-09,2026-09-05T00:53:52Z,2026-09-05T00:56:25Z,10,0,0,True
+https://github.com/mctlhq/seerrsense/pull/60,claude-code,Anthropic,Claude app,same-vendor,2026-09,2026-09-10T20:50:08Z,2026-09-10T20:57:43Z,124,0,0,True
+https://github.com/SilverDFlame/jellybuntu-wiki/pull/48,claude-code,Anthropic,Claude app,same-vendor,2026-09,2026-09-19T16:58:03Z,2026-09-19T17:01:00Z,20,0,0,True
+https://github.com/trevorotts1/openclaw-onboarding/pull/1289,claude-code,Anthropic,Claude app,same-vendor,2026-09,2026-09-28T09:22:38Z,2026-09-28T09:30:40Z,67,3,0,True
+https://github.com/mcmespana/mcmbank/pull/194,claude-code,Anthropic,Claude app,same-vendor,2026-09,2026-09-15T11:18:22Z,2026-09-15T11:20:10Z,14,2,0,True
+https://github.com/SilverDFlame/jellybuntu-wiki/pull/47,claude-code,Anthropic,Claude app,same-vendor,2026-09,2026-09-16T01:17:09Z,2026-09-16T01:26:30Z,191,0,0,True
+https://github.com/trevorotts1/openclaw-onboarding/pull/1323,claude-code,Anthropic,Claude app,same-vendor,2026-09,2026-09-28T17:10:34Z,2026-09-28T18:16:52Z,42,3,0,True
+https://github.com/mark-brannan/wire-wright/pull/28,claude-code,Anthropic,Claude app,same-vendor,2026-10,2026-10-11T18:17:22Z,2026-12-10T07:16:38Z,1131,0,0,False
+https://github.com/neubirdai/langfuse/pull/25,claude-code,Anthropic,Claude app,same-vendor,2026-10,2026-10-13T07:48:03Z,2026-10-13T07:52:23Z,11886,0,0,True
+https://github.com/takatakca/Facturations/pull/162,claude-code,Anthropic,Claude app,same-vendor,2026-10,2026-10-08T07:43:39Z,2026-11-28T02:12:40Z,87,0,0,True
+https://github.com/YNWAforever/hkwtia/pull/148,claude-code,Anthropic,Claude app,same-vendor,2026-10,2026-10-06T06:11:35Z,2026-10-06T06:18:28Z,170,0,0,True
+https://github.com/mohitsoni48/TurboLLM-Android/pull/7,claude-code,Anthropic,Claude app,same-vendor,2026-10,2026-10-11T14:32:34Z,2026-10-31T09:35:17Z,103,0,0,True
+https://github.com/shivanjayb/Fitzen-AI-Sports-Talent-Assessment/pull/8,claude-code,Anthropic,Claude app,same-vendor,2026-10,2026-10-15T18:29:29Z,2026-10-15T18:29:33Z,1,3,0,True
+https://github.com/shivanjayb/Fitzen-AI-Sports-Talent-Assessment/pull/10,claude-code,Anthropic,Claude app,same-vendor,2026-10,2026-10-15T18:55:52Z,2026-10-15T18:56:35Z,2,3,0,True
+https://github.com/shivanjayb/Fitzen-AI-Sports-Talent-Assessment/pull/9,claude-code,Anthropic,Claude app,same-vendor,2026-10,2026-10-15T18:51:37Z,2026-10-15T18:53:35Z,53,3,0,True
+https://github.com/zesty-io/manager-ui/pull/4396,claude-code,Anthropic,Claude app,same-vendor,2026-10,2026-10-15T10:32:16Z,2026-12-03T17:01:04Z,235,48,2,False
+https://github.com/mcmmiguel/claude-tetris/pull/23,claude-code,Anthropic,Claude app,same-vendor,2026-10,2026-10-15T16:52:24Z,2026-10-15T17:11:21Z,334,0,0,True
+https://github.com/theglove44/instagram-post-refiner/pull/66,claude-code,Anthropic,Codex review,cross-vendor,2026-03,2026-03-08T09:30:57Z,2026-03-08T09:45:44Z,139,0,0,True
+https://github.com/theglove44/instagram-post-refiner/pull/68,claude-code,Anthropic,Codex review,cross-vendor,2026-03,2026-03-08T09:32:31Z,2026-03-08T09:56:01Z,361,0,0,True
+https://github.com/theglove44/instagram-post-refiner/pull/67,claude-code,Anthropic,Codex review,cross-vendor,2026-03,2026-03-08T09:32:28Z,2026-03-08T09:49:36Z,327,0,0,True
+https://github.com/thisbejann/JJSMade/pull/11,claude-code,Anthropic,Codex review,cross-vendor,2026-03,2026-03-08T13:45:42Z,2026-03-08T13:52:27Z,184,0,0,True
+https://github.com/tfatykhov/nous/pull/122,claude-code,Anthropic,Codex review,cross-vendor,2026-03,2026-03-07T18:00:54Z,2026-03-07T18:01:43Z,3336,8,0,True
+https://github.com/EMRahman/11PlusVocabVault/pull/17,claude-code,Anthropic,Codex review,cross-vendor,2026-03,2026-03-24T13:19:18Z,2026-03-24T13:22:29Z,400,0,0,True
+https://github.com/EMRahman/11PlusVocabVault/pull/15,claude-code,Anthropic,Codex review,cross-vendor,2026-03,2026-03-24T12:30:18Z,2026-03-24T12:34:32Z,4760,0,0,True
+https://github.com/DataDog/dd-trace-py/pull/17177,claude-code,Anthropic,Codex review,cross-vendor,2026-03,2026-03-27T21:57:59Z,2026-04-01T14:45:18Z,49,654,1,False
+https://github.com/DataDog/dd-trace-py/pull/17083,claude-code,Anthropic,Codex review,cross-vendor,2026-03,2026-03-23T21:03:48Z,2026-03-24T00:38:42Z,157,654,3,False
+https://github.com/tfatykhov/nous/pull/189,claude-code,Anthropic,Codex review,cross-vendor,2026-03,2026-03-23T22:00:12Z,2026-03-24T02:00:23Z,695,8,0,True
+https://github.com/riccardovietri/thermal-mcp-server/pull/24,claude-code,Anthropic,Codex review,cross-vendor,2026-04,2026-04-08T23:57:46Z,2026-04-08T23:58:14Z,2,1,0,True
+https://github.com/tfatykhov/nous/pull/269,claude-code,Anthropic,Codex review,cross-vendor,2026-04,2026-04-07T12:59:38Z,2026-04-07T13:32:47Z,1924,8,0,True
+https://github.com/riccardovietri/thermal-mcp-server/pull/22,claude-code,Anthropic,Codex review,cross-vendor,2026-04,2026-04-08T23:31:15Z,2026-04-08T23:36:12Z,25,1,0,True
+https://github.com/tfatykhov/nous/pull/275,claude-code,Anthropic,Codex review,cross-vendor,2026-04,2026-04-07T15:37:46Z,2026-04-07T20:36:49Z,991,8,0,True
+https://github.com/mcglothi/ai-knowledge-base/pull/2,claude-code,Anthropic,Codex review,cross-vendor,2026-04,2026-04-13T04:11:40Z,2026-04-13T04:12:55Z,250,5,0,True
+https://github.com/fezzlk/mahjong-manager-bot/pull/238,claude-code,Anthropic,Codex review,cross-vendor,2026-04,2026-04-26T14:15:47Z,2026-04-26T14:20:46Z,1,1,0,True
+https://github.com/fezzlk/mahjong-manager-bot/pull/239,claude-code,Anthropic,Codex review,cross-vendor,2026-04,2026-04-26T14:31:37Z,2026-09-06T06:06:49Z,49,1,0,True
+https://github.com/nexu-io/open-design/pull/13,claude-code,Anthropic,Codex review,cross-vendor,2026-04,2026-04-28T14:46:55Z,2026-04-29T08:52:06Z,61,112007,1,False
+https://github.com/LeCircographe-asso/core/pull/484,claude-code,Anthropic,Codex review,cross-vendor,2026-04,2026-04-26T23:41:36Z,2026-04-26T23:41:53Z,345,3,0,True
+https://github.com/antilopa1144-tech/rookberry-web/pull/21,claude-code,Anthropic,Codex review,cross-vendor,2026-04,2026-04-25T22:26:24Z,2026-04-25T22:35:10Z,113,1,0,True
+https://github.com/tzzs/vsce-thrift-support/pull/40,claude-code,Anthropic,Codex review,cross-vendor,2026-05,2026-05-07T19:07:48Z,2026-05-09T16:37:54Z,21688,4,0,True
+https://github.com/Nonarkara/smart-city-thailand-index/pull/2,claude-code,Anthropic,Codex review,cross-vendor,2026-05,2026-05-07T15:07:17Z,2026-05-08T12:10:33Z,132,0,0,True
+https://github.com/tzzs/vsce-thrift-support/pull/49,claude-code,Anthropic,Codex review,cross-vendor,2026-05,2026-05-09T21:57:05Z,2026-05-09T22:08:15Z,129,4,0,True
+https://github.com/DataDog/dd-trace-py/pull/17875,claude-code,Anthropic,Codex review,cross-vendor,2026-05,2026-05-04T21:27:28Z,2026-05-28T23:16:56Z,111,654,4,False
+https://github.com/inspiringprotrader2121-coder/nexus-code/pull/1,claude-code,Anthropic,Codex review,cross-vendor,2026-05,2026-05-05T14:24:19Z,2026-05-05T14:40:55Z,5299,0,0,True
+https://github.com/cleanunicorn/drove/pull/62,claude-code,Anthropic,Codex review,cross-vendor,2026-05,2026-05-20T11:42:43Z,2026-05-20T11:56:27Z,33,9,0,True
+https://github.com/mohanish3/AgentPreflightSec/pull/18,claude-code,Anthropic,Codex review,cross-vendor,2026-05,2026-05-26T23:06:45Z,2026-11-16T16:59:25Z,13,0,0,True
+https://github.com/mohanish3/AgentPreflightSec/pull/10,claude-code,Anthropic,Codex review,cross-vendor,2026-05,2026-05-26T22:11:14Z,2026-11-16T16:58:20Z,209,0,0,True
+https://github.com/mohanish3/AgentPreflightSec/pull/3,claude-code,Anthropic,Codex review,cross-vendor,2026-05,2026-05-26T20:25:04Z,2026-11-17T02:25:38Z,4369,0,0,True
+https://github.com/tfatykhov/nous/pull/427,claude-code,Anthropic,Codex review,cross-vendor,2026-05,2026-05-19T22:46:28Z,2026-05-19T23:14:31Z,182,8,0,True
+https://github.com/YD811/potbot-v2/pull/68,claude-code,Anthropic,Codex review,cross-vendor,2026-06,2026-06-09T22:40:20Z,2026-06-10T15:47:19Z,1155,23,0,True
+https://github.com/guruswami-ai/not-happy-jan/pull/36,claude-code,Anthropic,Codex review,cross-vendor,2026-06,2026-06-10T05:51:13Z,2026-06-10T05:52:36Z,31,0,0,True
+https://github.com/guruswami-ai/not-happy-jan/pull/35,claude-code,Anthropic,Codex review,cross-vendor,2026-06,2026-06-10T05:27:35Z,2026-06-10T05:29:16Z,54,0,0,True
+https://github.com/tfatykhov/nous/pull/483,claude-code,Anthropic,Codex review,cross-vendor,2026-06,2026-06-06T13:32:29Z,2026-06-07T01:05:15Z,116,8,0,True
+https://github.com/scoobydont-666/shared-claude-skills/pull/1,claude-code,Anthropic,Codex review,cross-vendor,2026-06,2026-06-01T17:45:24Z,2026-06-01T17:45:34Z,52,1,0,True
+https://github.com/newjourneydesigns/radius-crm/pull/25,claude-code,Anthropic,Codex review,cross-vendor,2026-06,2026-06-21T01:16:56Z,2026-06-21T01:17:04Z,199,1,0,True
+https://github.com/newjourneydesigns/radius-crm/pull/27,claude-code,Anthropic,Codex review,cross-vendor,2026-06,2026-06-21T01:45:15Z,2026-06-21T01:45:21Z,105,1,0,True
+https://github.com/axisrow/tg_content_factory/pull/941,claude-code,Anthropic,Codex review,cross-vendor,2026-06,2026-06-20T18:14:22Z,2026-06-21T02:36:44Z,136,43,0,True
+https://github.com/Developer089/Growatt_Modbus_MID-MOD/pull/21,claude-code,Anthropic,Codex review,cross-vendor,2026-06,2026-06-19T11:37:10Z,2026-12-02T15:19:22Z,2694,0,0,True
+https://github.com/newjourneydesigns/radius-crm/pull/28,claude-code,Anthropic,Codex review,cross-vendor,2026-06,2026-06-21T13:42:37Z,2026-06-21T13:42:45Z,158,1,0,True
+https://github.com/dylanpakd-cyber/mintlify-docs/pull/17,claude-code,Anthropic,Codex review,cross-vendor,2026-07,2026-07-13T17:00:41Z,2026-07-13T17:00:44Z,11,0,0,True
+https://github.com/malachuk-josh/Overwatch---TradeDesk/pull/393,claude-code,Anthropic,Codex review,cross-vendor,2026-07,2026-07-08T00:13:30Z,2026-07-08T00:13:35Z,3,0,0,True
+https://github.com/malachuk-josh/Overwatch---TradeDesk/pull/392,claude-code,Anthropic,Codex review,cross-vendor,2026-07,2026-07-08T00:11:51Z,2026-07-08T00:11:58Z,4,0,0,True
+https://github.com/paulopierrondi/pierrondi-site/pull/11,claude-code,Anthropic,Codex review,cross-vendor,2026-07,2026-07-06T02:11:46Z,2026-07-06T02:19:45Z,1488,0,0,True
+https://github.com/Tiago84Barros/Dashboard-Financeiro-Unificado/pull/13,claude-code,Anthropic,Codex review,cross-vendor,2026-07,2026-07-03T21:38:20Z,2026-07-03T21:38:22Z,36,1,0,True
+https://github.com/SaiSamyukthVemuri/Hone/pull/432,claude-code,Anthropic,Codex review,cross-vendor,2026-07,2026-07-17T15:20:57Z,2026-07-17T15:28:01Z,10,0,0,True
+https://github.com/chrisdfennell/StatPanel/pull/9,claude-code,Anthropic,Codex review,cross-vendor,2026-07,2026-07-23T12:37:45Z,2026-07-23T12:40:16Z,134,0,0,True
+https://github.com/newjourneydesigns/radius-crm/pull/45,claude-code,Anthropic,Codex review,cross-vendor,2026-07,2026-07-28T20:54:30Z,2026-07-28T21:56:20Z,719,1,0,True
+https://github.com/chrisdfennell/StatPanel/pull/11,claude-code,Anthropic,Codex review,cross-vendor,2026-07,2026-07-23T16:22:19Z,2026-07-27T16:58:47Z,178,0,0,True
+https://github.com/SaiSamyukthVemuri/Hone/pull/453,claude-code,Anthropic,Codex review,cross-vendor,2026-07,2026-07-19T03:55:15Z,2026-07-19T04:15:23Z,86,0,0,True
+https://github.com/jukkan/vibes/pull/35,claude-code,Anthropic,Codex review,cross-vendor,2026-08,2026-08-07T11:38:29Z,2026-08-07T11:39:29Z,904,2,0,True
+https://github.com/hika019/Otspot/pull/36,claude-code,Anthropic,Codex review,cross-vendor,2026-08,2026-08-12T07:41:35Z,2026-08-12T14:30:32Z,2,0,0,True
+https://github.com/mikwiseman/openramble/pull/18,claude-code,Anthropic,Codex review,cross-vendor,2026-08,2026-08-13T11:17:45Z,2026-08-13T11:27:39Z,68,19,0,True
+https://github.com/astra-void/vela-rbxts/pull/15,claude-code,Anthropic,Codex review,cross-vendor,2026-08,2026-08-02T17:08:40Z,2026-08-02T17:10:23Z,306,5,0,True
+https://github.com/permissionlesstech/bitchat/pull/1662,claude-code,Anthropic,Codex review,cross-vendor,2026-08,2026-08-11T07:48:54Z,2026-11-29T00:02:52Z,431,37325,2,True
+https://github.com/nedsnodes/nedsnodes/pull/159,claude-code,Anthropic,Codex review,cross-vendor,2026-08,2026-08-23T23:56:00Z,2026-08-29T04:05:07Z,78,2,1,False
+https://github.com/nedsnodes/nedsnodes/pull/125,claude-code,Anthropic,Codex review,cross-vendor,2026-08,2026-08-22T04:51:45Z,2026-08-22T04:54:21Z,1,2,1,False
+https://github.com/nedsnodes/nedsnodes/pull/102,claude-code,Anthropic,Codex review,cross-vendor,2026-08,2026-08-19T19:03:57Z,2026-08-19T19:53:09Z,269,2,1,False
+https://github.com/nitithornct-ops/APP-IT-LIFE/pull/25,claude-code,Anthropic,Codex review,cross-vendor,2026-08,2026-08-28T07:52:23Z,2026-08-28T08:09:13Z,409,0,0,True
+https://github.com/nitithornct-ops/APP-IT-LIFE/pull/24,claude-code,Anthropic,Codex review,cross-vendor,2026-08,2026-08-28T04:16:00Z,2026-08-28T04:23:30Z,1438,0,0,True
+https://github.com/techcorp-DevApps/memoir/pull/15,claude-code,Anthropic,Codex review,cross-vendor,2026-09,2026-09-09T03:50:04Z,2026-12-03T08:03:43Z,0,0,0,True
+https://github.com/Cognilogical/NeuroStrata/pull/25,claude-code,Anthropic,Codex review,cross-vendor,2026-09,2026-09-14T17:16:53Z,2026-09-15T21:32:41Z,6695,10,0,False
+https://github.com/JordiParraCrespo/oppenheimer/pull/3,claude-code,Anthropic,Codex review,cross-vendor,2026-09,2026-09-12T07:54:05Z,2026-09-13T18:50:34Z,551,3,0,True
+https://github.com/ardamayk/harmony/pull/134,claude-code,Anthropic,Codex review,cross-vendor,2026-09,2026-09-07T08:41:50Z,2026-09-07T09:41:24Z,5465,1,0,True
+https://github.com/ardamayk/harmony/pull/141,claude-code,Anthropic,Codex review,cross-vendor,2026-09,2026-09-12T22:31:10Z,2026-09-12T23:14:48Z,9039,1,0,True
+https://github.com/SkillsetMind-app/skillset-foundation/pull/425,claude-code,Anthropic,Codex review,cross-vendor,2026-09,2026-09-24T17:34:27Z,2026-09-24T19:48:13Z,626,0,0,True
+https://github.com/claritylabs-inc/cl-sdk/pull/12,claude-code,Anthropic,Codex review,cross-vendor,2026-09,2026-09-24T21:13:11Z,2026-12-01T22:46:25Z,96,1,0,True
+https://github.com/DesyProject/desyp-event/pull/2,claude-code,Anthropic,Codex review,cross-vendor,2026-09,2026-09-23T12:19:03Z,2026-09-23T12:26:27Z,27,0,0,True
+https://github.com/SkillsetMind-app/skillset-foundation/pull/426,claude-code,Anthropic,Codex review,cross-vendor,2026-09,2026-09-24T19:43:43Z,2026-09-24T19:55:05Z,12,0,0,True
+https://github.com/Nosdave/OpenClawHomeAssistant/pull/1,claude-code,Anthropic,Codex review,cross-vendor,2026-09,2026-09-27T20:14:12Z,2026-09-27T22:22:52Z,2295,0,0,True
+https://github.com/Organized-AI/a1-scout/pull/4,claude-code,Anthropic,Codex review,cross-vendor,2026-10,2026-10-12T22:59:04Z,2026-12-08T11:54:36Z,6135,0,0,True
+https://github.com/Gyoungwe/Drone/pull/97,claude-code,Anthropic,Codex review,cross-vendor,2026-10,2026-10-08T15:39:44Z,2026-10-08T15:49:21Z,166,0,0,True
+https://github.com/flemops/alimconfiance-archive/pull/1,claude-code,Anthropic,Codex review,cross-vendor,2026-10,2026-10-06T20:31:28Z,2026-12-05T13:44:54Z,4,0,0,True
+https://github.com/Iyessiha/BetOracle/pull/4,claude-code,Anthropic,Codex review,cross-vendor,2026-10,2026-10-07T12:26:23Z,2026-12-09T00:17:17Z,929,0,0,True
+https://github.com/fezzlk/mahjong-manager-bot/pull/285,claude-code,Anthropic,Codex review,cross-vendor,2026-10,2026-10-11T15:26:15Z,2026-12-10T01:57:41Z,5,1,0,True
+https://github.com/SeanPVera/LumenDesk/pull/138,claude-code,Anthropic,Codex review,cross-vendor,2026-10,2026-10-15T07:49:19Z,2026-10-15T08:20:42Z,3700,1,0,True
+https://github.com/regen-network/regen-data-standards/pull/98,claude-code,Anthropic,Codex review,cross-vendor,2026-10,2026-10-15T16:07:39Z,2026-12-03T17:47:08Z,3,7,1,False
+https://github.com/kidame/Prospect/pull/136,claude-code,Anthropic,Codex review,cross-vendor,2026-10,2026-10-15T23:40:41Z,2026-11-19T09:11:01Z,61,0,0,True
+https://github.com/vodolivan95/play-your-life/pull/113,claude-code,Anthropic,Codex review,cross-vendor,2026-10,2026-10-15T07:11:16Z,2026-10-15T07:14:55Z,21,0,0,True
+https://github.com/Youkjooyoung/stock-dashboard-backend/pull/8,claude-code,Anthropic,Codex review,cross-vendor,2026-10,2026-10-15T06:21:46Z,2026-10-15T06:25:53Z,26,0,0,True
+https://github.com/JacobPEvans-OG/.github/pull/74,claude-code,Anthropic,Copilot review,cross-vendor,2026-03,2026-03-06T12:49:09Z,2026-03-06T13:19:01Z,21,0,0,True
+https://github.com/uberblick-ai/skills/pull/1,claude-code,Anthropic,Copilot review,cross-vendor,2026-03,2026-03-07T06:25:46Z,2026-03-07T09:51:16Z,304,5,0,True
+https://github.com/timeplus-io/proton/pull/1126,claude-code,Anthropic,Copilot review,cross-vendor,2026-03,2026-03-10T13:33:12Z,2026-03-11T08:20:30Z,4499,2292,1,True
+https://github.com/oarepo/oarepo-workflows/pull/48,claude-code,Anthropic,Copilot review,cross-vendor,2026-03,2026-03-13T08:27:44Z,2026-04-20T12:49:06Z,2,0,1,False
+https://github.com/mbryzek/apibuilder-ui/pull/10,claude-code,Anthropic,Copilot review,cross-vendor,2026-03,2026-03-03T20:27:17Z,2026-03-03T20:41:30Z,17,0,0,True
+https://github.com/GabrielCoetzee/Discord-AI-Bot-Monoco/pull/5,claude-code,Anthropic,Copilot review,cross-vendor,2026-03,2026-03-18T12:46:50Z,2026-03-18T13:56:13Z,2372,1,0,True
+https://github.com/samm-the-dev/adventuretime-transcripts/pull/5,claude-code,Anthropic,Copilot review,cross-vendor,2026-03,2026-03-21T18:41:31Z,2026-12-04T15:31:59Z,7371,0,0,True
+https://github.com/mbryzek/apibuilder-ui/pull/19,claude-code,Anthropic,Copilot review,cross-vendor,2026-03,2026-03-27T23:02:25Z,2026-03-27T23:28:42Z,72,0,0,True
+https://github.com/linuxfoundation/lfx-self-serve/pull/349,claude-code,Anthropic,Copilot review,cross-vendor,2026-03,2026-03-19T23:35:22Z,2026-03-26T20:46:42Z,2414,19,1,True
+https://github.com/linuxfoundation/lfx-self-serve/pull/348,claude-code,Anthropic,Copilot review,cross-vendor,2026-03,2026-03-19T23:33:27Z,2026-03-26T20:33:19Z,1231,19,1,True
+https://github.com/lbliii/milo-cli/pull/39,claude-code,Anthropic,Copilot review,cross-vendor,2026-04,2026-04-12T15:23:41Z,2026-12-11T13:23:39Z,29,2,0,True
+https://github.com/sinclapa/ccDiary/pull/73,claude-code,Anthropic,Copilot review,cross-vendor,2026-04,2026-04-07T01:56:53Z,2026-04-07T19:43:49Z,1459,0,0,True
+https://github.com/sinclapa/ccDiary/pull/77,claude-code,Anthropic,Copilot review,cross-vendor,2026-04,2026-04-08T01:03:47Z,2026-04-08T12:07:12Z,1196,0,0,True
+https://github.com/andrew-bierman/hare/pull/340,claude-code,Anthropic,Copilot review,cross-vendor,2026-04,2026-04-11T03:28:07Z,2026-12-07T04:28:39Z,2,0,0,True
+https://github.com/sinclapa/ccDiary/pull/69,claude-code,Anthropic,Copilot review,cross-vendor,2026-04,2026-04-05T22:10:08Z,2026-04-05T22:21:58Z,19,0,0,True
+https://github.com/sinclapa/ccDiary/pull/100,claude-code,Anthropic,Copilot review,cross-vendor,2026-04,2026-04-20T02:20:48Z,2026-04-20T02:21:12Z,29,0,0,True
+https://github.com/mbryzek/lib-cipher/pull/2,claude-code,Anthropic,Copilot review,cross-vendor,2026-04,2026-04-26T12:54:50Z,2026-04-26T14:40:34Z,2,0,0,True
+https://github.com/sinclapa/ccDiary/pull/105,claude-code,Anthropic,Copilot review,cross-vendor,2026-04,2026-04-27T23:23:31Z,2026-04-27T23:38:49Z,201,0,0,True
+https://github.com/mbryzek/lib-query/pull/2,claude-code,Anthropic,Copilot review,cross-vendor,2026-04,2026-04-24T15:29:00Z,2026-04-24T18:24:42Z,6,0,0,True
+https://github.com/mbryzek/lib-cipher/pull/1,claude-code,Anthropic,Copilot review,cross-vendor,2026-04,2026-04-24T15:29:14Z,2026-04-24T18:24:46Z,8,0,0,True
+https://github.com/linuxfoundation/lfx-self-serve/pull/699,claude-code,Anthropic,Copilot review,cross-vendor,2026-05,2026-05-13T05:28:00Z,2026-05-13T14:45:40Z,266,19,1,True
+https://github.com/zenon-network/go-zenon/pull/57,claude-code,Anthropic,Copilot review,cross-vendor,2026-05,2026-05-02T13:56:55Z,2026-07-02T20:47:32Z,179,26,1,False
+https://github.com/mbryzek/lib-cipher/pull/5,claude-code,Anthropic,Copilot review,cross-vendor,2026-05,2026-05-02T12:31:44Z,2026-05-02T12:58:36Z,2,0,0,True
+https://github.com/mbryzek/lib-query/pull/3,claude-code,Anthropic,Copilot review,cross-vendor,2026-05,2026-05-02T12:31:39Z,2026-05-02T12:58:39Z,2,0,0,True
+https://github.com/sinclapa/ccDiary/pull/106,claude-code,Anthropic,Copilot review,cross-vendor,2026-05,2026-05-10T01:08:03Z,2026-05-10T01:23:48Z,1701,0,0,True
+https://github.com/sinclapa/ccDiary/pull/113,claude-code,Anthropic,Copilot review,cross-vendor,2026-05,2026-05-17T13:00:53Z,2026-05-17T17:02:04Z,14,0,0,True
+https://github.com/linuxfoundation/lfx-self-serve/pull/744,claude-code,Anthropic,Copilot review,cross-vendor,2026-05,2026-05-21T00:22:35Z,2026-05-22T20:01:33Z,93,19,1,False
+https://github.com/sinclapa/ccDiary/pull/112,claude-code,Anthropic,Copilot review,cross-vendor,2026-05,2026-05-16T23:50:20Z,2026-05-17T12:49:50Z,2203,0,0,True
+https://github.com/sinclapa/ccDiary/pull/111,claude-code,Anthropic,Copilot review,cross-vendor,2026-05,2026-05-16T12:31:35Z,2026-05-16T12:40:16Z,1229,0,0,True
+https://github.com/sinclapa/ccDiary/pull/110,claude-code,Anthropic,Copilot review,cross-vendor,2026-05,2026-05-15T02:56:18Z,2026-05-15T23:32:44Z,926,0,0,True
+https://github.com/linuxfoundation/lfx-self-serve/pull/869,claude-code,Anthropic,Copilot review,cross-vendor,2026-06,2026-06-03T16:06:38Z,2026-06-03T19:36:57Z,36,19,1,True
+https://github.com/zncdatadev/commons-operator/pull/290,claude-code,Anthropic,Copilot review,cross-vendor,2026-06,2026-06-07T10:32:45Z,2026-12-06T15:18:48Z,22,2,0,True
+https://github.com/mbryzek/lib-ai/pull/13,claude-code,Anthropic,Copilot review,cross-vendor,2026-06,2026-06-10T12:05:54Z,2026-06-10T12:07:57Z,2,0,0,True
+https://github.com/mbryzek/lib-ai/pull/12,claude-code,Anthropic,Copilot review,cross-vendor,2026-06,2026-06-04T12:04:38Z,2026-06-04T14:11:09Z,2,0,0,True
+https://github.com/andreibesleaga/GABBE/pull/11,claude-code,Anthropic,Copilot review,cross-vendor,2026-06,2026-06-11T16:36:37Z,2026-06-11T16:37:57Z,104,24,0,True
+https://github.com/MichaelLeeHobbs/staticchaos-docker/pull/29,claude-code,Anthropic,Copilot review,cross-vendor,2026-06,2026-06-28T02:32:36Z,2026-06-28T02:32:38Z,84,3,0,True
+https://github.com/MichaelLeeHobbs/staticchaos-docker/pull/31,claude-code,Anthropic,Copilot review,cross-vendor,2026-06,2026-06-28T02:56:28Z,2026-06-28T02:56:33Z,5,3,0,True
+https://github.com/MichaelLeeHobbs/staticchaos-docker/pull/28,claude-code,Anthropic,Copilot review,cross-vendor,2026-06,2026-06-28T02:32:30Z,2026-06-28T02:32:32Z,51,3,0,True
+https://github.com/MichaelLeeHobbs/staticchaos-docker/pull/32,claude-code,Anthropic,Copilot review,cross-vendor,2026-06,2026-06-28T03:10:53Z,2026-06-28T03:11:06Z,79,3,0,True
+https://github.com/MichaelLeeHobbs/staticchaos-docker/pull/30,claude-code,Anthropic,Copilot review,cross-vendor,2026-06,2026-06-28T02:34:10Z,2026-06-28T02:54:08Z,213,3,0,True
+https://github.com/RaceFlowECI/raceflow-realtime-service/pull/3,claude-code,Anthropic,Copilot review,cross-vendor,2026-07,2026-07-06T04:17:35Z,2026-07-06T04:21:34Z,84,1,0,True
+https://github.com/johnhenry/mcp-query/pull/7,claude-code,Anthropic,Copilot review,cross-vendor,2026-07,2026-07-05T20:23:52Z,2026-07-05T20:27:13Z,8,1,0,True
+https://github.com/RaceFlowECI/raceflow-realtime-service/pull/2,claude-code,Anthropic,Copilot review,cross-vendor,2026-07,2026-07-06T03:27:17Z,2026-07-06T04:15:53Z,101,1,0,True
+https://github.com/Anselmoo/repo-release-tools/pull/158,claude-code,Anthropic,Copilot review,cross-vendor,2026-07,2026-07-11T06:00:30Z,2026-07-11T10:02:14Z,32,2,0,True
+https://github.com/sh1nj1/collavre/pull/1365,claude-code,Anthropic,Copilot review,cross-vendor,2026-07,2026-07-11T07:44:22Z,2026-07-12T01:58:34Z,732,14,0,True
+https://github.com/SolaceLabs/solace-tryme-cli/pull/76,claude-code,Anthropic,Copilot review,cross-vendor,2026-07,2026-07-27T14:59:09Z,2026-08-28T19:49:38Z,94,12,1,False
+https://github.com/MichaelLeeHobbs/mirthless/pull/44,claude-code,Anthropic,Copilot review,cross-vendor,2026-07,2026-07-15T12:46:53Z,2026-10-26T21:53:45Z,108,3,0,True
+https://github.com/RaceFlowECI/raceflow-observability/pull/17,claude-code,Anthropic,Copilot review,cross-vendor,2026-07,2026-07-21T06:45:45Z,2026-12-10T23:34:02Z,35,1,0,True
+https://github.com/Aswincloud/ttnn-ops-coverage/pull/56,claude-code,Anthropic,Copilot review,cross-vendor,2026-07,2026-07-25T10:29:13Z,2026-08-18T09:24:47Z,21,0,1,True
+https://github.com/QuantEcon/lecture-python-programming/pull/581,claude-code,Anthropic,Copilot review,cross-vendor,2026-07,2026-07-18T01:25:06Z,2026-07-20T10:04:12Z,2,78,0,True
+https://github.com/agathonapp/fuime/pull/19,claude-code,Anthropic,Copilot review,cross-vendor,2026-08,2026-08-02T20:58:44Z,2026-08-02T21:25:45Z,1532,1,0,True
+https://github.com/aryangorde8/TRADINGVIEW_INDICATOR/pull/2,claude-code,Anthropic,Copilot review,cross-vendor,2026-08,2026-08-03T19:45:22Z,2026-08-03T19:51:42Z,95,0,0,True
+https://github.com/leancodepl/patrol/pull/3234,claude-code,Anthropic,Copilot review,cross-vendor,2026-08,2026-08-13T10:16:52Z,2026-11-28T00:51:09Z,455,1464,1,True
+https://github.com/unmukto-org/obadh_engine/pull/35,claude-code,Anthropic,Copilot review,cross-vendor,2026-08,2026-08-09T20:39:10Z,2026-08-09T20:43:05Z,125,11,0,True
+https://github.com/agathonapp/fuime/pull/4,claude-code,Anthropic,Copilot review,cross-vendor,2026-08,2026-08-01T19:18:58Z,2026-08-01T19:20:02Z,92,1,0,True
+https://github.com/jules-crevoisier/cal-iut/pull/19,claude-code,Anthropic,Copilot review,cross-vendor,2026-08,2026-08-28T19:09:15Z,2026-08-28T19:09:18Z,39,1,0,True
+https://github.com/jules-crevoisier/cal-iut/pull/15,claude-code,Anthropic,Copilot review,cross-vendor,2026-08,2026-08-28T16:47:23Z,2026-08-28T16:47:30Z,59,1,0,True
+https://github.com/zustandjs/zustand-website/pull/4,claude-code,Anthropic,Copilot review,cross-vendor,2026-08,2026-08-25T00:07:32Z,2026-08-25T13:18:04Z,112,0,0,True
+https://github.com/jules-crevoisier/cal-iut/pull/2,claude-code,Anthropic,Copilot review,cross-vendor,2026-08,2026-08-28T10:26:05Z,2026-08-28T10:26:51Z,119,1,0,True
+https://github.com/oarepo/oarepo-theme/pull/18,claude-code,Anthropic,Copilot review,cross-vendor,2026-08,2026-08-28T07:08:13Z,2026-08-31T08:49:10Z,4,0,1,False
+https://github.com/Guilhem-Bonnet/llm-voice/pull/53,claude-code,Anthropic,Copilot review,cross-vendor,2026-09,2026-09-12T17:31:25Z,2026-09-12T17:31:28Z,56,0,0,True
+https://github.com/shuakyle21/tesda-compliance-manager/pull/200,claude-code,Anthropic,Copilot review,cross-vendor,2026-09,2026-09-03T17:29:34Z,2026-09-03T17:42:00Z,3,0,0,True
+https://github.com/inherent-prime/inherent/pull/372,claude-code,Anthropic,Copilot review,cross-vendor,2026-09,2026-09-09T14:51:34Z,2026-09-11T00:36:18Z,12,6,1,False
+https://github.com/Baggio200cn/course-designer/pull/6,claude-code,Anthropic,Copilot review,cross-vendor,2026-09,2026-09-13T04:44:40Z,2026-09-13T04:44:45Z,67,0,0,True
+https://github.com/jumpjump1910/a-good-fellow/pull/9,claude-code,Anthropic,Copilot review,cross-vendor,2026-09,2026-09-14T01:58:08Z,2026-09-14T02:11:00Z,148,1,0,True
+https://github.com/craigm26/duckbatch/pull/6,claude-code,Anthropic,Copilot review,cross-vendor,2026-09,2026-09-28T18:40:48Z,2026-09-28T18:41:07Z,6,1,0,True
+https://github.com/enrichmeai/penstock/pull/56,claude-code,Anthropic,Copilot review,cross-vendor,2026-09,2026-09-26T17:26:55Z,2026-09-27T06:04:17Z,6,0,0,True
+https://github.com/craigm26/duckbatch/pull/3,claude-code,Anthropic,Copilot review,cross-vendor,2026-09,2026-09-25T05:28:19Z,2026-09-25T05:28:22Z,46,1,0,True
+https://github.com/craigm26/duckbatch/pull/4,claude-code,Anthropic,Copilot review,cross-vendor,2026-09,2026-09-25T05:30:26Z,2026-09-25T05:30:29Z,50,1,0,True
+https://github.com/enrichmeai/penstock/pull/58,claude-code,Anthropic,Copilot review,cross-vendor,2026-09,2026-09-27T16:26:01Z,2026-09-28T20:50:40Z,27,0,0,True
+https://github.com/abartov/benyehuda-cases-server/pull/123,claude-code,Anthropic,Copilot review,cross-vendor,2026-10,2026-10-14T16:50:31Z,2026-10-14T16:59:34Z,23,0,0,True
+https://github.com/0xadityaa/Portfolio/pull/124,claude-code,Anthropic,Copilot review,cross-vendor,2026-10,2026-10-10T05:46:19Z,2026-10-10T05:47:09Z,23,0,0,True
+https://github.com/0xadityaa/Portfolio/pull/97,claude-code,Anthropic,Copilot review,cross-vendor,2026-10,2026-10-10T01:23:53Z,2026-10-10T01:24:58Z,116,0,0,True
+https://github.com/0xadityaa/Portfolio/pull/101,claude-code,Anthropic,Copilot review,cross-vendor,2026-10,2026-10-10T01:36:24Z,2026-10-10T01:37:18Z,24,0,0,True
+https://github.com/craigm26/RobotRegistryFoundation/pull/140,claude-code,Anthropic,Copilot review,cross-vendor,2026-10,2026-10-13T21:59:31Z,2026-12-08T05:38:01Z,4,1,0,True
+https://github.com/kennypassenier/kp-themes-jellyfin/pull/2,claude-code,Anthropic,Copilot review,cross-vendor,2026-10,2026-10-15T02:42:21Z,2026-12-03T13:26:37Z,42,0,0,True
+https://github.com/cellgeni/adata-cli/pull/41,claude-code,Anthropic,Copilot review,cross-vendor,2026-10,2026-10-15T12:22:26Z,2026-10-15T12:32:24Z,17,10,0,True
+https://github.com/fourz/RVNKQuests/pull/23,claude-code,Anthropic,Copilot review,cross-vendor,2026-10,2026-10-15T02:29:57Z,2026-11-22T02:38:00Z,4723,0,0,True
+https://github.com/enrichmeai/cistern/pull/226,claude-code,Anthropic,Copilot review,cross-vendor,2026-10,2026-10-15T08:03:10Z,2026-10-15T10:57:09Z,120,0,0,True
+https://github.com/enrichmeai/penstock/pull/159,claude-code,Anthropic,Copilot review,cross-vendor,2026-10,2026-10-15T08:03:05Z,2026-10-15T10:57:04Z,116,0,0,True
+https://github.com/Comfy-Org/ComfyUI_frontend/pull/9744,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-03,2026-03-11T14:32:53Z,2026-03-13T09:49:18Z,1553,2157,1,True
+https://github.com/Comfy-Org/ComfyUI_frontend/pull/9527,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-03,2026-03-07T11:54:33Z,2026-03-10T23:34:57Z,178,2157,1,True
+https://github.com/eurusik/ratingo/pull/71,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-03,2026-03-12T16:18:28Z,2026-03-12T17:04:43Z,118,37,0,True
+https://github.com/KhanShaheb34/portfolio/pull/14,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-03,2026-03-10T11:20:40Z,2026-03-10T15:45:58Z,545,0,0,True
+https://github.com/Comfy-Org/ComfyUI_frontend/pull/9467,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-03,2026-03-06T12:31:08Z,2026-03-13T14:49:43Z,244,2157,1,True
+https://github.com/maximhq/bifrost/pull/2188,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-03,2026-03-20T19:04:51Z,2026-03-20T19:27:30Z,3,10370,1,False
+https://github.com/nutthouse/tutti/pull/115,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-03,2026-03-22T18:53:02Z,2026-03-22T19:09:51Z,81,135,0,True
+https://github.com/ChangemakerStudios/swarmpit/pull/9,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-03,2026-03-26T05:08:45Z,2026-03-26T05:21:17Z,4,9,0,True
+https://github.com/convex/agent/pull/236,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-03,2026-03-19T04:29:28Z,2026-03-19T04:59:57Z,69,363,0,True
+https://github.com/adamflagg/kindred/pull/735,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-03,2026-03-20T19:01:17Z,2026-03-20T19:15:54Z,59,2,0,True
+https://github.com/MONEI/connect-payment-integration-monei/pull/19,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-04,2026-04-12T08:26:48Z,2026-04-12T08:30:27Z,140,1,0,True
+https://github.com/containers/podman-desktop-extension-ai-lab/pull/4377,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-04,2026-04-09T05:31:42Z,2026-12-07T02:55:15Z,308,305,2,True
+https://github.com/eurusik/ratingo/pull/88,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-04,2026-04-01T05:17:47Z,2026-04-01T05:22:48Z,13,37,0,True
+https://github.com/akeylesslabs/custom-producer/pull/11,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-04,2026-04-12T11:11:18Z,2026-11-24T15:23:58Z,199,0,1,False
+https://github.com/hypercerts-org/documentation/pull/117,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-04,2026-04-08T21:23:34Z,2026-04-08T21:30:36Z,47,2,0,True
+https://github.com/opendatahub-io/odh-konflux-central/pull/284,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-04,2026-04-16T21:57:48Z,2026-04-16T23:13:52Z,3,2,0,True
+https://github.com/welshDog/HyperCode-V2.4/pull/84,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-04,2026-04-16T21:48:24Z,2026-04-17T21:16:02Z,1808,6,0,True
+https://github.com/coji/upflow/pull/313,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-04,2026-04-18T08:24:38Z,2026-04-18T08:58:10Z,311,5,0,True
+https://github.com/mnemcik/consigliere/pull/14,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-04,2026-04-24T12:05:34Z,2026-04-24T13:37:07Z,829,10,0,True
+https://github.com/5queezer/chartgen/pull/54,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-04,2026-04-16T18:34:06Z,2026-04-16T18:38:12Z,170,2,0,True
+https://github.com/Dzarlax-AI/health-sync/pull/1,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-05,2026-05-07T12:38:59Z,2026-05-07T13:15:21Z,189,1,0,True
+https://github.com/GRCEngClub/cgep-labs/pull/8,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-05,2026-05-03T20:35:54Z,2026-12-03T15:27:34Z,14,25,0,False
+https://github.com/Pinut1/TouHou_-Bullet_Rhapsody/pull/11,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-05,2026-05-12T08:53:21Z,2026-11-30T23:11:25Z,27602,0,0,True
+https://github.com/Dzarlax-AI/health_dashboard/pull/51,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-05,2026-05-13T08:22:59Z,2026-05-13T10:36:02Z,825,2,0,True
+https://github.com/Comfy-Org/ComfyUI_frontend/pull/12276,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-05,2026-05-14T20:08:47Z,2026-09-27T23:55:14Z,75,2157,1,True
+https://github.com/truvhq/demo-android/pull/22,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-05,2026-05-20T12:07:21Z,2026-05-20T17:56:10Z,2,1,1,True
+https://github.com/lecaotanloc289/ecommerce-system/pull/1,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-05,2026-05-21T02:26:06Z,2026-12-04T15:05:12Z,164016,0,0,True
+https://github.com/WisrightProjects/Ticket-Management-System/pull/15,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-05,2026-05-22T08:45:06Z,2026-12-03T05:13:16Z,702,0,0,False
+https://github.com/unraid/community.applications/pull/44,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-05,2026-05-19T04:34:18Z,2026-05-21T04:26:00Z,15,7,0,True
+https://github.com/GeiserX/CashPilot/pull/64,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-05,2026-05-23T14:39:50Z,2026-05-23T15:32:46Z,1283,93,0,True
+https://github.com/silverfin/bso_github_actions/pull/26,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-06,2026-06-03T12:58:25Z,2026-06-03T13:12:42Z,6,0,0,True
+https://github.com/Dreighto/sully-backend/pull/66,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-06,2026-06-12T05:49:24Z,2026-06-12T05:52:30Z,100,0,0,True
+https://github.com/k8sstormcenter/bob/pull/134,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-06,2026-06-01T21:45:22Z,2026-06-03T11:56:17Z,548,12,0,True
+https://github.com/Dreighto/sully-backend/pull/60,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-06,2026-06-11T21:53:49Z,2026-06-11T22:02:44Z,736,0,0,True
+https://github.com/chrisanahq/safe_harbours/pull/10,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-06,2026-06-11T21:23:07Z,2026-06-11T21:26:29Z,16,0,0,True
+https://github.com/michelangelo-ai/michelangelo/pull/1324,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-06,2026-06-16T16:55:44Z,2026-12-11T18:39:04Z,546,279,1,True
+https://github.com/KalleoPinheiro/blog.kalleopinheiro.dev/pull/110,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-06,2026-06-17T11:28:42Z,2026-06-17T18:02:03Z,119,0,0,True
+https://github.com/dotH3/blog/pull/2,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-06,2026-06-26T23:28:48Z,2026-06-26T23:34:04Z,73,0,0,True
+https://github.com/Mantequilla-Soft/hivesnaps/pull/232,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-06,2026-06-19T00:42:25Z,2026-06-19T00:45:57Z,3,11,0,True
+https://github.com/Arjav1512/ChessMate-Tool/pull/25,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-06,2026-06-23T11:30:14Z,2026-06-23T11:47:39Z,69,0,0,True
+https://github.com/codyjohnsontx/ctxconnect/pull/6,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-07,2026-07-11T00:17:41Z,2026-07-11T05:24:56Z,4996,0,0,True
+https://github.com/RocketChat/Rocket.Chat/pull/41357,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-07,2026-07-14T00:22:20Z,2026-07-14T14:59:39Z,17,46561,1,False
+https://github.com/VoidstarSolutions/datamancer/pull/12,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-07,2026-07-03T19:39:48Z,2026-07-03T20:37:15Z,1370,0,0,True
+https://github.com/unraid/community.applications/pull/120,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-07,2026-07-11T07:18:13Z,2026-07-12T04:50:17Z,106,7,0,True
+https://github.com/c0d3ster/Fractaleyez/pull/132,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-07,2026-07-12T22:12:43Z,2026-07-12T22:43:00Z,13,15,0,True
+https://github.com/earlyprototype/lucier-gpt2-activ-tensor-reson-experiments/pull/18,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-07,2026-07-22T07:47:55Z,2026-07-22T19:51:33Z,52,1,0,True
+https://github.com/dmytro-yemelianov/upyr/pull/19,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-07,2026-07-18T12:03:15Z,2026-07-18T13:23:56Z,1326,7,0,True
+https://github.com/k8sstormcenter/bob/pull/156,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-07,2026-07-23T10:53:11Z,2026-07-25T13:49:32Z,249,12,0,True
+https://github.com/earlyprototype/lucier-gpt2-activ-tensor-reson-experiments/pull/16,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-07,2026-07-21T17:49:11Z,2026-07-22T07:47:53Z,557,1,0,True
+https://github.com/deployhq/pr-radar/pull/30,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-07,2026-07-22T05:03:50Z,2026-11-24T07:08:23Z,1,14,0,True
+https://github.com/k8sstormcenter/bob/pull/184,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-08,2026-08-03T19:07:28Z,2026-08-04T06:56:46Z,40,12,0,False
+https://github.com/Buzzvil/Specs/pull/14,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-08,2026-08-11T13:21:51Z,2026-08-11T13:23:21Z,13,0,0,True
+https://github.com/1-TB/selfhosted-catalog/pull/79,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-08,2026-08-09T12:31:15Z,2026-08-09T12:32:16Z,64,0,0,True
+https://github.com/theexperiencecompany/gaia/pull/960,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-08,2026-08-10T15:21:33Z,2026-08-10T15:30:38Z,6,338,0,True
+https://github.com/lnccbrown/HSSM/pull/1162,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-08,2026-08-11T23:34:50Z,2026-11-28T17:35:48Z,10610,133,0,False
+https://github.com/OpenResilienceInitiative/ORISO-Frontend/pull/1118,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-08,2026-08-16T20:13:12Z,2026-08-16T21:44:44Z,3,2,1,False
+https://github.com/adamaslan/signals-app/pull/14,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-08,2026-08-20T02:19:45Z,2026-08-20T02:25:16Z,447,0,0,True
+https://github.com/VerdigrisAI/hermes-agent/pull/9,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-08,2026-08-16T17:45:11Z,2026-09-24T05:48:50Z,54,0,0,True
+https://github.com/teslamint/compound-loop/pull/26,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-08,2026-08-25T21:59:05Z,2026-08-25T22:59:38Z,1004,0,0,True
+https://github.com/gitroomhq/postiz-docs/pull/243,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-08,2026-08-28T02:45:01Z,2026-10-05T04:19:10Z,6,54,0,True
+https://github.com/maximhq/bifrost/pull/6776,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-09,2026-09-02T19:29:36Z,2026-09-03T08:12:03Z,5,10370,1,False
+https://github.com/TiendaNube/nimbus-patterns/pull/199,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-09,2026-09-14T19:30:20Z,2026-09-17T18:34:25Z,123,4,1,True
+https://github.com/cameronsjo/bosun/pull/665,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-09,2026-09-10T01:51:08Z,2026-09-10T02:04:35Z,5,1,0,True
+https://github.com/grimwm/ansible/pull/4,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-09,2026-09-06T02:39:04Z,2026-09-06T04:25:30Z,114,0,0,True
+https://github.com/chadluo/model-watch/pull/8,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-09,2026-09-14T09:12:32Z,2026-09-15T01:24:48Z,1,0,0,True
+https://github.com/michalprusek/BSMarker/pull/21,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-09,2026-09-23T10:31:59Z,2026-12-11T23:20:44Z,105,0,0,True
+https://github.com/pmark/arcadia/pull/402,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-09,2026-09-19T14:16:19Z,2026-09-19T14:23:33Z,9,1,0,True
+https://github.com/pmark/arcadia/pull/400,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-09,2026-09-19T13:29:02Z,2026-09-19T14:12:27Z,16,1,0,True
+https://github.com/pmark/arcadia/pull/467,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-09,2026-09-21T18:22:31Z,2026-09-21T18:27:26Z,0,1,0,True
+https://github.com/pmark/arcadia/pull/753,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-09,2026-09-28T19:15:55Z,2026-09-28T19:49:57Z,109,1,0,True
+https://github.com/ZoePorta/wishin/pull/113,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-10,2026-10-03T11:08:02Z,2026-10-03T13:40:42Z,387,1,0,True
+https://github.com/pmark/arcadia/pull/1298,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-10,2026-10-12T08:18:06Z,2026-10-12T13:49:59Z,18,1,0,True
+https://github.com/masseater/masseater.dev/pull/80,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-10,2026-10-13T05:29:50Z,2026-10-13T05:39:01Z,9,0,0,True
+https://github.com/SharpMUSH/SharpMUSH.Docs/pull/18,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-10,2026-10-08T18:55:01Z,2026-10-08T19:13:56Z,22,1,0,True
+https://github.com/egeominotti/bunqueue-dashboard/pull/59,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-10,2026-10-10T12:58:48Z,2026-10-22T11:45:51Z,46,20,0,False
+https://github.com/SharpMUSH/SharpMUSH.Docs/pull/47,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-10,2026-10-15T02:29:59Z,2026-10-15T03:33:38Z,128,1,0,True
+https://github.com/nuncaeslupus/drawspec/pull/130,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-10,2026-10-15T18:55:34Z,2026-10-15T19:24:58Z,121,1,0,True
+https://github.com/SharpMUSH/SharpMUSH.Docs/pull/91,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-10,2026-10-15T10:08:18Z,2026-10-15T16:53:37Z,351,1,0,True
+https://github.com/SharpMUSH/SharpMUSH.Docs/pull/53,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-10,2026-10-15T04:17:11Z,2026-10-15T04:22:05Z,381,1,0,True
+https://github.com/SharpMUSH/SharpMUSH.Docs/pull/98,claude-code,Anthropic,CodeRabbit,cross-vendor,2026-10,2026-10-15T16:57:41Z,2026-10-15T17:51:50Z,262,1,0,True
+https://github.com/Ofoq-dev/SaaWaSaa/pull/44,claude-code,Anthropic,none,none,2026-03,2026-03-12T15:29:02Z,2026-03-12T15:29:06Z,2,0,0,True
+https://github.com/Ofoq-dev/SaaWaSaa/pull/45,claude-code,Anthropic,none,none,2026-03,2026-03-12T15:31:34Z,2026-03-12T15:31:37Z,2,0,0,True
+https://github.com/Ofoq-dev/SaaWaSaa/pull/47,claude-code,Anthropic,none,none,2026-03,2026-03-14T08:56:47Z,2026-03-14T08:56:49Z,35,0,0,True
+https://github.com/Ofoq-dev/SaaWaSaa/pull/43,claude-code,Anthropic,none,none,2026-03,2026-03-12T15:26:14Z,2026-03-12T15:26:17Z,0,0,0,True
+https://github.com/Ofoq-dev/SaaWaSaa/pull/42,claude-code,Anthropic,none,none,2026-03,2026-03-12T15:22:02Z,2026-03-12T15:22:14Z,22,0,0,True
+https://github.com/Synkope/synkope-website/pull/44,claude-code,Anthropic,none,none,2026-03,2026-03-27T22:35:49Z,2026-04-20T22:12:04Z,3,0,0,True
+https://github.com/weill-labs/amux/pull/139,claude-code,Anthropic,none,none,2026-03,2026-03-17T17:22:15Z,2026-03-17T17:24:18Z,4,36,0,True
+https://github.com/weill-labs/amux/pull/106,claude-code,Anthropic,none,none,2026-03,2026-03-16T20:47:12Z,2026-03-16T21:14:33Z,2,36,0,True
+https://github.com/AgentOptimizer/agentopt/pull/60,claude-code,Anthropic,none,none,2026-03,2026-03-23T23:51:03Z,2026-03-23T23:53:48Z,6,102,0,True
+https://github.com/weill-labs/amux/pull/160,claude-code,Anthropic,none,none,2026-03,2026-03-18T04:21:56Z,2026-03-18T04:41:07Z,23,36,0,True
+https://github.com/Ofoq-dev/SaaWaSaa/pull/48,claude-code,Anthropic,none,none,2026-04,2026-04-01T09:28:16Z,2026-04-01T09:28:23Z,3,0,0,True
+https://github.com/dweilert/mmpoaii/pull/4,claude-code,Anthropic,none,none,2026-04,2026-04-06T18:26:56Z,2026-04-06T18:27:06Z,2,0,0,True
+https://github.com/chris-nowicki/mac-setup/pull/2,claude-code,Anthropic,none,none,2026-04,2026-04-09T02:42:54Z,2026-04-09T02:43:00Z,35,0,0,True
+https://github.com/cleanunicorn/drove/pull/16,claude-code,Anthropic,none,none,2026-04,2026-04-09T22:20:24Z,2026-04-20T13:29:19Z,115,9,0,True
+https://github.com/georgefairbairn/bambino/pull/57,claude-code,Anthropic,none,none,2026-04,2026-04-19T17:10:25Z,2026-04-19T17:10:40Z,16,0,0,True
+https://github.com/moodyjmz/mcp-memory/pull/26,claude-code,Anthropic,none,none,2026-04,2026-04-25T05:18:37Z,2026-04-25T05:19:19Z,10,2,0,True
+https://github.com/moodyjmz/mcp-memory/pull/27,claude-code,Anthropic,none,none,2026-04,2026-04-25T05:28:33Z,2026-04-25T05:41:47Z,16,2,0,True
+https://github.com/georgefairbairn/bambino/pull/64,claude-code,Anthropic,none,none,2026-04,2026-04-24T15:32:34Z,2026-04-24T15:33:13Z,5,0,0,True
+https://github.com/Synkope/synkope-website/pull/76,claude-code,Anthropic,none,none,2026-04,2026-04-22T03:00:45Z,2026-04-22T03:10:58Z,42,0,0,True
+https://github.com/antoinenivard/dominionlist/pull/3,claude-code,Anthropic,none,none,2026-05,2026-05-03T18:43:52Z,2026-12-10T05:25:10Z,8,2,0,False
+https://github.com/yoonkiwoong/vocabulary/pull/19,claude-code,Anthropic,none,none,2026-05,2026-05-07T17:01:40Z,2026-05-07T17:01:46Z,4,0,0,True
+https://github.com/vicgor/jira2markdown/pull/2,claude-code,Anthropic,none,none,2026-05,2026-05-01T11:19:22Z,2026-05-01T12:53:02Z,16,0,0,True
+https://github.com/diogoap/finance-control/pull/38,claude-code,Anthropic,none,none,2026-05,2026-05-14T19:56:11Z,2026-05-14T20:16:50Z,13,0,0,True
+https://github.com/Rotorsoft/dotfiles/pull/1,claude-code,Anthropic,none,none,2026-05,2026-05-05T18:19:46Z,2026-05-06T11:54:47Z,467,1,0,True
+https://github.com/stanleyoho/Uni-Seeker/pull/69,claude-code,Anthropic,none,none,2026-05,2026-05-26T06:11:27Z,2026-05-26T06:11:34Z,28,0,0,True
+https://github.com/stanleyoho/Uni-Seeker/pull/67,claude-code,Anthropic,none,none,2026-05,2026-05-26T06:02:28Z,2026-05-26T06:02:34Z,113,0,0,True
+https://github.com/stanleyoho/Uni-Seeker/pull/66,claude-code,Anthropic,none,none,2026-05,2026-05-26T05:54:39Z,2026-05-26T05:54:45Z,156,0,0,True
+https://github.com/stanleyoho/Uni-Seeker/pull/62,claude-code,Anthropic,none,none,2026-05,2026-05-26T04:11:21Z,2026-05-26T04:11:28Z,157,0,0,True
+https://github.com/stanleyoho/Uni-Seeker/pull/68,claude-code,Anthropic,none,none,2026-05,2026-05-26T06:07:17Z,2026-05-26T06:07:24Z,62,0,0,True
+https://github.com/FlowMatrix-AI/.github/pull/7,claude-code,Anthropic,none,none,2026-06,2026-06-14T04:26:52Z,2026-06-14T04:27:07Z,29,0,0,True
+https://github.com/jasadams/flaredb/pull/69,claude-code,Anthropic,none,none,2026-06,2026-06-11T18:44:09Z,2026-06-11T18:44:15Z,333,0,0,True
+https://github.com/Meta-Psy/revmatology/pull/9,claude-code,Anthropic,none,none,2026-06,2026-06-04T07:12:52Z,2026-06-04T08:19:25Z,5,0,0,True
+https://github.com/jasadams/flaredb/pull/68,claude-code,Anthropic,none,none,2026-06,2026-06-11T18:21:52Z,2026-06-11T18:21:59Z,141,0,0,True
+https://github.com/jasadams/flaredb/pull/67,claude-code,Anthropic,none,none,2026-06,2026-06-11T18:06:50Z,2026-06-11T18:06:57Z,325,0,0,True
+https://github.com/jasonworden/mermaid-lint/pull/25,claude-code,Anthropic,none,none,2026-06,2026-06-18T15:58:16Z,2026-06-18T16:01:40Z,25,14,0,True
+https://github.com/RBBarbatos/rbbarbatos.github.io/pull/1,claude-code,Anthropic,none,none,2026-06,2026-06-23T23:01:18Z,2026-06-23T23:01:42Z,836,0,0,True
+https://github.com/programmeuris/darttrak/pull/25,claude-code,Anthropic,none,none,2026-06,2026-06-23T09:29:13Z,2026-06-23T09:30:42Z,13,0,0,True
+https://github.com/Deepak525kumar/hotel-crm/pull/82,claude-code,Anthropic,none,none,2026-06,2026-06-20T22:07:24Z,2026-06-20T22:09:36Z,202,0,0,True
+https://github.com/ardiejohnson/app-template/pull/5,claude-code,Anthropic,none,none,2026-07,2026-07-09T20:06:33Z,2026-07-09T20:06:42Z,9,0,0,True
+https://github.com/FRIKKern/barkpark/pull/1184,claude-code,Anthropic,none,none,2026-07,2026-07-06T07:52:24Z,2026-07-06T08:01:30Z,13,3,0,True
+https://github.com/FRIKKern/barkpark/pull/1183,claude-code,Anthropic,none,none,2026-07,2026-07-06T02:26:02Z,2026-07-06T02:45:57Z,112,3,0,True
+https://github.com/pchung1888/ai-skills/pull/2,claude-code,Anthropic,none,none,2026-07,2026-07-09T03:34:41Z,2026-07-09T03:35:14Z,2334,1,0,True
+https://github.com/gorgias/ai-agent-benchmark/pull/8,claude-code,Anthropic,none,none,2026-07,2026-07-04T15:23:09Z,2026-07-04T15:23:11Z,192,4,0,True
+https://github.com/phorus-group/workflows/pull/39,claude-code,Anthropic,none,none,2026-07,2026-07-22T23:02:14Z,2026-12-10T22:57:20Z,2,0,0,False
+https://github.com/yeomyeonggeori/oort/pull/742,claude-code,Anthropic,none,none,2026-07,2026-07-24T08:11:01Z,2026-07-24T08:11:06Z,14,1,0,True
+https://github.com/yeomyeonggeori/oort/pull/724,claude-code,Anthropic,none,none,2026-07,2026-07-24T05:24:12Z,2026-07-24T05:24:17Z,184,1,0,True
+https://github.com/yeomyeonggeori/oort/pull/725,claude-code,Anthropic,none,none,2026-07,2026-07-24T05:24:20Z,2026-07-24T05:24:25Z,95,1,0,True
+https://github.com/yeomyeonggeori/oort/pull/814,claude-code,Anthropic,none,none,2026-07,2026-07-26T01:14:36Z,2026-07-26T01:14:41Z,1657,1,0,True
+https://github.com/GrantHecht/hven/pull/3,claude-code,Anthropic,none,none,2026-08,2026-08-10T12:19:22Z,2026-08-13T17:02:41Z,36481,1,0,True
+https://github.com/RenzoRamosDEV/Renzo-Ramos-Portafolio/pull/8,claude-code,Anthropic,none,none,2026-08,2026-08-09T17:24:51Z,2026-08-09T17:25:46Z,183,2,0,True
+https://github.com/gabrieltan0506-prog/mvstudiopro/pull/1159,claude-code,Anthropic,none,none,2026-08,2026-08-11T07:29:44Z,2026-08-11T07:29:49Z,3,7,0,True
+https://github.com/ros-claw/rosclaw/pull/249,claude-code,Anthropic,none,none,2026-08,2026-08-05T23:12:45Z,2026-08-05T23:31:58Z,43,249,0,True
+https://github.com/ros-claw/rosclaw/pull/247,claude-code,Anthropic,none,none,2026-08,2026-08-05T16:00:01Z,2026-08-05T17:05:14Z,51,249,0,True
+https://github.com/shuakyle21/tesda-compliance-manager/pull/133,claude-code,Anthropic,none,none,2026-08,2026-08-24T01:02:51Z,2026-08-30T02:44:02Z,21,0,0,True
+https://github.com/yeomyeonggeori/oort/pull/1852,claude-code,Anthropic,none,none,2026-08,2026-08-28T06:41:31Z,2026-08-28T06:44:41Z,99,1,0,True
+https://github.com/yeomyeonggeori/oort/pull/1853,claude-code,Anthropic,none,none,2026-08,2026-08-28T06:41:33Z,2026-08-28T06:43:49Z,99,1,0,True
+https://github.com/yeomyeonggeori/oort/pull/1863,claude-code,Anthropic,none,none,2026-08,2026-08-28T11:08:41Z,2026-08-28T11:11:19Z,167,1,0,True
+https://github.com/nino-chavez/forge-signal/pull/1,claude-code,Anthropic,none,none,2026-08,2026-08-26T13:11:56Z,2026-12-08T06:23:03Z,1473,0,0,True
+https://github.com/fpolliop/sinfonie/pull/43,claude-code,Anthropic,none,none,2026-09,2026-09-13T16:30:48Z,2026-09-13T16:30:51Z,650,0,0,True
+https://github.com/fpolliop/sinfonie/pull/46,claude-code,Anthropic,none,none,2026-09,2026-09-14T20:45:35Z,2026-09-14T20:45:40Z,37,0,0,True
+https://github.com/joseebasanta/Library-Product-Design/pull/25,claude-code,Anthropic,none,none,2026-09,2026-09-13T21:06:04Z,2026-09-13T21:06:10Z,20,1,0,True
+https://github.com/universaltill/universal-till/pull/923,claude-code,Anthropic,none,none,2026-09,2026-09-08T13:10:22Z,2026-09-08T13:23:58Z,145,3,0,True
+https://github.com/portare-ch/portareos/pull/107,claude-code,Anthropic,none,none,2026-09,2026-09-14T00:38:16Z,2026-09-14T01:01:26Z,4,16,0,True
+https://github.com/universaltill/universal-till/pull/1441,claude-code,Anthropic,none,none,2026-09,2026-09-26T19:21:02Z,2026-09-26T19:37:20Z,153,3,0,True
+https://github.com/almudenagazquez/Alojamiento-Web-Publico/pull/10,claude-code,Anthropic,none,none,2026-09,2026-09-28T14:03:32Z,2026-09-28T14:03:38Z,18,0,0,True
+https://github.com/ichirocc/magi7ichiro-fork/pull/233,claude-code,Anthropic,none,none,2026-09,2026-09-28T12:48:35Z,2026-09-28T12:48:43Z,18,0,0,True
+https://github.com/iTowns/itowns/pull/2843,claude-code,Anthropic,none,none,2026-09,2026-09-16T13:52:35Z,2026-12-08T08:31:27Z,2404,1278,0,True
+https://github.com/universaltill/universal-till/pull/1425,claude-code,Anthropic,none,none,2026-09,2026-09-26T10:15:46Z,2026-09-26T10:36:20Z,70,3,0,True
+https://github.com/jpmerchant/nsea-swim-boards/pull/3,claude-code,Anthropic,none,none,2026-10,2026-10-13T19:45:36Z,2026-10-13T19:45:38Z,55,0,0,True
+https://github.com/SharpMUSH/SharpMUSH.Docs/pull/29,claude-code,Anthropic,none,none,2026-10,2026-10-09T16:33:29Z,2026-10-09T16:42:59Z,5,1,0,True
+https://github.com/PeterFriedrich/edmonton-open-data-landscape/pull/33,claude-code,Anthropic,none,none,2026-10,2026-10-14T16:32:31Z,2026-10-14T16:32:54Z,90,0,0,True
+https://github.com/derekwisong/datui/pull/854,claude-code,Anthropic,none,none,2026-10,2026-10-14T01:07:32Z,2026-10-14T01:36:25Z,62,140,0,True
+https://github.com/jpmerchant/nsea-swim-boards/pull/2,claude-code,Anthropic,none,none,2026-10,2026-10-13T19:39:59Z,2026-10-13T19:40:02Z,53,0,0,True
+https://github.com/derekwisong/datui/pull/879,claude-code,Anthropic,none,none,2026-10,2026-10-15T21:23:22Z,2026-10-15T22:05:47Z,60,140,0,True
+https://github.com/derekwisong/datui/pull/880,claude-code,Anthropic,none,none,2026-10,2026-10-15T22:35:32Z,2026-10-15T22:44:25Z,60,140,0,True
+https://github.com/derekwisong/datui/pull/877,claude-code,Anthropic,none,none,2026-10,2026-10-15T00:19:57Z,2026-10-15T01:03:26Z,62,140,0,True
+https://github.com/SharpMUSH/SharpMUSH.Docs/pull/71,claude-code,Anthropic,none,none,2026-10,2026-10-15T06:30:49Z,2026-10-15T06:33:22Z,18,1,0,True
+https://github.com/theStyleWithin/Hop-tunes/pull/8,claude-code,Anthropic,none,none,2026-10,2026-10-15T17:01:27Z,2026-10-15T17:06:59Z,12,1,0,True
+https://github.com/AnonymousWall/AnonymousWallInfra/pull/31,copilot-agent,GitHub,Copilot review,same-vendor,2026-03,2026-03-14T23:59:36Z,2026-03-15T00:36:20Z,1,0,0,False
+https://github.com/Muhammad-Jaddoua/Library-System/pull/8,copilot-agent,GitHub,Copilot review,same-vendor,2026-03,2026-03-14T23:55:43Z,2026-03-15T00:05:26Z,8,0,0,False
+https://github.com/Muhammad-Jaddoua/Library-System/pull/7,copilot-agent,GitHub,Copilot review,same-vendor,2026-03,2026-03-14T23:55:07Z,2026-03-15T00:05:00Z,4,0,0,False
+https://github.com/martinbibb-cmd/Atlas-recommendation/pull/461,copilot-agent,GitHub,Copilot review,same-vendor,2026-03,2026-03-14T23:54:15Z,2026-03-15T00:05:39Z,572,0,0,False
+https://github.com/motanova84/141hz/pull/1065,copilot-agent,GitHub,Copilot review,same-vendor,2026-03,2026-03-14T23:54:03Z,2026-03-29T19:13:36Z,2176,1,1,False
+https://github.com/k4inos1/ecommerce-template/pull/9,copilot-agent,GitHub,Copilot review,same-vendor,2026-03,2026-03-28T23:57:10Z,2026-03-29T00:28:53Z,478,0,0,False
+https://github.com/NamecoinGithub/LLL-TAO/pull/479,copilot-agent,GitHub,Copilot review,same-vendor,2026-03,2026-03-28T23:55:37Z,2026-03-28T23:56:25Z,206,0,0,False
+https://github.com/christianlouis/InboxConverge/pull/130,copilot-agent,GitHub,Copilot review,same-vendor,2026-03,2026-03-28T23:53:31Z,2026-03-29T00:10:08Z,1552,0,0,False
+https://github.com/kubestellar/console/pull/3816,copilot-agent,GitHub,Copilot review,same-vendor,2026-03,2026-03-28T23:53:28Z,2026-03-29T05:44:05Z,27,157,0,False
+https://github.com/dfeen87/Cell-DNA-Dynamics/pull/25,copilot-agent,GitHub,Copilot review,same-vendor,2026-03,2026-03-28T23:53:25Z,2026-03-28T23:53:37Z,155,0,0,False
+https://github.com/Crypto-Moonboys/Crypto-Moonboys.github.io/pull/177,copilot-agent,GitHub,Copilot review,same-vendor,2026-04,2026-04-14T23:59:25Z,2026-04-14T23:59:41Z,32,1,0,False
+https://github.com/sonaiso/Mahdi-27-5/pull/14,copilot-agent,GitHub,Copilot review,same-vendor,2026-04,2026-04-14T23:59:10Z,2026-04-15T00:00:29Z,18,0,0,False
+https://github.com/elliotttmiller/drywall-toolbox/pull/230,copilot-agent,GitHub,Copilot review,same-vendor,2026-04,2026-04-14T23:58:54Z,2026-04-15T00:10:42Z,3108,0,0,False
+https://github.com/t91a60/upm-ultras/pull/4,copilot-agent,GitHub,Copilot review,same-vendor,2026-04,2026-04-14T23:57:25Z,2026-04-15T00:03:25Z,18,1,0,False
+https://github.com/sonaiso/Mahdi-27-5/pull/13,copilot-agent,GitHub,Copilot review,same-vendor,2026-04,2026-04-14T23:56:40Z,2026-04-14T23:58:50Z,2067,0,0,False
+https://github.com/Azure/azure-dev/pull/7956,copilot-agent,GitHub,Copilot review,same-vendor,2026-04,2026-04-28T23:59:35Z,2026-05-18T18:15:26Z,1081,576,5,False
+https://github.com/microsoft/aspire/pull/16539,copilot-agent,GitHub,Copilot review,same-vendor,2026-04,2026-04-28T23:57:51Z,2026-04-29T16:00:20Z,203,6488,2,False
+https://github.com/github/gh-aw/pull/29008,copilot-agent,GitHub,Copilot review,same-vendor,2026-04,2026-04-28T23:57:42Z,2026-04-29T05:26:54Z,250,5825,0,False
+https://github.com/marcgeld/SpeakerDiarizationMLX/pull/2,copilot-agent,GitHub,Copilot review,same-vendor,2026-04,2026-04-28T23:57:40Z,2026-04-28T23:58:17Z,21,0,0,False
+https://github.com/github/gh-aw/pull/29007,copilot-agent,GitHub,Copilot review,same-vendor,2026-04,2026-04-28T23:57:03Z,2026-04-29T01:08:15Z,287,5825,1,False
+https://github.com/microsoft/go-infra/pull/484,copilot-agent,GitHub,Copilot review,same-vendor,2026-05,2026-05-14T23:58:18Z,2026-05-15T21:43:19Z,18,43,2,False
+https://github.com/kje7713-dev/CathedralOS/pull/141,copilot-agent,GitHub,Copilot review,same-vendor,2026-05,2026-05-14T23:57:29Z,2026-05-14T23:57:42Z,2,0,0,False
+https://github.com/goataka/study/pull/918,copilot-agent,GitHub,Copilot review,same-vendor,2026-05,2026-05-14T23:57:13Z,2026-05-15T01:19:26Z,367,0,0,False
+https://github.com/gggxbbb/simpleWebUtils/pull/2,copilot-agent,GitHub,Copilot review,same-vendor,2026-05,2026-05-14T23:56:00Z,2026-05-15T00:08:21Z,904,0,0,False
+https://github.com/kentang2017/kinastro/pull/404,copilot-agent,GitHub,Copilot review,same-vendor,2026-05,2026-05-14T23:55:42Z,2026-05-14T23:55:50Z,992,48,0,False
+https://github.com/sand-head/dumb-mcp-multiplexer/pull/5,copilot-agent,GitHub,Copilot review,same-vendor,2026-05,2026-05-28T23:59:50Z,2026-05-29T01:53:45Z,241,0,0,False
+https://github.com/DigitalMaelstrom/crdt-accure/pull/1,copilot-agent,GitHub,Copilot review,same-vendor,2026-05,2026-05-28T23:59:29Z,2026-05-29T00:03:38Z,94,0,0,False
+https://github.com/jerryschen31/boxmail/pull/1,copilot-agent,GitHub,Copilot review,same-vendor,2026-05,2026-05-28T23:59:26Z,2026-05-29T00:01:17Z,300,1,0,False
+https://github.com/strava-tools/StravaMapper/pull/1,copilot-agent,GitHub,Copilot review,same-vendor,2026-05,2026-05-28T23:58:09Z,2026-05-29T01:05:43Z,54175,1,0,False
+https://github.com/sethrimer3/Equatoria_Idle/pull/264,copilot-agent,GitHub,Copilot review,same-vendor,2026-05,2026-05-28T23:57:50Z,2026-05-28T23:59:27Z,385,1,0,False
+https://github.com/dukens11-create/drive/pull/198,copilot-agent,GitHub,Copilot review,same-vendor,2026-06,2026-06-14T23:56:26Z,2026-06-15T02:23:46Z,152,0,0,False
+https://github.com/dukens11-create/drive/pull/197,copilot-agent,GitHub,Copilot review,same-vendor,2026-06,2026-06-14T23:55:21Z,2026-06-15T00:11:04Z,283,0,0,False
+https://github.com/hakasapl/PGPatcher/pull/704,copilot-agent,GitHub,Copilot review,same-vendor,2026-06,2026-06-14T23:50:52Z,2026-06-15T02:04:20Z,91,107,0,False
+https://github.com/tannmoynewsec/website-view/pull/1,copilot-agent,GitHub,Copilot review,same-vendor,2026-06,2026-06-14T23:43:39Z,2026-06-14T23:53:09Z,32,0,1,False
+https://github.com/RoperaSn88/Echo-Edge/pull/160,copilot-agent,GitHub,Copilot review,same-vendor,2026-06,2026-06-14T23:32:31Z,2026-06-15T14:17:02Z,619,0,1,False
+https://github.com/jy-hirasawa/japan-vps-reference/pull/19,copilot-agent,GitHub,Copilot review,same-vendor,2026-06,2026-06-28T23:56:33Z,2026-06-29T01:36:59Z,36,0,1,False
+https://github.com/RMD26/Agentic-Build-Engine-v2/pull/1,copilot-agent,GitHub,Copilot review,same-vendor,2026-06,2026-06-28T23:56:06Z,2026-07-05T13:04:08Z,308,1,0,False
+https://github.com/sodejm/LegendForge-CloudCampaigns/pull/3,copilot-agent,GitHub,Copilot review,same-vendor,2026-06,2026-06-28T23:55:05Z,2026-06-28T23:55:19Z,1326,1,0,False
+https://github.com/aurelianware/cloudhealthoffice/pull/778,copilot-agent,GitHub,Copilot review,same-vendor,2026-06,2026-06-28T23:54:40Z,2026-06-29T02:07:58Z,4,12,0,False
+https://github.com/Nakuapp/AlwaysFreeAAC/pull/4,copilot-agent,GitHub,Copilot review,same-vendor,2026-06,2026-06-28T23:41:53Z,2026-06-28T23:45:05Z,12,0,1,False
+https://github.com/vincentlaguardia/website/pull/387,copilot-agent,GitHub,Copilot review,same-vendor,2026-07,2026-07-14T23:53:06Z,2026-07-14T23:53:14Z,16,0,0,False
+https://github.com/GooseyPrime/SAVR/pull/50,copilot-agent,GitHub,Copilot review,same-vendor,2026-07,2026-07-14T23:50:30Z,2026-07-15T01:12:56Z,466,0,1,False
+https://github.com/Azure/azihsm-sdk/pull/546,copilot-agent,GitHub,Copilot review,same-vendor,2026-07,2026-07-14T23:50:18Z,2026-07-15T17:23:33Z,74,3,2,False
+https://github.com/SinLess-Games/Aerealith/pull/110,copilot-agent,GitHub,Copilot review,same-vendor,2026-07,2026-07-14T23:47:24Z,2026-07-14T23:59:07Z,267,1,0,False
+https://github.com/github/gh-aw-firewall/pull/6237,copilot-agent,GitHub,Copilot review,same-vendor,2026-07,2026-07-14T23:36:12Z,2026-07-15T05:10:08Z,45,173,0,False
+https://github.com/hfdecompilator-cyber/BUTLER-AI--PC-Automation-9bg8k6-15711-20260728/pull/4,copilot-agent,GitHub,Copilot review,same-vendor,2026-07,2026-07-28T23:59:52Z,2026-07-29T00:02:58Z,46520,0,1,False
+https://github.com/github/gh-aw/pull/48746,copilot-agent,GitHub,Copilot review,same-vendor,2026-07,2026-07-28T23:59:48Z,2026-07-29T08:20:09Z,304,5825,1,False
+https://github.com/primer/agent-eval/pull/106,copilot-agent,GitHub,Copilot review,same-vendor,2026-07,2026-07-28T23:58:50Z,2026-07-29T14:04:10Z,92,8,0,False
+https://github.com/norrisaftcc/algorithm-shodann/pull/57,copilot-agent,GitHub,Copilot review,same-vendor,2026-07,2026-07-28T23:48:47Z,2026-07-28T23:49:34Z,506,1,0,False
+https://github.com/dotnet/skills/pull/959,copilot-agent,GitHub,Copilot review,same-vendor,2026-07,2026-07-28T23:18:29Z,2026-08-05T17:56:33Z,1440,6551,1,False
+https://github.com/lisagorewitdecker/react_devconnector_best_version/pull/120,copilot-agent,GitHub,Copilot review,same-vendor,2026-08,2026-08-14T23:55:36Z,2026-08-14T23:58:27Z,0,1,1,False
+https://github.com/lisagorewitdecker/react_devconnector_best_version/pull/119,copilot-agent,GitHub,Copilot review,same-vendor,2026-08,2026-08-14T23:55:20Z,2026-08-15T00:02:13Z,0,1,1,False
+https://github.com/lisagorewitdecker/react_devconnector_best_version/pull/118,copilot-agent,GitHub,Copilot review,same-vendor,2026-08,2026-08-14T23:49:39Z,2026-08-14T23:53:00Z,0,1,1,False
+https://github.com/reitak97/expense-tracker/pull/9,copilot-agent,GitHub,Copilot review,same-vendor,2026-08,2026-08-14T23:48:25Z,2026-08-14T23:55:11Z,15,0,0,False
+https://github.com/LetsVenture2021/aimhi-analyzer-sandbox/pull/1,copilot-agent,GitHub,Copilot review,same-vendor,2026-08,2026-08-14T23:38:14Z,2026-08-14T23:40:07Z,0,0,0,False
+https://github.com/pmcelhany/lit-tag/pull/52,copilot-agent,GitHub,Copilot review,same-vendor,2026-08,2026-08-28T23:59:21Z,2026-08-29T16:35:12Z,1979,0,1,False
+https://github.com/github/gh-aw/pull/56743,copilot-agent,GitHub,Copilot review,same-vendor,2026-08,2026-08-28T23:58:53Z,2026-08-29T04:43:00Z,89,5825,0,False
+https://github.com/kmwstudy88-ship-it/SafeStepsApp/pull/78,copilot-agent,GitHub,Copilot review,same-vendor,2026-08,2026-08-28T23:56:14Z,2026-08-30T00:01:28Z,4811,1,0,False
+https://github.com/SamBuckberry/sambuckberry.github.io/pull/3,copilot-agent,GitHub,Copilot review,same-vendor,2026-08,2026-08-28T23:53:18Z,2026-08-28T23:54:13Z,33,0,0,False
+https://github.com/carlosmbinf/react-native-VIDKAR/pull/27,copilot-agent,GitHub,Copilot review,same-vendor,2026-08,2026-08-28T23:44:40Z,2026-08-28T23:44:55Z,150,0,0,False
+https://github.com/chompehh/botnav/pull/83,copilot-agent,GitHub,Copilot review,same-vendor,2026-09,2026-09-14T23:51:16Z,2026-09-14T23:51:28Z,137,0,0,False
+https://github.com/github/gh-aw/pull/60945,copilot-agent,GitHub,Copilot review,same-vendor,2026-09,2026-09-14T23:50:51Z,2026-09-15T16:16:40Z,146,5825,1,False
+https://github.com/github/gh-aw-mcpg/pull/13173,copilot-agent,GitHub,Copilot review,same-vendor,2026-09,2026-09-14T23:45:38Z,2026-09-15T00:25:24Z,15,193,0,False
+https://github.com/mrSHACK100/HappyLabsSupport/pull/14,copilot-agent,GitHub,Copilot review,same-vendor,2026-09,2026-09-14T23:45:36Z,2026-09-15T00:09:14Z,0,0,1,False
+https://github.com/github/gh-aw-firewall/pull/8576,copilot-agent,GitHub,Copilot review,same-vendor,2026-09,2026-09-14T23:43:55Z,2026-09-15T01:16:45Z,40,173,0,False
+https://github.com/edburns/dd-3070518-cargotracker-darwin-arm64-01/pull/8,copilot-agent,GitHub,Copilot review,same-vendor,2026-09,2026-09-28T23:51:45Z,2026-09-29T00:06:57Z,82,0,1,False
+https://github.com/nathan-kyndryl/gh-300/pull/2,copilot-agent,GitHub,Copilot review,same-vendor,2026-09,2026-09-28T23:51:14Z,2026-09-28T23:56:07Z,8,0,1,False
+https://github.com/yeung0516/yeung0516.github.io/pull/53,copilot-agent,GitHub,Copilot review,same-vendor,2026-09,2026-09-28T23:51:05Z,2026-09-28T23:51:26Z,17,0,0,False
+https://github.com/edburns/dd-3070518-cargotracker-darwin-arm64-01/pull/7,copilot-agent,GitHub,Copilot review,same-vendor,2026-09,2026-09-28T23:40:57Z,2026-09-28T23:50:17Z,49,0,0,False
+https://github.com/github/gh-aw/pull/64096,copilot-agent,GitHub,Copilot review,same-vendor,2026-09,2026-09-28T23:32:40Z,2026-09-29T00:25:26Z,2738,5825,0,False
+https://github.com/Julieisbaka/Markscription/pull/6,copilot-agent,GitHub,Copilot review,same-vendor,2026-10,2026-10-14T23:57:35Z,2026-10-15T16:18:14Z,0,0,0,False
+https://github.com/mlflow/mlflow/pull/26746,copilot-agent,GitHub,Copilot review,same-vendor,2026-10,2026-10-14T23:56:23Z,2026-10-15T05:21:04Z,99,29197,1,False
+https://github.com/nistordaniel06-cpu/agent-city-os/pull/16,copilot-agent,GitHub,Copilot review,same-vendor,2026-10,2026-10-14T23:56:22Z,2026-10-15T00:04:16Z,6,0,1,False
+https://github.com/yeung0516/yeung0516.github.io/pull/56,copilot-agent,GitHub,Copilot review,same-vendor,2026-10,2026-10-14T23:53:42Z,2026-10-14T23:54:00Z,9,0,0,False
+https://github.com/vuong145/On-thi-cuoi-ky/pull/2,copilot-agent,GitHub,Copilot review,same-vendor,2026-10,2026-10-14T23:48:56Z,2026-10-14T23:58:49Z,40,0,0,False
+https://github.com/SolanaRemix/node/pull/1622,copilot-agent,GitHub,Copilot review,same-vendor,2026-10,2026-10-15T23:57:23Z,2026-10-16T00:07:00Z,1,3,0,False
+https://github.com/SolanaRemix/node/pull/1620,copilot-agent,GitHub,Copilot review,same-vendor,2026-10,2026-10-15T23:50:09Z,2026-10-16T00:06:59Z,53,3,0,False
+https://github.com/meherc99/zotero-arxiv-daily/pull/1,copilot-agent,GitHub,Copilot review,same-vendor,2026-10,2026-10-15T23:46:22Z,2026-10-19T22:45:57Z,69,0,0,False
+https://github.com/Tsuyoshi-Shoji/tax-return/pull/15,copilot-agent,GitHub,Copilot review,same-vendor,2026-10,2026-10-15T23:46:09Z,2026-10-15T23:51:05Z,15,0,1,False
+https://github.com/mkcreate1216-dotcom/tabi-rome/pull/36,copilot-agent,GitHub,Copilot review,same-vendor,2026-10,2026-10-15T23:32:24Z,2026-10-15T23:38:13Z,47,0,1,False
+https://github.com/Oxygen-Low/LocalLLM/pull/8,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-03,2026-03-14T17:26:27Z,2026-03-14T17:44:38Z,62,0,0,False
+https://github.com/ykzts/ykzts/pull/3802,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-03,2026-03-14T10:35:19Z,2026-03-14T12:09:49Z,114,2,0,False
+https://github.com/ykzts/ykzts/pull/3801,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-03,2026-03-14T10:08:47Z,2026-03-14T14:00:52Z,963,2,1,False
+https://github.com/goravel/example/pull/108,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-03,2026-03-14T08:17:06Z,2026-03-14T13:24:05Z,94,155,1,False
+https://github.com/goravel/example/pull/107,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-03,2026-03-14T08:16:55Z,2026-03-14T13:34:06Z,415,155,1,False
+https://github.com/ContextualWisdomLab/strix/pull/3,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-03,2026-03-28T13:41:36Z,2026-03-29T02:39:41Z,1068,0,1,False
+https://github.com/mla-c/mla-core-old/pull/38,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-03,2026-03-28T08:36:28Z,2026-03-31T17:46:05Z,443,0,1,False
+https://github.com/adamsilverstein/landingit/pull/76,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-03,2026-03-28T03:43:20Z,2026-03-29T00:36:16Z,716,0,0,False
+https://github.com/ContextualWisdomLab/nonnest2/pull/2,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-03,2026-03-27T04:19:54Z,2026-06-21T15:22:53Z,5,0,0,False
+https://github.com/ContextualWisdomLab/nonnest2/pull/1,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-03,2026-03-27T03:45:03Z,2026-06-21T15:22:53Z,76,0,0,False
+https://github.com/Araozu/slopify/pull/8,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-04,2026-04-14T16:58:55Z,2026-04-14T17:35:33Z,74,0,0,False
+https://github.com/Araozu/slopify/pull/7,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-04,2026-04-14T14:42:23Z,2026-04-14T15:10:21Z,125,0,0,False
+https://github.com/dilshadalikhan2004/SHram/pull/24,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-04,2026-04-14T11:52:42Z,2026-04-14T12:16:57Z,20,0,0,False
+https://github.com/Araozu/slopify/pull/6,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-04,2026-04-13T22:57:52Z,2026-04-13T23:55:31Z,739,0,0,False
+https://github.com/nanoframework/nf-interpreter/pull/3302,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-04,2026-04-13T11:25:22Z,2026-04-13T12:01:16Z,2,357,1,False
+https://github.com/GSMPRANEETH/capstone2/pull/2,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-04,2026-04-28T06:54:28Z,2026-04-28T08:26:20Z,1951,0,0,False
+https://github.com/Xerrion/PhDamage/pull/38,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-04,2026-04-27T15:13:45Z,2026-04-29T08:05:24Z,202,0,0,False
+https://github.com/viscalyx/Kravhantering/pull/127,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-04,2026-04-27T15:12:34Z,2026-05-01T17:27:04Z,1976,1,0,False
+https://github.com/nitrocode/token-deathclock/pull/107,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-04,2026-04-27T04:05:34Z,2026-04-27T12:56:15Z,107,1,0,False
+https://github.com/nitrocode/token-deathclock/pull/106,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-04,2026-04-27T04:05:00Z,2026-04-27T13:02:57Z,303,1,0,False
+https://github.com/builtinx/Builtin.CategoryMigrationLambda/pull/50,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-05,2026-05-14T20:57:37Z,2026-05-15T11:26:19Z,75,0,1,False
+https://github.com/GregorGullwi/FlashCpp/pull/1519,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-05,2026-05-14T18:55:28Z,2026-05-15T07:23:57Z,755,3,0,False
+https://github.com/underdogg-forks/DaybydayCRM/pull/14,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-05,2026-05-14T10:39:29Z,2026-05-14T13:43:06Z,485,0,1,False
+https://github.com/Bubbler-4/universal-ps-guide/pull/85,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-05,2026-05-14T09:42:45Z,2026-05-15T00:02:58Z,251,0,0,False
+https://github.com/Bubbler-4/universal-ps-guide/pull/83,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-05,2026-05-14T05:01:15Z,2026-05-14T06:28:02Z,87,0,0,False
+https://github.com/sake92/sharaf/pull/79,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-05,2026-05-27T20:18:14Z,2026-05-29T17:37:40Z,717,69,0,False
+https://github.com/storybookjs/storybook/pull/34936,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-05,2026-05-27T16:26:44Z,2026-05-28T08:12:53Z,2,91934,2,False
+https://github.com/polarsource/polar/pull/11938,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-05,2026-05-27T11:00:38Z,2026-05-28T08:47:11Z,288,10555,1,False
+https://github.com/nanoframework/nf-interpreter/pull/3376,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-05,2026-05-27T10:03:51Z,2026-05-27T10:43:04Z,7,357,1,False
+https://github.com/Dicelette/discord-dicelette/pull/53,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-05,2026-05-26T20:48:39Z,2026-05-28T07:51:58Z,609,1,1,False
+https://github.com/fderuiter/OxidizeMath/pull/982,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-06,2026-06-11T18:23:43Z,2026-06-12T19:24:57Z,4,2,0,False
+https://github.com/fderuiter/lambda-wave/pull/297,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-06,2026-06-11T18:22:55Z,2026-06-12T15:56:33Z,4,3,0,False
+https://github.com/renewedvision/WpfScreenHelper/pull/2,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-06,2026-06-11T11:08:18Z,2026-06-11T12:39:14Z,78,0,1,False
+https://github.com/coreruleset/go-ftw/pull/651,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-06,2026-06-10T13:59:31Z,2026-07-20T16:25:58Z,428,193,1,False
+https://github.com/coreruleset/go-ftw/pull/648,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-06,2026-06-10T13:58:30Z,2026-06-23T22:37:19Z,409,193,2,False
+https://github.com/Spillgebees/Blazor.Map/pull/174,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-06,2026-06-25T12:38:05Z,2026-06-25T13:07:29Z,181,10,1,False
+https://github.com/Open-Systems-Pharmacology/OSPSuite.GlobalSensitivity/pull/26,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-06,2026-06-24T15:26:50Z,2026-06-25T08:30:12Z,456,3,1,False
+https://github.com/t-moriyama-r/sake-db-v2/pull/165,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-06,2026-06-24T11:46:36Z,2026-08-02T14:42:25Z,2942,0,0,False
+https://github.com/NikolayMetchev/money-manager/pull/579,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-06,2026-06-22T23:07:21Z,2026-06-25T22:20:53Z,672,2,1,False
+https://github.com/maruTA-bis5/gh-copilot-org-user-aic-usage-viewer/pull/4,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-06,2026-06-21T08:11:42Z,2026-06-21T09:24:51Z,40,0,1,False
+https://github.com/OpenEVSE/openevse_esp32_firmware/pull/1155,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-07,2026-07-11T05:19:33Z,2026-10-11T21:02:08Z,2201,287,2,False
+https://github.com/osinfra-io/pt-techne-mcp-server/pull/57,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-07,2026-07-05T11:50:05Z,2026-07-05T12:04:52Z,157,1,1,False
+https://github.com/pnwinsects/pnwmoths/pull/114,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-07,2026-07-05T06:37:34Z,2026-07-05T07:10:48Z,19,2,0,False
+https://github.com/meshtastic/meshtastic-mcp/pull/14,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-07,2026-07-03T22:35:30Z,2026-07-05T15:03:43Z,623,25,0,False
+https://github.com/pyrtlsdr/pyrtlsdr/pull/230,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-07,2026-07-03T19:41:38Z,2026-07-03T20:10:31Z,12,699,1,False
+https://github.com/ImmediatePlatform/Immediate.Injections/pull/64,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-07,2026-07-28T14:09:43Z,2026-07-28T15:22:39Z,218,2,1,False
+https://github.com/ImmediatePlatform/Immediate.Handlers/pull/386,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-07,2026-07-27T23:29:44Z,2026-07-27T23:50:52Z,95,208,1,False
+https://github.com/nocarryr/clickshare-temperature/pull/57,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-07,2026-07-27T03:15:32Z,2026-07-27T20:16:11Z,500,0,1,False
+https://github.com/nocarryr/lupy/pull/178,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-07,2026-07-27T02:54:20Z,2026-07-27T21:22:08Z,441,5,1,False
+https://github.com/corazawaf/coraza/pull/1672,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-07,2026-07-26T14:55:22Z,2026-08-17T21:00:34Z,35,4103,1,False
+https://github.com/netalertx/NetAlertX/pull/1744,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-08,2026-08-14T15:26:50Z,2026-08-15T00:15:39Z,130,7512,1,False
+https://github.com/nmi-agro/fdm/pull/756,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-08,2026-08-14T07:19:49Z,2026-08-14T14:32:10Z,5751,12,1,False
+https://github.com/betaflight/config/pull/1186,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-08,2026-08-13T07:05:45Z,2026-10-26T20:21:44Z,2,118,3,False
+https://github.com/OpenCCU/OpenCCU/pull/4101,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-08,2026-08-12T21:51:17Z,2026-08-12T21:58:31Z,41,1870,0,False
+https://github.com/betaflight/betaflight/pull/15567,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-08,2026-08-12T19:32:22Z,2026-09-05T20:29:07Z,214,11893,3,False
+https://github.com/betaflight/betaflight/pull/15636,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-08,2026-08-28T14:55:18Z,2026-08-30T00:28:39Z,2,11893,3,False
+https://github.com/Word30210/plumbum/pull/30,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-08,2026-08-27T00:14:55Z,2026-08-27T00:54:50Z,220,0,1,False
+https://github.com/Open-Systems-Pharmacology/ReportingFramework-Test-Reports/pull/8,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-08,2026-08-25T06:10:09Z,2026-08-27T11:41:04Z,30112,0,2,False
+https://github.com/FrendsPlatform/Frends.Edifact/pull/17,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-08,2026-08-24T08:00:03Z,2026-09-22T22:23:47Z,491,0,1,False
+https://github.com/FrendsPlatform/Frends.Edifact/pull/16,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-08,2026-08-24T06:52:49Z,2026-09-22T22:24:15Z,430,0,2,False
+https://github.com/aayuxh-vim/Mewtion/pull/2,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-09,2026-09-14T19:34:11Z,2026-09-14T19:50:24Z,633,8,0,False
+https://github.com/DrPreecy/praja/pull/2,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-09,2026-09-14T14:47:11Z,2026-09-14T15:25:57Z,7263,0,0,False
+https://github.com/nareshkarthigeyan/px0/pull/1,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-09,2026-09-14T10:16:26Z,2026-09-14T11:34:01Z,7285,0,0,False
+https://github.com/Doezer/Questarr/pull/1022,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-09,2026-09-13T08:12:17Z,2026-09-16T21:52:46Z,1213,769,1,False
+https://github.com/Doezer/Questarr/pull/1021,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-09,2026-09-13T08:11:31Z,2026-09-16T06:51:17Z,128,769,1,False
+https://github.com/lokal-music/desktop/pull/47,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-09,2026-09-28T01:49:03Z,2026-09-28T20:15:31Z,4,229,0,False
+https://github.com/nerdCopter/blackbox_analyzer/pull/208,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-09,2026-09-20T22:39:40Z,2026-09-20T23:16:49Z,42,4,1,False
+https://github.com/nerdCopter/blackbox_analyzer/pull/206,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-09,2026-09-20T21:31:56Z,2026-09-20T22:26:15Z,95,4,1,False
+https://github.com/wled/WLED/pull/5860,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-09,2026-09-19T13:13:51Z,2026-09-19T20:27:20Z,89,19211,3,False
+https://github.com/nerdCopter/bbl_parser/pull/70,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-09,2026-09-19T13:05:29Z,2026-09-20T14:29:32Z,34,1,1,False
+https://github.com/nocarryr/lupy/pull/221,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-10,2026-10-14T14:04:26Z,2026-10-15T13:56:33Z,111,5,1,False
+https://github.com/Zialus/TW-Minesweeper-Server/pull/262,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-10,2026-10-13T21:43:20Z,2026-10-16T21:16:46Z,436,1,1,False
+https://github.com/AlohaSocial/social/pull/2645,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-10,2026-10-13T19:21:05Z,2026-10-14T22:44:45Z,817,15,1,False
+https://github.com/buengx/real-scrap-api/pull/3,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-10,2026-10-13T12:04:14Z,2026-10-13T21:13:21Z,529,0,0,False
+https://github.com/tojemoc/sofie/pull/73,copilot-agent,GitHub,CodeRabbit,cross-vendor,2026-10,2026-10-12T19:10:01Z,2026-10-13T08:48:20Z,222,1,0,False
+https://github.com/Vastro-lorde/nhs-report/pull/18,copilot-agent,GitHub,Codex review,cross-vendor,2026-03,2026-03-14T20:30:36Z,2026-03-14T20:39:37Z,39,0,0,False
+https://github.com/daducka/JohnnyLike/pull/76,copilot-agent,GitHub,Codex review,cross-vendor,2026-03,2026-03-14T20:17:10Z,2026-03-15T01:22:37Z,478,0,1,False
+https://github.com/pertrai1/ai-agent-scheduling-system/pull/12,copilot-agent,GitHub,Codex review,cross-vendor,2026-03,2026-03-14T19:21:16Z,2026-03-14T19:39:30Z,755,0,0,False
+https://github.com/pertrai1/ai-agent-scheduling-system/pull/7,copilot-agent,GitHub,Codex review,cross-vendor,2026-03,2026-03-14T18:01:33Z,2026-03-14T18:17:32Z,483,0,0,False
+https://github.com/PRAFUL33290/JENNIFER/pull/1,copilot-agent,GitHub,Codex review,cross-vendor,2026-03,2026-03-28T22:52:30Z,2026-03-28T23:01:03Z,2019,0,0,False
+https://github.com/SoroushVahidi/-adaptive-llm-inference/pull/15,copilot-agent,GitHub,Codex review,cross-vendor,2026-03,2026-03-28T17:15:09Z,2026-03-28T18:14:59Z,4998,0,0,False
+https://github.com/fiap-tech-challenge-java/vigisus/pull/68,copilot-agent,GitHub,Codex review,cross-vendor,2026-03,2026-03-28T12:15:46Z,2026-03-28T13:12:36Z,175,1,0,False
+https://github.com/Thomas66690815/E0-Framework/pull/13,copilot-agent,GitHub,Codex review,cross-vendor,2026-03,2026-03-28T11:30:11Z,2026-03-28T12:17:28Z,1177,5,1,False
+https://github.com/nodetool-ai/nodetool/pull/2391,copilot-agent,GitHub,Codex review,cross-vendor,2026-03,2026-03-28T05:45:48Z,2026-03-28T13:51:15Z,395,698,0,False
+https://github.com/mgt581/multi-post-dashboard/pull/114,copilot-agent,GitHub,Codex review,cross-vendor,2026-04,2026-04-14T23:58:01Z,2026-04-15T00:02:43Z,200,1,0,False
+https://github.com/Corpo-em-Harmonia/srv-fisioterapia/pull/3,copilot-agent,GitHub,Codex review,cross-vendor,2026-04,2026-04-14T23:30:00Z,2026-04-14T23:44:07Z,182,0,0,False
+https://github.com/hv2znbvdy9-glitch/DEVITO/pull/18,copilot-agent,GitHub,Codex review,cross-vendor,2026-04,2026-04-14T21:47:59Z,2026-04-14T21:48:23Z,189,2,1,False
+https://github.com/ernstgallegos/aconcagua-stone-sentinel/pull/268,copilot-agent,GitHub,Codex review,cross-vendor,2026-04,2026-04-14T20:48:02Z,2026-04-14T20:52:53Z,86,0,0,False
+https://github.com/WeblateOrg/weblate/pull/19013,copilot-agent,GitHub,Codex review,cross-vendor,2026-04,2026-04-14T20:34:20Z,2026-04-15T05:00:43Z,8,6206,1,False
+https://github.com/appthemanger-ctrl/DREAMengin/pull/717,copilot-agent,GitHub,Codex review,cross-vendor,2026-04,2026-04-28T22:22:36Z,2026-04-28T22:25:21Z,217,2,0,False
+https://github.com/matsudamper/ImageNormalizeShare/pull/31,copilot-agent,GitHub,Codex review,cross-vendor,2026-04,2026-04-28T20:18:41Z,2026-04-29T06:44:30Z,1083,0,0,False
+https://github.com/Sovereign-Data-Foundation/truealphaspiral-ethent/pull/14,copilot-agent,GitHub,Codex review,cross-vendor,2026-04,2026-04-28T18:12:34Z,2026-04-28T18:49:47Z,5558,1,0,False
+https://github.com/navybrown1/ethan_the_jumper/pull/1,copilot-agent,GitHub,Codex review,cross-vendor,2026-04,2026-04-28T17:27:31Z,2026-04-28T17:28:10Z,1107,0,0,False
+https://github.com/RedThreadGrp/ThreadLock/pull/144,copilot-agent,GitHub,Codex review,cross-vendor,2026-04,2026-04-28T16:09:09Z,2026-04-28T16:22:08Z,3,0,0,False
+https://github.com/Copilot-home/DAIOF-Framework/pull/98,copilot-agent,GitHub,Codex review,cross-vendor,2026-05,2026-05-14T23:46:45Z,2026-05-27T12:22:43Z,95,2,1,False
+https://github.com/Jnpaul1984/Cricksy_Scorer/pull/207,copilot-agent,GitHub,Codex review,cross-vendor,2026-05,2026-05-14T23:30:59Z,2026-05-14T23:55:47Z,461,1,0,False
+https://github.com/harrydbarnes/APK-Build-Launcher/pull/7,copilot-agent,GitHub,Codex review,cross-vendor,2026-05,2026-05-14T22:49:09Z,2026-05-15T07:38:55Z,178,0,0,False
+https://github.com/Jnpaul1984/Cricksy_Scorer/pull/205,copilot-agent,GitHub,Codex review,cross-vendor,2026-05,2026-05-14T22:44:38Z,2026-05-14T23:12:35Z,1366,1,0,False
+https://github.com/Zero-State-LLC/Abraxas-v2.0/pull/40,copilot-agent,GitHub,Codex review,cross-vendor,2026-05,2026-05-14T21:49:35Z,2026-05-14T21:53:01Z,459,0,0,False
+https://github.com/ramiz4/cine-lens/pull/8,copilot-agent,GitHub,Codex review,cross-vendor,2026-05,2026-05-28T19:45:01Z,2026-05-28T20:03:45Z,10,0,1,False
+https://github.com/ramiz4/cine-lens/pull/7,copilot-agent,GitHub,Codex review,cross-vendor,2026-05,2026-05-28T19:24:47Z,2026-05-28T19:34:41Z,18,0,1,False
+https://github.com/Sovereign-Data-Foundation/gemini-cli/pull/106,copilot-agent,GitHub,Codex review,cross-vendor,2026-05,2026-05-28T18:23:37Z,2026-06-05T23:55:14Z,295,1,0,False
+https://github.com/lucasgab2230/LuwiCode/pull/2,copilot-agent,GitHub,Codex review,cross-vendor,2026-05,2026-05-28T17:27:07Z,2026-05-28T17:28:32Z,13531,0,0,False
+https://github.com/TrueAlpha-spiral/TrueAlpha-spiral/pull/204,copilot-agent,GitHub,Codex review,cross-vendor,2026-05,2026-05-28T17:08:01Z,2026-05-28T17:09:24Z,428,4,0,False
+https://github.com/lyzno1/jotai-docs/pull/98,copilot-agent,GitHub,Codex review,cross-vendor,2026-06,2026-06-14T05:11:18Z,2026-06-14T05:24:32Z,1358,0,1,False
+https://github.com/Jacqueb-1337/copsnrobbers/pull/2,copilot-agent,GitHub,Codex review,cross-vendor,2026-06,2026-06-13T21:12:48Z,2026-06-13T21:45:58Z,43,0,1,False
+https://github.com/Crypto-Moonboys/Crypto-Moonboys.github.io/pull/707,copilot-agent,GitHub,Codex review,cross-vendor,2026-06,2026-06-13T19:55:18Z,2026-06-13T21:14:08Z,82733,1,0,False
+https://github.com/joeylife94/guided-agent-os/pull/1,copilot-agent,GitHub,Codex review,cross-vendor,2026-06,2026-06-13T19:42:06Z,2026-06-13T20:27:42Z,1461,0,0,False
+https://github.com/hv2znbvdy9-glitch/AVA/pull/77,copilot-agent,GitHub,Codex review,cross-vendor,2026-06,2026-06-13T19:04:28Z,2026-06-13T19:04:40Z,233,1,0,False
+https://github.com/MMD-Prive/mmd-workers/pull/117,copilot-agent,GitHub,Codex review,cross-vendor,2026-06,2026-06-28T10:28:04Z,2026-08-19T18:42:45Z,157,0,0,False
+https://github.com/MoatasimFaroog1111/BOB-2/pull/34,copilot-agent,GitHub,Codex review,cross-vendor,2026-06,2026-06-28T07:29:17Z,2026-06-28T11:30:47Z,112,0,0,False
+https://github.com/RevCivic/CataclysmApp/pull/53,copilot-agent,GitHub,Codex review,cross-vendor,2026-06,2026-06-28T02:26:39Z,2026-06-28T02:30:57Z,689,0,0,False
+https://github.com/afterglow-labs/jellyfin-androidx-media/pull/3,copilot-agent,GitHub,Codex review,cross-vendor,2026-06,2026-06-27T23:04:06Z,2026-06-27T23:09:49Z,2,0,0,False
+https://github.com/afterglow-labs/jellyfin-androidx-media/pull/2,copilot-agent,GitHub,Codex review,cross-vendor,2026-06,2026-06-27T22:56:20Z,2026-06-27T23:09:31Z,43,0,1,False
+https://github.com/SinaSalvatrice/Copyboard-android/pull/13,copilot-agent,GitHub,Codex review,cross-vendor,2026-07,2026-07-14T20:09:34Z,2026-07-14T20:19:27Z,2085,0,0,False
+https://github.com/HODLKONG64/DIZ-A-REMIX/pull/120,copilot-agent,GitHub,Codex review,cross-vendor,2026-07,2026-07-14T18:52:38Z,2026-07-14T19:16:24Z,2,0,0,False
+https://github.com/n2hg2x96wg-hash/Hyperion-logistics/pull/14,copilot-agent,GitHub,Codex review,cross-vendor,2026-07,2026-07-14T17:03:59Z,2026-07-14T17:08:18Z,140,1,0,False
+https://github.com/BigSimmo/PsychSift/pull/671,copilot-agent,GitHub,Codex review,cross-vendor,2026-07,2026-07-14T15:39:49Z,2026-07-14T15:55:30Z,39,1,1,False
+https://github.com/scottforbes227/scottocs/pull/21,copilot-agent,GitHub,Codex review,cross-vendor,2026-07,2026-07-14T13:36:41Z,2026-07-14T13:36:53Z,236,0,0,False
+https://github.com/mgaitan/dictionary/pull/21,copilot-agent,GitHub,Codex review,cross-vendor,2026-07,2026-07-28T23:37:29Z,2026-07-28T23:57:20Z,3,1,1,False
+https://github.com/LetsVenture2021/PJ/pull/27,copilot-agent,GitHub,Codex review,cross-vendor,2026-07,2026-07-28T22:15:40Z,2026-07-28T22:44:47Z,78,1,1,False
+https://github.com/Oolnokk/HobunjiHollowUnity/pull/120,copilot-agent,GitHub,Codex review,cross-vendor,2026-07,2026-07-28T20:24:51Z,2026-07-28T22:41:50Z,86,0,1,False
+https://github.com/bobbravo2/innie/pull/19,copilot-agent,GitHub,Codex review,cross-vendor,2026-07,2026-07-28T11:53:11Z,2026-07-28T12:17:05Z,2,1,0,False
+https://github.com/bobbravo2/innie/pull/18,copilot-agent,GitHub,Codex review,cross-vendor,2026-07,2026-07-28T11:47:57Z,2026-07-28T11:51:14Z,67,1,0,False
+https://github.com/Young-Consultations/consulting-playbook/pull/26,copilot-agent,GitHub,Codex review,cross-vendor,2026-08,2026-08-14T21:47:58Z,2026-08-15T01:41:09Z,8,1,0,False
+https://github.com/AgentiCubed/A3/pull/125,copilot-agent,GitHub,Codex review,cross-vendor,2026-08,2026-08-14T13:58:17Z,2026-08-14T23:53:50Z,62,1,1,False
+https://github.com/witchinghourartcollective/account-abstraction/pull/1,copilot-agent,GitHub,Codex review,cross-vendor,2026-08,2026-08-14T06:45:46Z,2026-08-21T15:49:54Z,1194,1,1,False
+https://github.com/CartyChris/continue.dev/pull/2,copilot-agent,GitHub,Codex review,cross-vendor,2026-08,2026-08-14T03:43:49Z,2026-12-09T14:50:13Z,2974,1,0,False
+https://github.com/sevenc-nanashi/aviutl2-rs/pull/58,copilot-agent,GitHub,Codex review,cross-vendor,2026-08,2026-08-14T01:17:25Z,2026-08-16T12:22:01Z,118,95,1,False
+https://github.com/vhanukaev1981/ClickAndSaveAI/pull/109,copilot-agent,GitHub,Codex review,cross-vendor,2026-08,2026-08-28T20:50:08Z,2026-08-28T20:58:50Z,262,0,1,False
+https://github.com/RemyLoveLogicAI/mcp-games-monorepo/pull/59,copilot-agent,GitHub,Codex review,cross-vendor,2026-08,2026-08-28T16:36:32Z,2026-09-30T18:22:57Z,3246,0,0,False
+https://github.com/anavvanzin/iconocracia/pull/30,copilot-agent,GitHub,Codex review,cross-vendor,2026-08,2026-08-28T13:59:46Z,2026-08-29T09:49:02Z,310,0,0,False
+https://github.com/Menschlichkeit-Osterreich/menschlichkeit-oesterreich/pull/544,copilot-agent,GitHub,Codex review,cross-vendor,2026-08,2026-08-28T13:33:58Z,2026-08-28T13:40:24Z,247,0,1,False
+https://github.com/vertesy/isoENV/pull/20,copilot-agent,GitHub,Codex review,cross-vendor,2026-08,2026-08-28T13:22:48Z,2026-08-28T13:44:28Z,10,0,1,False
+https://github.com/walinejs/waline/pull/3847,copilot-agent,GitHub,Codex review,cross-vendor,2026-09,2026-09-14T02:56:40Z,2026-09-14T03:25:36Z,17,3169,1,False
+https://github.com/Cormier-Solutions-LLC/RealtimeStack/pull/198,copilot-agent,GitHub,Codex review,cross-vendor,2026-09,2026-09-13T22:27:41Z,2026-09-13T22:35:10Z,40,0,0,False
+https://github.com/Cormier-Solutions-LLC/RealtimeStack/pull/196,copilot-agent,GitHub,Codex review,cross-vendor,2026-09,2026-09-13T22:27:40Z,2026-09-13T22:36:04Z,19,0,0,False
+https://github.com/Cormier-Solutions-LLC/RealtimeStack/pull/197,copilot-agent,GitHub,Codex review,cross-vendor,2026-09,2026-09-13T22:27:40Z,2026-09-13T22:35:31Z,17,0,0,False
+https://github.com/Cormier-Solutions-LLC/RealtimeStack/pull/192,copilot-agent,GitHub,Codex review,cross-vendor,2026-09,2026-09-13T22:27:39Z,2026-09-13T22:37:16Z,44,0,0,False
+https://github.com/avvstancamarcello/Financial-Authority-Database/pull/120,copilot-agent,GitHub,Codex review,cross-vendor,2026-09,2026-09-28T20:33:25Z,2026-10-04T07:40:57Z,237,1,1,False
+https://github.com/MatheusHaliski/tcc-2026-fashion-ai-backend/pull/45,copilot-agent,GitHub,Codex review,cross-vendor,2026-09,2026-09-28T20:09:05Z,2026-10-10T18:25:38Z,28,1,1,False
+https://github.com/Crypto-Moonboys/Crypto-Moonboys.github.io/pull/1369,copilot-agent,GitHub,Codex review,cross-vendor,2026-09,2026-09-28T18:23:49Z,2026-09-28T18:35:47Z,20,1,0,False
+https://github.com/Chipskein/cade/pull/18,copilot-agent,GitHub,Codex review,cross-vendor,2026-09,2026-09-28T09:42:49Z,2026-09-28T10:09:27Z,26,1,1,False
+https://github.com/pggLLC/Housing-Analytics/pull/2006,copilot-agent,GitHub,Codex review,cross-vendor,2026-09,2026-09-28T04:12:48Z,2026-09-28T04:37:56Z,200,0,0,False
+https://github.com/DanAakesen/jarvis/pull/850,copilot-agent,GitHub,Codex review,cross-vendor,2026-10,2026-10-14T19:52:37Z,2026-10-15T02:16:26Z,942,0,0,False
+https://github.com/edumgt/fortune-ai-agent/pull/6,copilot-agent,GitHub,Codex review,cross-vendor,2026-10,2026-10-14T00:17:03Z,2026-10-14T00:17:18Z,88,2,0,False
+https://github.com/martin-macak/claude-code-mod-tracking/pull/40,copilot-agent,GitHub,Codex review,cross-vendor,2026-10,2026-10-13T20:55:21Z,2026-10-15T05:45:34Z,1553,3,1,False
+https://github.com/martin-macak/claude-code-mod-tracking/pull/39,copilot-agent,GitHub,Codex review,cross-vendor,2026-10,2026-10-13T20:55:05Z,2026-10-15T05:31:40Z,1290,3,1,False
+https://github.com/avvstancamarcello/Financial-Authority-Database/pull/183,copilot-agent,GitHub,Codex review,cross-vendor,2026-10,2026-10-13T19:05:17Z,2026-10-13T19:44:36Z,869,1,1,False
+https://github.com/MatheusHaliski/tcc-2026-fashion-ai-backend/pull/308,copilot-agent,GitHub,Codex review,cross-vendor,2026-10,2026-10-15T18:08:16Z,2026-10-15T18:10:15Z,1051,1,0,False
+https://github.com/MatheusHaliski/tcc-2026-fashion-ai-backend/pull/305,copilot-agent,GitHub,Codex review,cross-vendor,2026-10,2026-10-15T16:29:30Z,2026-10-15T16:38:47Z,310,1,0,False
+https://github.com/hometradescompany-director/SEQ-Maps/pull/18,copilot-agent,GitHub,Codex review,cross-vendor,2026-10,2026-10-15T11:55:47Z,2026-10-15T21:49:30Z,166,0,0,False
+https://github.com/martin-macak/claude-code-mod-tracking/pull/52,copilot-agent,GitHub,Codex review,cross-vendor,2026-10,2026-10-15T05:49:41Z,2026-10-18T14:18:25Z,237,3,1,False
+https://github.com/UnitVectorY-Labs/ghprmerge/pull/30,copilot-agent,GitHub,none,none,2026-03,2026-03-14T23:59:44Z,2026-03-15T00:41:46Z,1625,0,0,False
+https://github.com/jonaschen/arm-mrs-2025-03-aarchmrs/pull/14,copilot-agent,GitHub,none,none,2026-03,2026-03-14T23:59:42Z,2026-03-15T00:18:03Z,766,1,0,False
+https://github.com/indal7/task_management_system/pull/6,copilot-agent,GitHub,none,none,2026-03,2026-03-14T23:59:33Z,2026-03-15T00:06:04Z,113,0,1,False
+https://github.com/jacksonloper/catbunnyrailroad/pull/26,copilot-agent,GitHub,none,none,2026-03,2026-03-14T23:59:15Z,2026-03-15T01:10:44Z,194,0,0,False
+https://github.com/saaleh-a/transferscope/pull/37,copilot-agent,GitHub,none,none,2026-03,2026-03-28T23:59:30Z,2026-03-28T23:59:47Z,58,0,0,False
+https://github.com/sametkiziltas/sametkiziltas.github.io/pull/3,copilot-agent,GitHub,none,none,2026-03,2026-03-28T23:59:06Z,2026-03-28T23:59:14Z,35,0,0,False
+https://github.com/SBCLockDevTeam/Inventory/pull/40,copilot-agent,GitHub,none,none,2026-03,2026-03-28T23:58:59Z,2026-03-29T00:02:46Z,79,0,0,False
+https://github.com/AllanRye9/allan-resume/pull/4,copilot-agent,GitHub,none,none,2026-03,2026-03-28T23:57:51Z,2026-03-29T00:11:28Z,252,1,0,False
+https://github.com/1darkcanyon/particleflow/pull/3,copilot-agent,GitHub,none,none,2026-03,2026-03-28T23:57:35Z,2026-03-29T02:26:04Z,90,0,1,False
+https://github.com/DSTech-876/Trading-Web/pull/55,copilot-agent,GitHub,none,none,2026-04,2026-04-14T23:59:46Z,2026-04-15T00:00:00Z,206,1,0,False
+https://github.com/Shalom-Karr/Discourse-Messaging-Plugin-YOLO/pull/1,copilot-agent,GitHub,none,none,2026-04,2026-04-14T23:59:33Z,2026-04-15T00:36:21Z,755,1,0,False
+https://github.com/Cbetts1/cautious-guide/pull/5,copilot-agent,GitHub,none,none,2026-04,2026-04-14T23:59:08Z,2026-04-15T00:33:00Z,932,0,1,False
+https://github.com/evillollive/Mapper-Keeper/pull/87,copilot-agent,GitHub,none,none,2026-04,2026-04-28T23:59:46Z,2026-04-29T00:00:29Z,1916,2,0,False
+https://github.com/devresponse/devresponsekit/pull/1,copilot-agent,GitHub,none,none,2026-04,2026-04-28T23:59:17Z,2026-04-28T23:59:37Z,14320,0,0,False
+https://github.com/lllucius/DECtalk_ESPress/pull/76,copilot-agent,GitHub,none,none,2026-04,2026-04-28T23:59:06Z,2026-04-29T00:00:10Z,111,2,0,False
+https://github.com/maevnholdingstrust/Apex-Omega-v6/pull/40,copilot-agent,GitHub,none,none,2026-04,2026-04-28T23:58:58Z,2026-04-29T00:00:51Z,181,0,0,False
+https://github.com/litlfred/qou/pull/477,copilot-agent,GitHub,none,none,2026-04,2026-04-28T23:58:00Z,2026-04-29T00:37:03Z,234,1,0,False
+https://github.com/spockNinja/CommunityResourceDirectory/pull/11,copilot-agent,GitHub,none,none,2026-05,2026-05-14T23:59:10Z,2026-05-15T00:04:40Z,26,0,1,False
+https://github.com/mleenorris/ComicMaintainer/pull/601,copilot-agent,GitHub,none,none,2026-05,2026-05-14T23:58:46Z,2026-05-15T03:07:42Z,2848,2,0,False
+https://github.com/bradhawkins85/MyPortal/pull/2439,copilot-agent,GitHub,none,none,2026-05,2026-05-14T23:58:45Z,2026-05-14T23:58:54Z,1486,0,0,False
+https://github.com/boxofyellow/ConsoleMarkdownRenderer/pull/126,copilot-agent,GitHub,none,none,2026-05,2026-05-14T23:58:26Z,2026-05-15T00:03:51Z,120,4,1,False
+https://github.com/paussu/paussu/pull/2,copilot-agent,GitHub,none,none,2026-05,2026-05-28T23:59:43Z,2026-05-29T00:10:35Z,92,0,0,False
+https://github.com/kayleschmoyer/safe-estimate-ai/pull/1,copilot-agent,GitHub,none,none,2026-06,2026-06-14T23:59:13Z,2026-06-15T00:19:37Z,9878,0,1,False
+https://github.com/KevinTCoughlin/radio-slate/pull/18,copilot-agent,GitHub,none,none,2026-06,2026-06-14T23:55:50Z,2026-06-15T00:30:42Z,718,1,0,False
+https://github.com/KevinTCoughlin/radio-slate/pull/16,copilot-agent,GitHub,none,none,2026-06,2026-06-14T23:55:08Z,2026-06-15T00:43:04Z,1650,1,0,False
+https://github.com/MarcelRaschke/---/pull/9,copilot-agent,GitHub,none,none,2026-06,2026-06-28T23:55:03Z,2026-06-28T23:55:32Z,0,1,1,False
+https://github.com/rgwhitaker/chaos-dynasty-pipeline/pull/24,copilot-agent,GitHub,none,none,2026-07,2026-07-14T23:55:22Z,2026-07-14T23:55:55Z,35,1,0,False
+https://github.com/MatthewK84/CapeDar/pull/1,copilot-agent,GitHub,none,none,2026-07,2026-07-14T23:44:49Z,2026-07-14T23:50:09Z,6,0,0,False
+https://github.com/timothyl13241/ntp-dashboard/pull/3,copilot-agent,GitHub,none,none,2026-07,2026-07-28T23:56:38Z,2026-07-28T23:56:59Z,2,0,0,False
+https://github.com/phthalo-dev/typestyles/pull/182,copilot-agent,GitHub,none,none,2026-07,2026-07-28T23:56:28Z,2026-07-29T04:13:45Z,67,7,1,False
+https://github.com/Lyrion1/iwriteyouread/pull/51,copilot-agent,GitHub,none,none,2026-07,2026-07-28T23:50:24Z,2026-07-28T23:52:05Z,2406,0,0,False
+https://github.com/dking1077/merchants-api/pull/8,copilot-agent,GitHub,none,none,2026-08,2026-08-14T23:59:17Z,2026-08-15T00:00:35Z,2543,0,1,False
+https://github.com/erikraft/Drop-Android/pull/65,copilot-agent,GitHub,none,none,2026-08,2026-08-14T23:58:15Z,2026-08-15T00:08:11Z,2,16,0,False
+https://github.com/entur/cloud-logging/pull/452,copilot-agent,GitHub,none,none,2026-08,2026-08-14T23:57:24Z,2026-08-15T10:14:38Z,100,6,0,False
+https://github.com/zbqmal/maru-api/pull/9,copilot-agent,GitHub,none,none,2026-08,2026-08-14T23:55:40Z,2026-08-15T01:37:58Z,364,0,0,False
+https://github.com/corrjo/binder/pull/14,copilot-agent,GitHub,none,none,2026-08,2026-08-28T23:55:43Z,2026-08-29T00:00:47Z,2,0,1,False
+https://github.com/CaianFranca/desafio-alpha-multiplayer/pull/110,copilot-agent,GitHub,none,none,2026-08,2026-08-28T23:53:57Z,2026-08-29T00:17:05Z,384,7,1,False
+https://github.com/ablakely/lime-frontend/pull/5,copilot-agent,GitHub,none,none,2026-09,2026-09-14T23:59:33Z,2026-09-15T00:17:40Z,176,0,0,False
+https://github.com/artbakerchat/Y/pull/8,copilot-agent,GitHub,none,none,2026-09,2026-09-14T23:58:25Z,2026-09-15T00:01:36Z,6,0,0,False
+https://github.com/waelkdouh/AIGovernanceOffering/pull/3,copilot-agent,GitHub,none,none,2026-09,2026-09-14T23:57:31Z,2026-09-15T00:02:05Z,34,1,1,False
+https://github.com/Ensy05/logisim-evolution-dark-mode/pull/1,copilot-agent,GitHub,none,none,2026-09,2026-09-14T23:53:33Z,2026-09-14T23:54:12Z,328,0,0,False
+https://github.com/eaedgaraguirre-stack/caminosypresidios/pull/1,copilot-agent,GitHub,none,none,2026-09,2026-09-28T23:58:25Z,2026-09-28T23:58:42Z,8,0,0,False
+https://github.com/P0sseid0n/p0sseid0n-dev/pull/4,copilot-agent,GitHub,none,none,2026-09,2026-09-28T23:50:43Z,2026-09-29T00:04:27Z,26,0,0,False
+https://github.com/fivethreeo/prosemirror-breadcrumbs/pull/13,copilot-agent,GitHub,none,none,2026-10,2026-10-14T23:59:56Z,2026-10-15T00:10:24Z,10,0,0,False
+https://github.com/khwong-c/pref-syncs/pull/2,copilot-agent,GitHub,none,none,2026-10,2026-10-14T23:59:08Z,2026-10-14T23:59:56Z,25,0,0,False
+https://github.com/AnarchoSystems/Zucchini/pull/12,copilot-agent,GitHub,none,none,2026-10,2026-10-15T23:57:04Z,2026-10-16T00:11:11Z,17,2,0,False
+https://github.com/emanuelfrua/prototype/pull/2,copilot-agent,GitHub,none,none,2026-10,2026-10-15T23:55:05Z,2026-10-15T23:56:00Z,143,0,1,False
+https://github.com/jonbakerlab/parvimonas-pangenome/pull/1,copilot-agent,GitHub,none,none,2026-10,2026-10-15T23:54:32Z,2026-10-16T01:04:21Z,225,0,0,False
+https://github.com/mikofski/pv.net/pull/13,copilot-agent,GitHub,none,none,2026-10,2026-10-15T23:53:43Z,2026-10-16T08:49:07Z,308,0,1,False

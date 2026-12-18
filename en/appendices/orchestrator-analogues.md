@@ -1,0 +1,60 @@
+# Does anyone have a process like the author's orchestrator
+
+16.12.2026, corrected 17.12.2026 (section 5). Comparison with the public README of `LLevella/orchestration`; it describes the rules before 04.12.2026, and some runs already followed the new ones. The search report verbatim: sources/2026-12-16-orchestrator-analogues.en.md; texts of papers and READMEs: sources/analogues/ (not published). What I re-checked myself is marked below.
+
+## 1. Answer
+
+1. **The process as a whole was not found.** But several 2026 projects combine several features at once, so the claim "nobody does this" would be wrong. The search found no published system that combines all the features.
+2. **Taken separately, almost all features already exist elsewhere**: roles from different vendors, a deterministic state machine, cycle limits, fail-closed, protection against edits by the reviewer, a log, the share of accepted comments. They are not new.
+3. **Not found elsewhere** (within this search): the independent Verifier must make a **new** attack that the Refuter did not have (4 targeted searches: 1 in code, 1 in GitHub repositories, 2 on the web). **Partly exists elsewhere: a mark that the check became weaker.** ARIS marks a review by its own family as preliminary (`provisional`) until another family accepts it. `SathiaAI` sets BLOCKED if there are fewer independent families than required, and lets such a panel through only with a recorded permission. `wwind123` records which reviewers dropped out (`removed_reviewers`), `agent-foundry` records the replacement of each seat with the reason and the remaining families (`provider_families`), sets a flag about the arbiter and the flag `fallback_relaxed` when after replacements only one vendor remains in the panel, `tagteam` records the loss of a role (`role_losses`), the reason and the replacement used. This cannot be claimed as new: a record that the reviewers became one vendor already exists in `agent-foundry` (checked against the `run-record.v1` schema and `convene.py`, commit `b825407`). In our own case the record of a lost guarantee applies to one role in the architecture process, not to all runs ([runs-vs-github.md](runs-vs-github.md), section 5). **An arbiter from another family only on deadlock:** 3 searches, no exact match; `agent-foundry` is close (there the arbiter is always called). The combination of all six processes in one tool was not searched for. **Not checked:** comparing a repeated objection by meaning. No correct search was aimed at this. Partial analogue: `wwind123` removes semantic repeats among comments accepted for the future.
+4. **The idea closest to auditing the final reviewer is the paper by Ali (arXiv 2611.05390, 09.2026)**: "Who can overrule an agent's decision?". Overruling is allowed only if there is verifiable evidence. The search agent missed it; I found it with a separate query. Difference: there the reviewer overrules the author's decision; in the author's orchestrator the final reviewer overrules the previous reviewer's decision. Two more works are close for code review. In Qiu and Gill (arXiv 2608.18167) the critic can dispute a reviewer's comment only by quoting code. In `SathiaAI/adversarial-review` a serious comment is withdrawn only with a reproducible argument and the agreement of an uninvolved reviewer from another family. Both withdraw a comment. The orchestrator's rule works in the other direction: the second reviewer cannot reject an already approved draft without naming a specific missed risk. There was no separate search for this feature.
+
+## 2. Closest systems
+
+| System | Matches | Differs | Maturity | Check |
+| --- | --- | --- | --- | --- |
+| `wwind123/coding-review-agent-loop` | State machine in Python, rounds, fail-closed, a human on dispute, tracking of dangling comments, semantic repeats, a signed record of a reduced council | A dispute after reconsideration is decided by a human, not by an arbiter from another family; different vendors are possible but not required | 13 stars, 597 files, commit 09.12.2026 | Code read partly (disputes, dangling comments, agent registry) |
+| `SathiaAI/adversarial-review` | The author's family is excluded from the reviewers in code; PASS / FAIL / BLOCKED is computed by a script; two roles from one family are not allowed; a serious comment is withdrawn only with an argument and the agreement of another family | One panel with a round of objections, not an author - reviewer cycle | 3 stars, 6 cases x 5 | Code read partly (`panel.py`, `aggregate.py`) |
+| `joogy06/agent-foundry` (avengers) | An arbiter from a provider without a seat in the panel; flag `fallback_arbiter_residual` if this failed | Records the replacement of each seat (`substitute_for`, reason) and the flag `fallback_relaxed` if one vendor remains; the arbiter is always called, not only on deadlock | 6 stars | Confirmed in the schemas and the protocol |
+| `sonusz/skills-pub` (auto-dev-sdk) | Gates from different vendors, a state machine on files, limit 10, then a human | No arbiter | 8 stars | README only |
+| ARIS (`wanshuiyin/...`) | Review by another family, 4 rounds, review by its own family counts as "preliminary" | The agent is in control; the goal is scientific papers | 20,950 stars | README only |
+| `cephalopod-ai/tagteam` | The audit must be done by another family; status "degraded" | "degraded" marks the loss of a role (`role_losses`), a replacement (`fallback_used`) and format failures, but not a vendor match | 1 star | README only |
+| `lploc94/cross-review` | Multi-round review of plans, code and PRs by another vendor | The ban on edits is only in the prompt | 179 stars, has a benchmark | README and the benchmark page |
+| `sputnicyoji/mission-runner` | Tree snapshots with `git write-tree`, read-only review | Vendors are not distinguished | - | README and code search |
+
+Vendor products cover only part of it: the Codex plugin for Claude Code (adversarial review and optional gates), "Rubber Duck" in GitHub Copilot (a second family, but the agent calls it itself), Uber uReview (comments are written by Claude and filtered by an OpenAI model; 65% of comments disappear by the last commit on rerun - this is an automatic measure, not the author's decision), AWS DevOps Agent (checking competing hypotheses about the cause of an outage).
+
+## 3. What has already been measured
+
+| Work | Result | What is missing |
+| --- | --- | --- |
+| lploc94 benchmark (10.2026, self-published) | 144 seeded defects in 99 PRs, plus clean PRs and decoys. Severity-weighted recall: Codex 0.916, Claude 0.892, Gemini 0.707. On 21 tasks from real PRs, together with the additional defects that the check found: 0.531 / 0.494 / 0.318. Fixes with a reviewer from the same vendor, from another vendor and with only the author's self-review barely differ (87-95%) | The judges are the participants themselves, the defects were written by Claude, ceiling effect. In 24 real PRs the check found another 111 defects, so recall on them is not a share of "all" defects |
+| Song, arXiv 2610.01471 | Review by the same model + another one found 56.7% of errors, two reviews by the same model - 42.7%. On code, a single review by the same model in a new session is ahead: F1 40.7 vs 37.2% | Vendor is confounded with model strength |
+| Refute-or-Promote, arXiv 2604.19049 | A critic from another family flagged 3 of 19 fixes approved by the same family | An observation, no control |
+| Xu, Chen, arXiv 2610.10961 | In 8 of 20 turns the comment was substantive; 3 cases are described where a failed review was counted as done | No miss rate |
+| Ali, arXiv 2611.05390 | Placement tasks: with full overrule rights the reviewer broke 85 of 96 correct solutions, with an evidence requirement - 0 | The zero partly follows from the rule itself. The cost of the rule is missed improvements to feasible but not optimal solutions: 2.1 and 6.3 pp in these tasks, and 51 and 87.5 pp in portfolio approval tasks (there the gain on correct solutions is 59.4 and 40.6 pp). In a separate check of full overrule rights with an explicit choice "keep / replace / hand over", Mistral broke all 48 correct solutions, Qwen none; there the rule saved Mistral from this but cost 62.5 pp of missed improvements. The models are small (Qwen3-8B, Mistral 24B), not code |
+| Qiu, Gill, arXiv 2608.18167 (DL4C workshop at ICML 2026) | False consensus between reviewer and critic; requiring explicit disagreement grounded in code helped | Vendors were not compared |
+| Zhou et al., arXiv 2606.15074 | The judge is not the model whose edit was rejected; +10.1% on average, but -7.5% on requirements | Documents, 5 tasks |
+| VeriLoop, arXiv 2611.38363 | Codex found 7 of 7 corrupted working folders, Claude Sonnet missed one defect in 6 of 6 repeats. Showing the reviewer the author's report did not change the verdicts | 16 folders, not code review; for Codex in this condition 5 of 48 trials were completed |
+| SWE-Review, arXiv 2607.06065 | Of 272 reviewer errors (Claude Opus 4.6), 167 are false approvals | Vendors were not compared |
+| Stone, Zenodo 21328807 (07.2026) | 294 confirmed defects, 15 models: 56.8% of defects are seen by exactly one model, Jaccard between families 0.29, a second reviewer raises coverage from 47% to 72% | One organisation; that the second one must be from another vendor is not shown |
+| Agrawal, NeurIPS 2026 workshop, "Three Agents Are Not Three Verifiers" | Three models from different families err together in 17.0% of cases, while under independence it would be 3.0%. If the dispute is settled by `pytest` rather than by another model, fewer wrong changes are accepted (8.5% vs 13.6%) and more correct ones (78.9% vs 45.1%) | Only the abstract was read |
+
+**Where room remains.** No work was found that crosses two factors: whether the reviewer sees the author's honest rationale, and whether it is from the same vendor. VeriLoop is closest: both were varied there, but there are few trials and the interaction was not computed. This is one targeted search, so this is a hint, not a proven gap.
+
+**What is new here.** The novelty is not that "different vendors check each other": in 2026 tools and papers this is a common technique. Among open PRs by AI agents that got AI review (data for 2025), review by the same product dominates: 208,145 PRs against 45,269 (Selvanayagam, Ghaleb, arXiv 2608.21311). What is new is the combination: rules on what grounds the second reviewer may overturn an already issued approval, plus measuring reviewer misses on accumulated runs.
+
+## 4. Limitations
+
+- Most properties are taken from READMEs. I looked at the code of four repositories, and only at the relevant places.
+- Cursor, Devin, Amp, Factory, CodeRabbit, Qodo, Zencoder, Google and Meta were not searched separately.
+- 16 of 25 GitHub searches were correct; there were 11 web searches, and the Ali paper was found with a separate query. Closed and poorly described repositories are not visible.
+
+## 5. Corrections of 17.12.2026
+
+- "5-8 features out of 12" is withdrawn: the list of 12 features was never defined, and the number cannot be reproduced.
+- The comparison of repeated objections was moved from "not found" to "not checked".
+- The partial analogues `wwind123` and `agent-foundry` were added.
+- The results of Ali and lploc94 were refined. In round 1 I mixed up two task domains in Ali and wrongly named the comparison baseline in lploc94; fixed in round 2 against tables 1 and 2 of the paper and the benchmark text (`sources/analogues/2611.05390.txt`, `bench.txt`; not published).
+- Round 3: `tagteam`, `agent-foundry` (by the `run-record.v1` schema, commit `b825407`) and Uber refined; added four works, the cost of the rule in Ali, Song's result on code and the exact venue of Qiu and Gill. All checked against the primary sources.
+- Round 2: the mark about a lost guarantee was moved from "not found" to "partly exists"; ARIS and SathiaAI were added (both were in the original search report, I had missed them). Clarified exactly which 4 searches were made.

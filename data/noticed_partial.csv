@@ -1,0 +1,149 @@
+url,sha,level,near_ids,n_lines,share_near,threads,bots,relation,author,reviewers,sample
+https://github.com/fastrepl/anarlog/pull/2791,9422664d9197b7ca610073ca9c3859633644951c,other file,[],68,0.0,3,,AI cross-vendor,devin,Graphite,natural
+https://github.com/fastrepl/anarlog/pull/2791,bb3d2347485d9b09f052a08e9f046f04567d8532,other file,[],7,0.0,3,,AI cross-vendor,devin,Graphite,natural
+https://github.com/fastrepl/anarlog/pull/2791,66279d338e720fed954b1d533ed7d309d626bde6,other file,[],2,0.0,3,,AI cross-vendor,devin,Graphite,natural
+https://github.com/fastrepl/anarlog/pull/2791,4607947053a286e698ba59e96c25bb6a1078e92a,other file,[],41,0.0,3,,AI cross-vendor,devin,Graphite,natural
+https://github.com/firecrawl/firecrawl/pull/2635,090061f84f8cc9467687a05e2476849f0acd2623,near,[0],36,0.16666666666666666,1,cubic-dev-ai,AI cross-vendor,devin,cubic,natural
+https://github.com/acepanel/panel/pull/1220,dd67bc47c4c95697ac2bec5fc94019b794292c98,summary only,[],11,0.0,0,,AI mixed,copilot-agent,CodeRabbit+Copilot review,natural
+https://github.com/acepanel/panel/pull/1220,bfc915013353e11d734b1eb56f1f745abf013d12,summary only,[],11,0.0,0,,AI mixed,copilot-agent,CodeRabbit+Copilot review,natural
+https://github.com/Ayato-kosaka/nanitabeyo/pull/645,d9548e95c1ddc6dcb378fdeaf1ddcbc6af39cf60,other file,[],5,0.0,1,,AI cross-vendor,copilot-agent,Codex review,natural
+https://github.com/Ayato-kosaka/nanitabeyo/pull/645,8ad04b10891673856cb17af5cd81c57bc826a5fc,other file,[],1,0.0,1,,AI cross-vendor,copilot-agent,Codex review,natural
+https://github.com/Ayato-kosaka/nanitabeyo/pull/645,46a3d17cd09601f9e2cad2db1be9c46d4272f4a4,other file,[],7,0.0,1,,AI cross-vendor,copilot-agent,Codex review,natural
+https://github.com/carstenartur/sandbox/pull/410,64b513fed161d3b11c278e8cb82c6ffd1a439f42,summary only,[],21,0.0,0,,AI+human,copilot-agent,Copilot review,natural
+https://github.com/RohanExploit/VishwaGuru/pull/138,3fb07792cacfdf21e0e0dd254b81faf0ec3e7e4f,no comments,[],1,0.0,0,,AI cross-vendor,jules,Copilot review,natural
+https://github.com/hml-brokerage/Compliant-/pull/110,ce061c2c1db1fa34cc7960974b6dae83ddc0b970,no comments,[],7,0.0,0,,AI cross-vendor,copilot-agent,Greptile,natural
+https://github.com/dwarwick/MusicSalesApp/pull/194,a424e1fa91ba7e269b8d6fff0de7465a5165c0a4,summary only,[],2,0.0,0,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/etaymor/border-badge/pull/74,173edef035ed80b2834f61d4c150eff7c579996f,summary only,[],3,0.0,0,,AI cross-vendor,devin,CodeRabbit,natural
+https://github.com/abhimehro/ctrld-sync/pull/133,5c20c27513521e7f039a48439e8b2624e7c16c15,same file,[],2,0.0,4,,AI cross-vendor,jules,Copilot review,natural
+https://github.com/JaguarRacingIPN/JaguarRacing/pull/34,f2f418feef5bb49ffeda22db86a94087fd8f7767,no comments,[],6,0.0,0,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/kaelfeitosa/rafaelsemino/pull/21,1b681ccc63dfa8a2dab7dc6d3971cd6ec41d614b,same file,[],3,0.0,1,,AI+human,jules,Gemini Code Assist,natural
+https://github.com/JaredCH/socialsecure/pull/430,b7079b2afdecef5caf27b765fb96a35f8e063e66,no comments,[],51,0.0,0,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/JaredCH/socialsecure/pull/430,51e7c3868678201e95f872e9e6c186c4a48f483e,no comments,[],3,0.0,0,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/goncaloruao/metro-porto/pull/6,2524a2039585852eec9556e80b2abeef7ab8bd37,no comments,[],2,0.0,0,,AI+human,copilot-agent,Copilot review,natural
+https://github.com/adamscourfield/Ember/pull/33,9b296a7c93ff950cd0ee34a8b9d15436891f10aa,no comments,[],10,0.0,0,,AI cross-vendor,copilot-agent,Codex review,natural
+https://github.com/fern-api/fern/pull/13660,30912bd42c9fb8d812b90f9417dcbd4d7151b292,near,[0],2,0.5,1,graphite-app,AI+human,devin,Claude app+Graphite,natural
+https://github.com/fern-api/fern/pull/13660,d692ec69f279adfbfb870783fba130d052629693,other file,[],1,0.0,1,,AI+human,devin,Claude app+Graphite,natural
+https://github.com/fern-api/fern/pull/13660,332ebacc0ff239d406135354446a9887e0aef74a,other file,[],5,0.0,1,,AI+human,devin,Claude app+Graphite,natural
+https://github.com/www-infinity4/Git-Stream/pull/1,cbce4d2806b32ec75a21a60f24545536415cf2bb,no comments,[],12,0.0,0,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/jaegertracing/jaeger/pull/8246,22442ce86023e2dc44747203e46f7a4fcb96718a,other file,[],25,0.0,1,,AI+human,copilot-agent,Copilot review,natural
+https://github.com/airbytehq/airbyte-python-cdk/pull/962,60bae81518e4e2c908a0d70a9bdedcec2e97d791,same file,[],42,0.0,2,,AI+human,devin,Copilot review,natural
+https://github.com/OuroborosCollective/Wasd/pull/305,8f0ca4642ce0345ebbb33d7cc95df58222c1bb6d,summary only,[],16,0.0,0,,AI cross-vendor,jules,Cursor Bugbot,natural
+https://github.com/Badgerk1/live-edge-3d-probe/pull/223,5a5f077511a2e818ec79b51a00fb497eb7236a80,no comments,[],6,0.0,0,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/vellum-ai/vellum-assistant/pull/26355,76ea496eb6c926246d2ebd3040940667af0610d4,summary only,[],2,0.0,0,,AI+human,devin,Codex review,natural
+https://github.com/midnghtsapphire/reese-reviews/pull/55,42521c14f78bf3e928dda7e838c492fe3e3dda63,summary only,[],1,0.0,0,,AI cross-vendor,devin,cubic,natural
+https://github.com/JavaGamer/RenpyWebFlowchartViewer/pull/72,487fd9aa025cd195b3e92fc7bb3564544924f8a0,other file,[],15,0.0,3,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/JavaGamer/RenpyWebFlowchartViewer/pull/72,b3c9658ca72e260645cca05366c4572a78f72c5a,other file,[],13,0.0,3,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/phgnam/ai-florist-coach-blog/pull/14,57d5a2f9c63ea346613de5bf024c9f8b38923539,same file,[],3,0.0,1,,AI cross-vendor,devin,cubic,natural
+https://github.com/smith6jt-cop/HPCsizer/pull/11,ada7f697c48e4a1a9bff54288cea0b52dbf5c52f,summary only,[],2,0.0,0,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/zagrajmy/ludamus/pull/283,a115ab0356e4b0a6ed348bb2c233535e192362b8,other file,[],1,0.0,23,,AI+human,cursor-agent,Devin+rams-design-review,natural
+https://github.com/zagrajmy/ludamus/pull/283,a14b76c676a30586146a4f94f9a32cb87d6a3513,near,[17],9,0.2222222222222222,23,devin-ai-integration,AI+human,cursor-agent,Devin+rams-design-review,natural
+https://github.com/gb119/stoner_measurement/pull/233,e5569e47631fd80e4b9311b5a18dd951205513c2,same file,[],3,0.0,3,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/gb119/stoner_measurement/pull/233,07d10080a3d786f270129667f42c987d59ebcfbb,same file,[],4,0.0,3,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/gb119/stoner_measurement/pull/233,d4f5c7bf5957b16edd6a4c28b47a97dd5886c2bb,other file,[],1,0.0,3,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/hyperlocalise/hyperlocalise/pull/722,3eb118d83db9e2a22b9ea5115aac159c44e47348,same file,[],4,0.0,2,,AI cross-vendor,cursor-agent,Greptile,natural
+https://github.com/github/gh-aw/pull/43304,362ce0daf7cc012b0a57c6d4f5b20fb552fba50a,no comments,[],2,0.0,0,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/github/gh-aw/pull/43304,25459cd3e6231acc18ffc6dd6d1b4f67d648f474,no comments,[],1,0.0,0,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/m0420/idlegif/pull/1,fcb46b7fb9a91952a548472f9804a52cb8ad7cf3,no comments,[],1,0.0,0,,AI+human,copilot-agent,Copilot review,natural
+https://github.com/nicholasxng/AG-beta/pull/43,c73a23553224cee224f03796cb2f2695006b0daf,summary only,[],3,0.0,0,,AI cross-vendor,jules,CodeRabbit,natural
+https://github.com/testlearnernord/Bloodwake/pull/1,740be278d897f66925d8d39c93aafaae508f1383,same file,[],2,0.0,5,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/moeller-projects/reviewforge/pull/3,694df8f1eaed063a7a3521fe28170b19c2cb8790,other file,[],9,0.0,3,,AI cross-vendor,copilot-agent,Greptile,natural
+https://github.com/baconinho/skills-expand-your-team-with-copilot/pull/13,5ef7977c55cb43faac833b05e7c72aaef1c18387,no comments,[],2,0.0,0,,AI+human,copilot-agent,Copilot review,natural
+https://github.com/baconinho/skills-expand-your-team-with-copilot/pull/13,4c713ce1af902e221be899e503b31b80d1e9421f,no comments,[],1,0.0,0,,AI+human,copilot-agent,Copilot review,natural
+https://github.com/baconinho/skills-expand-your-team-with-copilot/pull/12,5ef7977c55cb43faac833b05e7c72aaef1c18387,no comments,[],1,0.0,0,,AI+human,copilot-agent,Copilot review,natural
+https://github.com/programmierbar/website/pull/248,bfcb910466c94ca17ba8f5758cda1cdc5c8edf8f,other file,[],42,0.0,7,,AI cross-vendor,claude-app,Codex review+Copilot review,natural
+https://github.com/programmierbar/website/pull/248,46117d8a2f4fef0f4c1de3f98bff00bedccb53ab,near,[3],4,0.75,7,copilot-pull-request-reviewer,AI cross-vendor,claude-app,Codex review+Copilot review,natural
+https://github.com/github/gh-aw/pull/53766,aa9b67cc46850d40c5b5287389135f23cc0eb55f,other file,[],1,0.0,4,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/fderuiter/deruiter.dev/pull/396,b3e5ee49ac167b58d3a25f055e787460f24fbfec,summary only,[],0,0.0,0,,AI cross-vendor,jules,CodeRabbit,natural
+https://github.com/plures/plureslm-openclaw/pull/30,73a209b7c080b3477a8c7896f4f68cddf8f2e8f5,same file,[],4,0.0,1,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/OuroborosCollective/Sovereign-Studio-ato/pull/1700,bdeab3192885e04c23de07f1b1f54004edf42788,summary only,[],59,0.0,0,,AI cross-vendor,jules,Codex review,natural
+https://github.com/outliner-online/auto-coder/pull/1686,fefa754ec390c91d37fe8ee61242dcc6ab0aff0d,other file,[],2,0.0,5,,AI cross-vendor,codex-cloud,auto-coder-reviewer,natural
+https://github.com/SkOrDs-02/sergeant/pull/1097,2afebfb4757a5fb6cbd17804fb574a7e45812ac5,summary only,[],1,0.0,0,,AI cross-vendor,claude-app,CodeRabbit,natural
+https://github.com/SkOrDs-02/sergeant/pull/1097,6a8efa5ccc484b3552d8b2e152cacd59f0191a0c,summary only,[],16,0.0,0,,AI cross-vendor,claude-app,CodeRabbit,natural
+https://github.com/SkOrDs-02/sergeant/pull/1097,f4d737b331c6bf9fc9a87d3105fd197c0b9fe70c,summary only,[],5,0.0,0,,AI cross-vendor,claude-app,CodeRabbit,natural
+https://github.com/BerriAI/litellm/pull/41836,29cd11bec6134e6e08201c0674d37341c9fa63d0,other file,[],40,0.0,3,,AI+human,devin,Cursor Bugbot+Greptile+litereview,natural
+https://github.com/BerriAI/litellm/pull/41836,84d91bbe8742aff639c3cd009acdce4d3c8efc47,other file,[],1,0.0,3,,AI+human,devin,Cursor Bugbot+Greptile+litereview,natural
+https://github.com/TracecatHQ/tracecat/pull/3569,4306e8fc1725bbb20fb6a0b096fb8f5d19a6b4d2,summary only,[],15,0.0,0,,AI+human,devin,zeropath-ai,natural
+https://github.com/glincker/thesvg/pull/1107,d9bb38400a9a9ea8d0f7587858827f2795a35c31,near,[0],1,1.0,1,greptile-apps,AI+human,jules,CodeRabbit+Greptile,natural
+https://github.com/Pryancito/eclipse/pull/1418,4f76a4c55a3b83b14ed723b861bc90fa3fea94f4,no comments,[],3,0.0,0,,AI cross-vendor,claude-app,Copilot review,natural
+https://github.com/github/gh-aw/pull/65493,240d76ec4d2bab6ef0b868965af54a4847f58aad,no comments,[],3,0.0,0,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/makr-code/ThemisDB/pull/7168,59ba1351bd0cdaeeb685b9d4513e9969dda3d828,summary only,[],1,0.0,0,,AI same-vendor,copilot-agent,Copilot review,natural
+https://github.com/Bad-Mango-Solutions/back-pocket-emulator/pull/273,ca19daa88d678e72143caeb38ebf96dc0a99663f,same file,[],1,0.0,2,,AI+human,copilot-agent,Copilot review,natural
+https://github.com/pwiereng/inxr2/pull/5,789a7a48b0e3eea6d9a44f4163f20405a6ef9015,summary only,[],5,0.0,0,,AI cross-vendor,claude-code,Copilot review,natural
+https://github.com/rob-mur/simple-strength-assistant/pull/15,21696157c292ddb730760e47ac2fecf5f7004b77,summary only,[],63,0.0,0,,AI same-vendor,claude-code,Claude app,natural
+https://github.com/rob-mur/simple-strength-assistant/pull/15,7ce14e56342bc3cf24c9e51361d12beb15dc22bd,summary only,[],8,0.0,0,,AI same-vendor,claude-code,Claude app,natural
+https://github.com/boardsesh/boardsesh/pull/653,053ee019b0523b7ebda78d5d4dd2ca6a04d897f9,summary only,[],6,0.0,0,,AI same-vendor,claude-code,Claude app,natural
+https://github.com/boardsesh/boardsesh/pull/653,967b75b4627dfd8adb84b7dde13934bc002dd9a3,summary only,[],4,0.0,0,,AI same-vendor,claude-code,Claude app,natural
+https://github.com/koharin55/health_forecast/pull/2,fc45a2d38cd0862b7e298d567944d0a71b4d01f2,near,[0],8,0.375,2,chatgpt-codex-connector,AI cross-vendor,claude-code,Codex review,natural
+https://github.com/koharin55/health_forecast/pull/2,d73a98da354b6a23db36f2467990de0c93ec6734,other file,[],1,0.0,2,,AI cross-vendor,claude-code,Codex review,natural
+https://github.com/davefowler/agenttree/pull/217,7eb444a60b1601957db4a5f7628354c1ae5ff859,summary only,[],1,0.0,0,,AI same-vendor,claude-code,Claude app,natural
+https://github.com/davefowler/agenttree/pull/216,c8a7debf5836a12b34308dcad069a6255aa26bd9,summary only,[],50,0.0,0,,AI same-vendor,claude-code,Claude app,natural
+https://github.com/SprecherEast/sprecher-east-neighborhood-website/pull/40,d03364b15291494b31298c901df3736ed88f25f0,same file,[],2,0.0,10,,AI cross-vendor,claude-code,CodeRabbit+Copilot review,natural
+https://github.com/tenstorrent/tt-metal/pull/39609,6c4ad580bd6e719b89d673a9f79c81fe65108ccd,same file,[],1,0.0,11,,AI+human,claude-code,Copilot review,natural
+https://github.com/johnrclem/hashtracks-web/pull/258,cec8e64525e5c4cbea95f75fcc950fd4ea3d8405,other file,[],9,0.0,1,,AI cross-vendor,claude-code,CodeRabbit+Codex review+Gemini Code Assist,natural
+https://github.com/johnrclem/hashtracks-web/pull/341,dc556cc1a6ec9f4fb62014a50083252ef9fe1e22,same file,[],1,0.0,3,,AI mixed,claude-code,Claude app+CodeRabbit+Gemini Code Assist,natural
+https://github.com/ianlintner/space-tycoon/pull/38,53744b7ff93e43d0a988c3ffe08e4e5b7e10b773,no comments,[],1,0.0,0,,AI same-vendor,claude-code,Claude app,natural
+https://github.com/bitcoinaustria/kassiber/pull/153,74740cf942c0d6098127eb59c2b998af97cb0a23,other file,[],1,0.0,1,,AI cross-vendor,claude-code,Codex review,natural
+https://github.com/bitcoinaustria/kassiber/pull/153,c2b3c525c76c56d85cedc8df7af0e3851dd0944c,other file,[],2,0.0,1,,AI cross-vendor,claude-code,Codex review,natural
+https://github.com/chrischall/evite-mcp/pull/22,d2dc6319f2eba904a8dcaedfca0fa5492029b8ef,summary only,[],16,0.0,0,,AI same-vendor,claude-code,Claude app,natural
+https://github.com/KalleoPinheiro/blog.kalleopinheiro.dev/pull/119,42af74afde593213a63bf5e392315888980b496a,summary only,[],3,0.0,0,,AI cross-vendor,claude-code,CodeRabbit,natural
+https://github.com/earlyprototype/lucier-gpt2-activ-tensor-reson-experiments/pull/49,0dabb42ce5f874068136e548aa13c36e6df79d86,same file,[],3,0.0,3,,AI cross-vendor,claude-code,CodeRabbit,natural
+https://github.com/cameronsjo/spec-compare/pull/37,2171bb2540d5e7ef01e3e617f8eaf5c3d7a6e2e5,no comments,[],1,0.0,0,,AI cross-vendor,claude-code,CodeRabbit,natural
+https://github.com/teslamint/compound-loop/pull/26,22fcd46316bd2888f18b85a8ac9faa1f056e33cf,other file,[],1,0.0,1,,cross-vendor,claude-code,CodeRabbit,targeted
+https://github.com/exocortex-collective/cortex-gateway/pull/16,2a5d03c619a9cd0a76cd1b6c264c1f916b9cd8a6,near,[12],1,1.0,27,gemini-code-assist,AI cross-vendor,anthropic,Gemini Code Assist,natural
+https://github.com/yuens1002/artisan-roast/pull/76,c639f083f92d6360c5d1043365083fcbc9b06a74,near,"[1, 4]",46,0.4782608695652174,9,copilot-pull-request-reviewer,AI cross-vendor,anthropic,Copilot review,natural
+https://github.com/yuens1002/artisan-roast/pull/76,3b0c944bcbda3d11c5d14ade71d185f5d417aad9,other file,[],1,0.0,9,,AI cross-vendor,anthropic,Copilot review,natural
+https://github.com/yuens1002/artisan-roast/pull/76,5438a0257c617a9891d4d9c2ccfa36a43c64e56e,same file,[],63,0.0,9,,AI cross-vendor,anthropic,Copilot review,natural
+https://github.com/icook/tiny-congress/pull/456,7bdcca5d90c982665e90b5df64f52e4f1747df53,same file,[],18,0.0,5,,AI same-vendor,anthropic,Claude app,natural
+https://github.com/icook/tiny-congress/pull/456,004733d3f376a72f1f32ee7bc2189db594c0150e,same file,[],1,0.0,5,,AI same-vendor,anthropic,Claude app,natural
+https://github.com/Dis1092006/agentrium/pull/4,24d2b6b46091d7c0e89123d68cef17fe8ee4434d,same file,[],8,0.0,2,,AI cross-vendor,anthropic,Copilot review,natural
+https://github.com/opendatahub-io/odh-dashboard/pull/7400,a8693e3c09862d8636881d149caebfa6e38251d0,other file,[],5,0.0,18,,AI cross-vendor,anthropic,CodeRabbit,natural
+https://github.com/jaydee829/shelfwright/pull/73,06d3660769f2ad7147bb0589a743975b37526e6d,near,"[0, 1]",66,0.16666666666666666,3,gemini-code-assist,AI cross-vendor,anthropic,Gemini Code Assist,natural
+https://github.com/jaydee829/shelfwright/pull/73,7cbdd3ddf81642d4db2c55cf05137b51c860a5be,other file,[],15,0.0,3,,AI cross-vendor,anthropic,Gemini Code Assist,natural
+https://github.com/Lykhoyda/QaReN/pull/448,8c189511144d9402a3db911a7f8a6023235c2dce,same file,[],4,0.0,3,,AI cross-vendor,anthropic,Codex review,natural
+https://github.com/SWYP14th-Team3/FrontEnd/pull/14,1dd352831a3dc1c0de9822395965c2273d542579,summary only,[],4,0.0,0,,AI same-vendor,anthropic,Claude app,natural
+https://github.com/SWYP14th-Team3/FrontEnd/pull/14,28cce7824d9e8f2aa3d5b8143a543739de07307c,summary only,[],3,0.0,0,,AI same-vendor,anthropic,Claude app,natural
+https://github.com/onionoriginals/sdk/pull/383,73eac12ad13142981c0f5a229cd59025cdddde06,same file,[],4,0.0,3,,AI cross-vendor,anthropic,CodeRabbit+Codex review+Greptile,natural
+https://github.com/TheLightbulbCompany/lightbulb/pull/1217,2c4d61fbd9c4f3b40ba6a4d24cb978406460ed35,summary only,[],32,0.0,0,,AI same-vendor,anthropic,Claude app,natural
+https://github.com/TheLightbulbCompany/lightbulb/pull/1217,1743933450b6aa2b6d17bdb2f6f7c568e0f78fe3,summary only,[],1,0.0,0,,AI same-vendor,anthropic,Claude app,natural
+https://github.com/TheLightbulbCompany/lightbulb/pull/1217,efc45a683a521ab7bfab0e2f3aac55809f3f3217,summary only,[],1,0.0,0,,AI same-vendor,anthropic,Claude app,natural
+https://github.com/TheLightbulbCompany/lightbulb/pull/1217,5c7bad8662245b3ec2e23fd984c84b0734e959cc,summary only,[],1,0.0,0,,AI same-vendor,anthropic,Claude app,natural
+https://github.com/eltmon/overdeck/pull/2881,353247e0e04bd19ec388ae66cde4b6ab2f211e61,other file,[],4,0.0,6,,AI cross-vendor,anthropic,CodeRabbit,natural
+https://github.com/eltmon/overdeck/pull/2881,be7b88167702eccc4476d2e526bdf1044cd9d821,other file,[],30,0.0,6,,AI cross-vendor,anthropic,CodeRabbit,natural
+https://github.com/eltmon/overdeck/pull/2881,cbf6b22b72673a66ff384b9cea56fe28c7a9c4d3,other file,[],3,0.0,6,,AI cross-vendor,anthropic,CodeRabbit,natural
+https://github.com/eltmon/overdeck/pull/2845,de5b0152ccb2a600bde13bd9e0579ca867abf06e,summary only,[],3,0.0,0,,AI cross-vendor,anthropic,CodeRabbit,natural
+https://github.com/galaxyproject/brc-analytics/pull/1599,6d3eb2f458d281fae4ae8c360353bfa131b85d36,summary only,[],16,0.0,0,,AI+human,anthropic,Copilot review,natural
+https://github.com/galaxyproject/brc-analytics/pull/1599,77c1fa465d8e2a60cb4c75f96fceea03d846b7ed,summary only,[],5,0.0,0,,AI+human,anthropic,Copilot review,natural
+https://github.com/galaxyproject/brc-analytics/pull/1642,1685e7a0edd53e37ef6614fd8e102d2ce6b4401e,summary only,[],9,0.0,0,,AI+human,anthropic,Copilot review,natural
+https://github.com/karanhudia/borg-ui/pull/1461,52e391d8499fa763432c290296c045236de6ff1b,near,[2],1,1.0,5,coderabbitai,AI cross-vendor,anthropic,CodeRabbit,natural
+https://github.com/karanhudia/borg-ui/pull/1461,0e3743eca07ead181d3aeee2cbc82434f2a799f9,near,[1],8,0.25,5,coderabbitai,AI cross-vendor,anthropic,CodeRabbit,natural
+https://github.com/linagora/twake-on-matrix/pull/3556,9dac025c05e5b35dc41dfd64a82c678b917cb0c8,near,"[5, 7, 13, 17]",6,0.6666666666666666,20,coderabbitai,AI+human,anthropic,CodeRabbit,natural
+https://github.com/google/wasefire/pull/1136,9baa260c8a063effd42b7f7b89c78184a63e89ad,other file,[],4,0.0,1,,AI+human,google,Gemini Code Assist,natural
+https://github.com/prismalens/prismalens/pull/935,e7858889e05f8e302575c5bff02a97b23125b137,summary only,[],1,0.0,0,,AI cross-vendor,google,CodeRabbit,natural
+https://github.com/prismalens/prismalens/pull/935,c00e9a07d4004b0c294c0c5bbd86a32d26d6f033,summary only,[],30,0.0,0,,AI cross-vendor,google,CodeRabbit,natural
+https://github.com/prismalens/prismalens/pull/935,99aa667a969525e12995a81ca0c5cf38d6cce8e0,summary only,[],6,0.0,0,,AI cross-vendor,google,CodeRabbit,natural
+https://github.com/Prekzursil/env-inspector/pull/35,1554681abdb1453b67c5e5f9d27e6deaaf7d32c7,other file,[],11,0.0,5,,AI mixed,openai,CodeRabbit+Codex review+devloai,natural
+https://github.com/Prekzursil/env-inspector/pull/35,eff895c6411966c942d7974b913c1c6f7e682edc,other file,[],1,0.0,5,,AI mixed,openai,CodeRabbit+Codex review+devloai,natural
+https://github.com/Prekzursil/env-inspector/pull/35,db97938e38631d0465e58e52768cbfb0a1a8ae93,near,[2],59,0.03389830508474576,5,coderabbitai,AI mixed,openai,CodeRabbit+Codex review+devloai,natural
+https://github.com/Prekzursil/env-inspector/pull/33,1554681abdb1453b67c5e5f9d27e6deaaf7d32c7,near,[0],174,0.011494252873563218,14,coderabbitai,AI mixed,openai,CodeRabbit+Codex review+devloai,natural
+https://github.com/Prekzursil/env-inspector/pull/33,eff895c6411966c942d7974b913c1c6f7e682edc,other file,[],2,0.0,14,,AI mixed,openai,CodeRabbit+Codex review+devloai,natural
+https://github.com/Prekzursil/env-inspector/pull/33,5fd465ff11631b5a5d2192d4c5750a8d14f9fbde,other file,[],1,0.0,14,,AI mixed,openai,CodeRabbit+Codex review+devloai,natural
+https://github.com/Prekzursil/env-inspector/pull/33,db97938e38631d0465e58e52768cbfb0a1a8ae93,near,"[4, 5]",196,0.02040816326530612,14,coderabbitai,AI mixed,openai,CodeRabbit+Codex review+devloai,natural
+https://github.com/Prekzursil/env-inspector/pull/33,e28aa1473d0905e1db5d4c6e42340c3ce7bf97fd,near,"[3, 4, 13]",72,0.08333333333333333,14,coderabbitai,AI mixed,openai,CodeRabbit+Codex review+devloai,natural
+https://github.com/kubohiroya/hierarchidb/pull/754,8753c3cf84d75c5836b3df09ae52a9081917d4f3,no comments,[],3,0.0,0,,AI cross-vendor,openai,Gemini Code Assist,natural
+https://github.com/kubohiroya/hierarchidb/pull/754,27930da67b0066d5078ed1bad831d6718ea41a06,no comments,[],4,0.0,0,,AI cross-vendor,openai,Gemini Code Assist,natural
+https://github.com/Electivus/Apex-Log-Viewer/pull/611,60aa94eac202757bdee4c062d5914b0b7037beaa,same file,[],55,0.0,5,,AI same-vendor,openai,Codex review,natural
+https://github.com/yieldspace/imago/pull/362,6d26662551cbdee559abed330202064a03bdea08,near,[14],1,1.0,23,copilot-pull-request-reviewer,AI mixed,openai,Codex review+Copilot review,natural
+https://github.com/jscraik/Agent-Skills/pull/68,4ab0726df53c36c7dbd5026be6e65639ea9ba5d5,other file,[],17,0.0,9,,AI mixed,openai,Codex review+Greptile,natural
+https://github.com/paul-bouzian/Skein/pull/83,692619ed8356c519cd02c8dacb9962ba2c59f017,same file,[],4,0.0,17,,AI mixed,openai,CodeAnt+CodeRabbit+Codex review,natural
+https://github.com/paul-bouzian/Skein/pull/94,a51446db9d9a1002ae3eb168a51e6041ac49283d,near,"[7, 13, 16]",190,0.05263157894736842,31,coderabbitai,AI mixed,openai,CodeAnt+CodeRabbit+Codex review,natural
+https://github.com/paul-bouzian/Skein/pull/94,f99f9200f0b80e2f5cfba34555d30a31c34e897c,same file,[],1,0.0,31,,AI mixed,openai,CodeAnt+CodeRabbit+Codex review,natural
+https://github.com/paul-bouzian/Skein/pull/94,eaca95e9b8455d5e05d349743a290f4d316cc063,near,"[13, 23]",41,0.07317073170731707,31,chatgpt-codex-connector;coderabbitai,AI mixed,openai,CodeAnt+CodeRabbit+Codex review,natural
+https://github.com/Joey-Tools/codex-workflow-hygiene/pull/7,2ee4b4fbdb0f244407593b8745185aaebe7b1302,near,[4],65,0.06153846153846154,10,chatgpt-codex-connector,AI same-vendor,openai,Codex review,natural
+https://github.com/Joey-Tools/codex-workflow-hygiene/pull/7,da24666eab83a603fae423475aff954d1bceb5ef,same file,[],10,0.0,10,,AI same-vendor,openai,Codex review,natural
+https://github.com/Joey-Tools/codex-workflow-hygiene/pull/8,2ee4b4fbdb0f244407593b8745185aaebe7b1302,same file,[],12,0.0,4,,AI same-vendor,openai,Codex review,natural
+https://github.com/QuantStrategyLab/QuantAIService/pull/13,a59727bbbee1100ae6546711903f7b4b15623e19,summary only,[],4,0.0,0,,AI cross-vendor,openai,Cursor Bugbot,natural
+https://github.com/QuantStrategyLab/QuantAIService/pull/61,17a5e74e10d4814154e6865e53ee6cc94d693433,summary only,[],1,0.0,0,,AI same-vendor,openai,Codex review,natural
+https://github.com/AnkanMisra/MicroAI-Paygate/pull/264,f6fc27f5cf868e8499b1600df19a66c1e908fdee,same file,[],4,0.0,20,,AI mixed,openai,CodeRabbit+Codex review+Greptile,natural
+https://github.com/AnkanMisra/MicroAI-Paygate/pull/264,2a2c4de40f5d9caa109dca0ceb210285c3833636,same file,[],1,0.0,20,,AI mixed,openai,CodeRabbit+Codex review+Greptile,natural
+https://github.com/QuantStrategyLab/QuantAIService/pull/71,4f7b2ab70b9761988446c7f603c9bd718a660270,same file,[],12,0.0,4,,AI same-vendor,openai,Codex review,natural
+https://github.com/Joey-Tools/codex-review-workflows/pull/59,518adeef0da58df32ec5bbbac0f7eec85af86151,near,"[2, 4, 7]",7,0.14285714285714285,9,chatgpt-codex-connector,AI same-vendor,openai,Codex review,natural

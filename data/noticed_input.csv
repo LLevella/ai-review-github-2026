@@ -1,0 +1,201 @@
+url,sample,author,reviewers,relation,n_fixes,added
+https://github.com/fastrepl/anarlog/pull/2791,natural,devin,Graphite,AI cross-vendor,4,744
+https://github.com/firecrawl/firecrawl/pull/2635,natural,devin,cubic,AI cross-vendor,1,37
+https://github.com/acepanel/panel/pull/1220,natural,copilot-agent,CodeRabbit+Copilot review,AI mixed,2,1995
+https://github.com/Ayato-kosaka/nanitabeyo/pull/645,natural,copilot-agent,Codex review,AI cross-vendor,3,3728
+https://github.com/carstenartur/sandbox/pull/410,natural,copilot-agent,Copilot review,AI+human,1,719
+https://github.com/RohanExploit/VishwaGuru/pull/138,natural,jules,Copilot review,AI cross-vendor,1,33
+https://github.com/hml-brokerage/Compliant-/pull/110,natural,copilot-agent,Greptile,AI cross-vendor,1,18
+https://github.com/dwarwick/MusicSalesApp/pull/194,natural,copilot-agent,Copilot review,AI same-vendor,1,62
+https://github.com/etaymor/border-badge/pull/74,natural,devin,CodeRabbit,AI cross-vendor,1,43
+https://github.com/abhimehro/ctrld-sync/pull/133,natural,jules,Copilot review,AI cross-vendor,1,56
+https://github.com/JaguarRacingIPN/JaguarRacing/pull/34,natural,copilot-agent,Copilot review,AI same-vendor,1,33
+https://github.com/kaelfeitosa/rafaelsemino/pull/21,natural,jules,Gemini Code Assist,AI+human,1,16
+https://github.com/JaredCH/socialsecure/pull/430,natural,copilot-agent,Copilot review,AI same-vendor,2,670
+https://github.com/goncaloruao/metro-porto/pull/6,natural,copilot-agent,Copilot review,AI+human,1,2
+https://github.com/adamscourfield/Ember/pull/33,natural,copilot-agent,Codex review,AI cross-vendor,1,2810
+https://github.com/fern-api/fern/pull/13660,natural,devin,Claude app+Graphite,AI+human,3,89
+https://github.com/www-infinity4/Git-Stream/pull/1,natural,copilot-agent,Copilot review,AI same-vendor,1,2272
+https://github.com/jaegertracing/jaeger/pull/8246,natural,copilot-agent,Copilot review,AI+human,1,214
+https://github.com/airbytehq/airbyte-python-cdk/pull/962,natural,devin,Copilot review,AI+human,1,519
+https://github.com/OuroborosCollective/Wasd/pull/305,natural,jules,Cursor Bugbot,AI cross-vendor,1,36
+https://github.com/Badgerk1/live-edge-3d-probe/pull/223,natural,copilot-agent,Copilot review,AI same-vendor,1,18
+https://github.com/vellum-ai/vellum-assistant/pull/26355,natural,devin,Codex review,AI+human,1,6
+https://github.com/midnghtsapphire/reese-reviews/pull/55,natural,devin,cubic,AI cross-vendor,1,647
+https://github.com/JavaGamer/RenpyWebFlowchartViewer/pull/72,natural,copilot-agent,Copilot review,AI same-vendor,2,1266
+https://github.com/phgnam/ai-florist-coach-blog/pull/14,natural,devin,cubic,AI cross-vendor,1,1259
+https://github.com/smith6jt-cop/HPCsizer/pull/11,natural,copilot-agent,Copilot review,AI same-vendor,1,17
+https://github.com/zagrajmy/ludamus/pull/283,natural,cursor-agent,Devin+rams-design-review,AI+human,2,2170
+https://github.com/gb119/stoner_measurement/pull/233,natural,copilot-agent,Copilot review,AI same-vendor,3,1293
+https://github.com/hyperlocalise/hyperlocalise/pull/722,natural,cursor-agent,Greptile,AI cross-vendor,1,202
+https://github.com/github/gh-aw/pull/43304,natural,copilot-agent,Copilot review,AI same-vendor,2,3
+https://github.com/m0420/idlegif/pull/1,natural,copilot-agent,Copilot review,AI+human,1,234
+https://github.com/nicholasxng/AG-beta/pull/43,natural,jules,CodeRabbit,AI cross-vendor,1,8
+https://github.com/testlearnernord/Bloodwake/pull/1,natural,copilot-agent,Copilot review,AI same-vendor,1,6674
+https://github.com/moeller-projects/reviewforge/pull/3,natural,copilot-agent,Greptile,AI cross-vendor,1,4962
+https://github.com/baconinho/skills-expand-your-team-with-copilot/pull/13,natural,copilot-agent,Copilot review,AI+human,2,64
+https://github.com/baconinho/skills-expand-your-team-with-copilot/pull/12,natural,copilot-agent,Copilot review,AI+human,1,103
+https://github.com/programmierbar/website/pull/248,natural,claude-app,Codex review+Copilot review,AI cross-vendor,2,3247
+https://github.com/github/gh-aw/pull/53766,natural,copilot-agent,Copilot review,AI same-vendor,1,1272
+https://github.com/fderuiter/deruiter.dev/pull/396,natural,jules,CodeRabbit,AI cross-vendor,1,890
+https://github.com/plures/plureslm-openclaw/pull/30,natural,copilot-agent,Copilot review,AI same-vendor,1,50
+https://github.com/OuroborosCollective/Sovereign-Studio-ato/pull/1700,natural,jules,Codex review,AI cross-vendor,1,26052
+https://github.com/outliner-online/auto-coder/pull/1686,natural,codex-cloud,auto-coder-reviewer,AI cross-vendor,1,324
+https://github.com/SkOrDs-02/sergeant/pull/1097,natural,claude-app,CodeRabbit,AI cross-vendor,3,2553
+https://github.com/BerriAI/litellm/pull/41836,natural,devin,Cursor Bugbot+Greptile+litereview,AI+human,2,2599
+https://github.com/TracecatHQ/tracecat/pull/3569,natural,devin,zeropath-ai,AI+human,1,15
+https://github.com/glincker/thesvg/pull/1107,natural,jules,CodeRabbit+Greptile,AI+human,1,15
+https://github.com/Pryancito/eclipse/pull/1418,natural,claude-app,Copilot review,AI cross-vendor,1,1379
+https://github.com/github/gh-aw/pull/65493,natural,copilot-agent,Copilot review,AI same-vendor,1,20
+https://github.com/makr-code/ThemisDB/pull/7168,natural,copilot-agent,Copilot review,AI same-vendor,1,1
+https://github.com/Bad-Mango-Solutions/back-pocket-emulator/pull/273,natural,copilot-agent,Copilot review,AI+human,1,241
+https://github.com/pwiereng/inxr2/pull/5,natural,claude-code,Copilot review,AI cross-vendor,1,2881
+https://github.com/rob-mur/simple-strength-assistant/pull/15,natural,claude-code,Claude app,AI same-vendor,2,7012
+https://github.com/boardsesh/boardsesh/pull/653,natural,claude-code,Claude app,AI same-vendor,2,4228
+https://github.com/koharin55/health_forecast/pull/2,natural,claude-code,Codex review,AI cross-vendor,2,626
+https://github.com/davefowler/agenttree/pull/217,natural,claude-code,Claude app,AI same-vendor,1,228
+https://github.com/davefowler/agenttree/pull/216,natural,claude-code,Claude app,AI same-vendor,1,387
+https://github.com/SprecherEast/sprecher-east-neighborhood-website/pull/40,natural,claude-code,CodeRabbit+Copilot review,AI cross-vendor,1,8861
+https://github.com/tenstorrent/tt-metal/pull/39609,natural,claude-code,Copilot review,AI+human,1,1324
+https://github.com/johnrclem/hashtracks-web/pull/258,natural,claude-code,CodeRabbit+Codex review+Gemini Code Assist,AI cross-vendor,1,88
+https://github.com/johnrclem/hashtracks-web/pull/341,natural,claude-code,Claude app+CodeRabbit+Gemini Code Assist,AI mixed,1,78
+https://github.com/ianlintner/space-tycoon/pull/38,natural,claude-code,Claude app,AI same-vendor,1,129
+https://github.com/bitcoinaustria/kassiber/pull/153,natural,claude-code,Codex review,AI cross-vendor,2,297
+https://github.com/chrischall/evite-mcp/pull/22,natural,claude-code,Claude app,AI same-vendor,1,16
+https://github.com/KalleoPinheiro/blog.kalleopinheiro.dev/pull/119,natural,claude-code,CodeRabbit,AI cross-vendor,1,132
+https://github.com/earlyprototype/lucier-gpt2-activ-tensor-reson-experiments/pull/49,natural,claude-code,CodeRabbit,AI cross-vendor,1,120
+https://github.com/cameronsjo/spec-compare/pull/37,natural,claude-code,CodeRabbit,AI cross-vendor,1,18
+https://github.com/teslamint/compound-loop/pull/26,targeted,claude-code,CodeRabbit,cross-vendor,1,986
+https://github.com/exocortex-collective/cortex-gateway/pull/16,natural,anthropic,Gemini Code Assist,AI cross-vendor,1,343
+https://github.com/yuens1002/artisan-roast/pull/76,natural,anthropic,Copilot review,AI cross-vendor,3,2240
+https://github.com/icook/tiny-congress/pull/456,natural,anthropic,Claude app,AI same-vendor,2,1201
+https://github.com/Dis1092006/agentrium/pull/4,natural,anthropic,Copilot review,AI cross-vendor,1,255
+https://github.com/opendatahub-io/odh-dashboard/pull/7400,natural,anthropic,CodeRabbit,AI cross-vendor,1,2029
+https://github.com/jaydee829/shelfwright/pull/73,natural,anthropic,Gemini Code Assist,AI cross-vendor,2,3173
+https://github.com/Lykhoyda/QaReN/pull/448,natural,anthropic,Codex review,AI cross-vendor,1,4780
+https://github.com/SWYP14th-Team3/FrontEnd/pull/14,natural,anthropic,Claude app,AI same-vendor,2,305
+https://github.com/onionoriginals/sdk/pull/383,natural,anthropic,CodeRabbit+Codex review+Greptile,AI cross-vendor,1,2565
+https://github.com/TheLightbulbCompany/lightbulb/pull/1217,natural,anthropic,Claude app,AI same-vendor,4,2781
+https://github.com/eltmon/overdeck/pull/2881,natural,anthropic,CodeRabbit,AI cross-vendor,3,1190
+https://github.com/eltmon/overdeck/pull/2845,natural,anthropic,CodeRabbit,AI cross-vendor,1,573
+https://github.com/galaxyproject/brc-analytics/pull/1599,natural,anthropic,Copilot review,AI+human,2,722
+https://github.com/galaxyproject/brc-analytics/pull/1642,natural,anthropic,Copilot review,AI+human,1,1192
+https://github.com/karanhudia/borg-ui/pull/1461,natural,anthropic,CodeRabbit,AI cross-vendor,2,1016
+https://github.com/linagora/twake-on-matrix/pull/3556,natural,anthropic,CodeRabbit,AI+human,1,3173
+https://github.com/google/wasefire/pull/1136,natural,google,Gemini Code Assist,AI+human,1,356
+https://github.com/prismalens/prismalens/pull/935,natural,google,CodeRabbit,AI cross-vendor,3,9768
+https://github.com/Prekzursil/env-inspector/pull/35,natural,openai,CodeRabbit+Codex review+devloai,AI mixed,3,315
+https://github.com/Prekzursil/env-inspector/pull/33,natural,openai,CodeRabbit+Codex review+devloai,AI mixed,5,2162
+https://github.com/kubohiroya/hierarchidb/pull/754,natural,openai,Gemini Code Assist,AI cross-vendor,2,344
+https://github.com/Electivus/Apex-Log-Viewer/pull/611,natural,openai,Codex review,AI same-vendor,1,1109
+https://github.com/yieldspace/imago/pull/362,natural,openai,Codex review+Copilot review,AI mixed,1,2255
+https://github.com/jscraik/Agent-Skills/pull/68,natural,openai,Codex review+Greptile,AI mixed,1,55375
+https://github.com/paul-bouzian/Skein/pull/83,natural,openai,CodeAnt+CodeRabbit+Codex review,AI mixed,1,1332
+https://github.com/paul-bouzian/Skein/pull/94,natural,openai,CodeAnt+CodeRabbit+Codex review,AI mixed,3,10481
+https://github.com/Joey-Tools/codex-workflow-hygiene/pull/7,natural,openai,Codex review,AI same-vendor,2,8278
+https://github.com/Joey-Tools/codex-workflow-hygiene/pull/8,natural,openai,Codex review,AI same-vendor,1,1590
+https://github.com/QuantStrategyLab/QuantAIService/pull/13,natural,openai,Cursor Bugbot,AI cross-vendor,1,379
+https://github.com/QuantStrategyLab/QuantAIService/pull/61,natural,openai,Codex review,AI same-vendor,1,195
+https://github.com/AnkanMisra/MicroAI-Paygate/pull/264,natural,openai,CodeRabbit+Codex review+Greptile,AI mixed,2,792
+https://github.com/QuantStrategyLab/QuantAIService/pull/71,natural,openai,Codex review,AI same-vendor,1,345
+https://github.com/Joey-Tools/codex-review-workflows/pull/59,natural,openai,Codex review,AI same-vendor,1,1513
+https://github.com/auto-mobile-oss/auto-mobile/pull/4413,natural,openai,CodeRabbit+Codex review,AI mixed,2,1864
+https://github.com/lmmoreira/ikaro/pull/255,natural,openai,CodeRabbit,AI cross-vendor,1,184
+https://github.com/auto-mobile-oss/auto-mobile/pull/4415,natural,openai,CodeRabbit+Codex review,AI mixed,2,2108
+https://github.com/auto-mobile-oss/auto-mobile/pull/4424,natural,openai,CodeRabbit,AI cross-vendor,3,474
+https://github.com/lmmoreira/ikaro/pull/262,natural,openai,CodeRabbit,AI cross-vendor,1,400
+https://github.com/Orlando-Villanueva/ynab-budget-mcp/pull/1,natural,openai,CodeRabbit+Codex review,AI mixed,1,5289
+https://github.com/GapwiseHQ/gapwise/pull/56,natural,openai,CodeRabbit,AI cross-vendor,2,7273
+https://github.com/rmems/synthetic-factory/pull/168,natural,openai,Amazon Q+CodeAnt+CodeRabbit+Codex review+Kilo,AI mixed,1,4739
+https://github.com/Migz93/shelfbridge/pull/150,natural,openai,CodeRabbit,AI cross-vendor,4,133
+https://github.com/tempoxyz/pympp/pull/249,natural,openai,Codex review,AI+human,1,891
+https://github.com/Limen-Neural/nir-rs/pull/55,natural,openai,Amazon Q+CodeAnt+CodeRabbit+Codex review,AI mixed,1,163
+https://github.com/a-novel/infra/pull/565,natural,openai,anovelbot-agent,AI cross-vendor,1,215
+https://github.com/escoffier-labs/brigadestack/pull/2255,natural,openai,CodeRabbit+Codex review,AI mixed,1,1797
+https://github.com/anchapin/planar-nexus/pull/529,natural,qwen,Sourcery,AI cross-vendor,1,304
+https://github.com/anchapin/ResumeAI/pull/1016,natural,qwen,Sourcery,AI cross-vendor,2,476
+https://github.com/QwenLM/qwen-code/pull/6297,natural,qwen,Copilot review,AI+human,1,1170
+https://github.com/Lucent-Financial-Group/Zeta/pull/7823,natural,xai,Codex review,AI cross-vendor,1,702
+https://github.com/Lucent-Financial-Group/Zeta/pull/7808,natural,xai,Codex review,AI cross-vendor,2,739
+https://github.com/Trujillofa/crypto-agent/pull/132,natural,xai,Copilot review,AI cross-vendor,1,105
+https://github.com/Trujillofa/crypto-agent/pull/133,natural,xai,Copilot review,AI cross-vendor,1,137
+https://github.com/jongleberry/no-mistakes/pull/2231,natural,xai,CodeRabbit,AI cross-vendor,3,1702
+https://github.com/Leonezz/skills-mgr/pull/8,targeted,claude-code,Claude app,same-vendor,1,2197
+https://github.com/NW-Tech/public_charts/pull/74,targeted,claude-code,Claude app,same-vendor,1,159
+https://github.com/Algoshred/vibe-plugin-agent-backup/pull/3,targeted,claude-code,Claude app,same-vendor,1,28
+https://github.com/chrischall/workflows/pull/13,targeted,claude-code,Claude app,same-vendor,1,126
+https://github.com/chrischall/workflows/pull/31,targeted,claude-code,Claude app,same-vendor,1,133
+https://github.com/trevorotts1/openclaw-onboarding/pull/879,targeted,claude-code,Claude app,same-vendor,4,3984
+https://github.com/mctlhq/seerrsense/pull/60,targeted,claude-code,Claude app,same-vendor,3,122
+https://github.com/SilverDFlame/jellybuntu-wiki/pull/47,targeted,claude-code,Claude app,same-vendor,1,191
+https://github.com/shivanjayb/Fitzen-AI-Sports-Talent-Assessment/pull/10,targeted,claude-code,Claude app,same-vendor,1,1
+https://github.com/shivanjayb/Fitzen-AI-Sports-Talent-Assessment/pull/9,targeted,claude-code,Claude app,same-vendor,1,45
+https://github.com/mcmmiguel/claude-tetris/pull/23,targeted,claude-code,Claude app,same-vendor,1,330
+https://github.com/tfatykhov/nous/pull/122,targeted,claude-code,Codex review,cross-vendor,4,3111
+https://github.com/tfatykhov/nous/pull/189,targeted,claude-code,Codex review,cross-vendor,1,646
+https://github.com/tfatykhov/nous/pull/269,targeted,claude-code,Codex review,cross-vendor,3,1476
+https://github.com/riccardovietri/thermal-mcp-server/pull/22,targeted,claude-code,Codex review,cross-vendor,2,24
+https://github.com/nexu-io/open-design/pull/13,targeted,claude-code,Codex review,cross-vendor,1,59
+https://github.com/tzzs/vsce-thrift-support/pull/40,targeted,claude-code,Codex review,cross-vendor,2,8226
+https://github.com/guruswami-ai/not-happy-jan/pull/36,targeted,claude-code,Codex review,cross-vendor,1,27
+https://github.com/tfatykhov/nous/pull/483,targeted,claude-code,Codex review,cross-vendor,1,107
+https://github.com/newjourneydesigns/radius-crm/pull/28,targeted,claude-code,Codex review,cross-vendor,1,94
+https://github.com/paulopierrondi/pierrondi-site/pull/11,targeted,claude-code,Codex review,cross-vendor,2,1042
+https://github.com/chrisdfennell/StatPanel/pull/9,targeted,claude-code,Codex review,cross-vendor,1,132
+https://github.com/nedsnodes/nedsnodes/pull/102,targeted,claude-code,Codex review,cross-vendor,1,258
+https://github.com/nitithornct-ops/APP-IT-LIFE/pull/25,targeted,claude-code,Codex review,cross-vendor,1,339
+https://github.com/nitithornct-ops/APP-IT-LIFE/pull/24,targeted,claude-code,Codex review,cross-vendor,1,1402
+https://github.com/JordiParraCrespo/oppenheimer/pull/3,targeted,claude-code,Codex review,cross-vendor,1,509
+https://github.com/ardamayk/harmony/pull/134,targeted,claude-code,Codex review,cross-vendor,3,4069
+https://github.com/DesyProject/desyp-event/pull/2,targeted,claude-code,Codex review,cross-vendor,1,24
+https://github.com/SeanPVera/LumenDesk/pull/138,targeted,claude-code,Codex review,cross-vendor,2,3648
+https://github.com/linuxfoundation/lfx-self-serve/pull/349,targeted,claude-code,Copilot review,cross-vendor,2,2043
+https://github.com/sinclapa/ccDiary/pull/69,targeted,claude-code,Copilot review,cross-vendor,1,7
+https://github.com/linuxfoundation/lfx-self-serve/pull/744,targeted,claude-code,Copilot review,cross-vendor,1,81
+https://github.com/MichaelLeeHobbs/staticchaos-docker/pull/28,targeted,claude-code,Copilot review,cross-vendor,1,31
+https://github.com/RaceFlowECI/raceflow-realtime-service/pull/2,targeted,claude-code,Copilot review,cross-vendor,2,101
+https://github.com/jumpjump1910/a-good-fellow/pull/9,targeted,claude-code,Copilot review,cross-vendor,1,130
+https://github.com/fourz/RVNKQuests/pull/23,targeted,claude-code,Copilot review,cross-vendor,1,4606
+https://github.com/Comfy-Org/ComfyUI_frontend/pull/9744,targeted,claude-code,CodeRabbit,cross-vendor,1,1528
+https://github.com/ChangemakerStudios/swarmpit/pull/9,targeted,claude-code,CodeRabbit,cross-vendor,1,3
+https://github.com/containers/podman-desktop-extension-ai-lab/pull/4377,targeted,claude-code,CodeRabbit,cross-vendor,2,177
+https://github.com/VoidstarSolutions/datamancer/pull/12,targeted,claude-code,CodeRabbit,cross-vendor,1,1133
+https://github.com/unraid/community.applications/pull/120,targeted,claude-code,CodeRabbit,cross-vendor,1,77
+https://github.com/earlyprototype/lucier-gpt2-activ-tensor-reson-experiments/pull/18,targeted,claude-code,CodeRabbit,cross-vendor,1,52
+https://github.com/earlyprototype/lucier-gpt2-activ-tensor-reson-experiments/pull/16,targeted,claude-code,CodeRabbit,cross-vendor,1,366
+https://github.com/lnccbrown/HSSM/pull/1162,targeted,claude-code,CodeRabbit,cross-vendor,1,10449
+https://github.com/maximhq/bifrost/pull/6776,targeted,claude-code,CodeRabbit,cross-vendor,1,5
+https://github.com/TiendaNube/nimbus-patterns/pull/199,targeted,claude-code,CodeRabbit,cross-vendor,1,117
+https://github.com/k4inos1/ecommerce-template/pull/9,targeted,copilot-agent,Copilot review,same-vendor,1,453
+https://github.com/NamecoinGithub/LLL-TAO/pull/479,targeted,copilot-agent,Copilot review,same-vendor,2,205
+https://github.com/kentang2017/kinastro/pull/404,targeted,copilot-agent,Copilot review,same-vendor,1,990
+https://github.com/sand-head/dumb-mcp-multiplexer/pull/5,targeted,copilot-agent,Copilot review,same-vendor,1,240
+https://github.com/sethrimer3/Equatoria_Idle/pull/264,targeted,copilot-agent,Copilot review,same-vendor,1,228
+https://github.com/GooseyPrime/SAVR/pull/50,targeted,copilot-agent,Copilot review,same-vendor,1,458
+https://github.com/carlosmbinf/react-native-VIDKAR/pull/27,targeted,copilot-agent,Copilot review,same-vendor,2,70
+https://github.com/github/gh-aw/pull/64096,targeted,copilot-agent,Copilot review,same-vendor,5,2738
+https://github.com/Tsuyoshi-Shoji/tax-return/pull/15,targeted,copilot-agent,Copilot review,same-vendor,1,14
+https://github.com/mkcreate1216-dotcom/tabi-rome/pull/36,targeted,copilot-agent,Copilot review,same-vendor,1,24
+https://github.com/Oxygen-Low/LocalLLM/pull/8,targeted,copilot-agent,CodeRabbit,cross-vendor,1,31
+https://github.com/ContextualWisdomLab/nonnest2/pull/1,targeted,copilot-agent,CodeRabbit,cross-vendor,1,72
+https://github.com/GSMPRANEETH/capstone2/pull/2,targeted,copilot-agent,CodeRabbit,cross-vendor,1,1284
+https://github.com/viscalyx/Kravhantering/pull/127,targeted,copilot-agent,CodeRabbit,cross-vendor,1,1976
+https://github.com/Bubbler-4/universal-ps-guide/pull/85,targeted,copilot-agent,CodeRabbit,cross-vendor,1,202
+https://github.com/Dicelette/discord-dicelette/pull/53,targeted,copilot-agent,CodeRabbit,cross-vendor,1,402
+https://github.com/Spillgebees/Blazor.Map/pull/174,targeted,copilot-agent,CodeRabbit,cross-vendor,1,147
+https://github.com/NikolayMetchev/money-manager/pull/579,targeted,copilot-agent,CodeRabbit,cross-vendor,1,671
+https://github.com/meshtastic/meshtastic-mcp/pull/14,targeted,copilot-agent,CodeRabbit,cross-vendor,1,601
+https://github.com/Doezer/Questarr/pull/1022,targeted,copilot-agent,CodeRabbit,cross-vendor,2,971
+https://github.com/buengx/real-scrap-api/pull/3,targeted,copilot-agent,CodeRabbit,cross-vendor,1,521
+https://github.com/mgt581/multi-post-dashboard/pull/114,targeted,copilot-agent,Codex review,cross-vendor,1,197
+https://github.com/appthemanger-ctrl/DREAMengin/pull/717,targeted,copilot-agent,Codex review,cross-vendor,1,168
+https://github.com/matsudamper/ImageNormalizeShare/pull/31,targeted,copilot-agent,Codex review,cross-vendor,1,866
+https://github.com/navybrown1/ethan_the_jumper/pull/1,targeted,copilot-agent,Codex review,cross-vendor,1,1107
+https://github.com/ramiz4/cine-lens/pull/7,targeted,copilot-agent,Codex review,cross-vendor,1,7
+https://github.com/MoatasimFaroog1111/BOB-2/pull/34,targeted,copilot-agent,Codex review,cross-vendor,1,109
+https://github.com/afterglow-labs/jellyfin-androidx-media/pull/3,targeted,copilot-agent,Codex review,cross-vendor,1,2
+https://github.com/afterglow-labs/jellyfin-androidx-media/pull/2,targeted,copilot-agent,Codex review,cross-vendor,1,16
+https://github.com/vhanukaev1981/ClickAndSaveAI/pull/109,targeted,copilot-agent,Codex review,cross-vendor,2,255
+https://github.com/Menschlichkeit-Osterreich/menschlichkeit-oesterreich/pull/544,targeted,copilot-agent,Codex review,cross-vendor,2,205
+https://github.com/DanAakesen/jarvis/pull/850,targeted,copilot-agent,Codex review,cross-vendor,2,884
+https://github.com/MatheusHaliski/tcc-2026-fashion-ai-backend/pull/308,targeted,copilot-agent,Codex review,cross-vendor,1,1048

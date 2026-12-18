@@ -1,0 +1,9 @@
+author,reviewer,ok,after merge,repo cap,limit only,two agents
+claude-code,claude,148,20,43,29.0,
+claude-code,codex,65,30,8,,
+claude-code,copilot,86,18,2,31.0,
+codex,claude,253,46,1750,161.0,65.0
+codex,codex,111,120,7,,4.0
+codex,copilot,99,48,29,77.0,8.0
+copilot-agent,codex,215,418,71,,
+copilot-agent,copilot,101,167,75,38.0,
